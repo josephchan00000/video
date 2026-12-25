@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "1% battery. One more shot?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     304,
     502
-   ]
+   ],
+   "en": "20% battery remaining."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     385,
     502
-   ]
+   ],
+   "en": "Every shot costs one bar."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     312,
     494
-   ]
+   ],
+   "en": "10% left. Please charge soon."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     357,
     502
-   ]
+   ],
+   "en": "Turn on Low Power Mode? Yes / No"
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     304,
     502
-   ]
+   ],
+   "en": "Fine. Up to you."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     363,
     497
-   ]
+   ],
+   "en": "5% left. Please stop playing."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     391,
     502
-   ]
+   ],
+   "en": "Mom is calling."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     304,
     502
-   ]
+   ],
+   "en": "Calls use even more battery."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     357,
     502
-   ]
+   ],
+   "en": "1% left."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1276,
     1383
-   ]
+   ],
+   "en": "Please connect a charger."
   }
  ],
  "labels": [
@@ -346,8 +357,13 @@
    47.58
   ]
  ],
- "ig": "電量剩下 20%。\n每打一球，掉一格。\n\n要開省電模式嗎？\n他用球按了「不要」。\n\n剩 5% 的時候，媽媽打來了。\n剩 1% 的時候，他打出這輩子最快的一球。\n\n……請連接充電器。\n\n你的手機通常剩幾 % 才會開始緊張？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #手機沒電 #低電量",
+ "ig": "電量剩下 20%。\n每打一球，掉一格。\n\n要開省電模式嗎？\n他用球按了「不要」。\n\n剩 5% 的時候，媽媽打來了。\n剩 1% 的時候，他打出這輩子最快的一球。\n\n……請連接充電器。\n\n你的手機通常剩幾 % 才會開始緊張？\n\nHe dismissed Low Power Mode with a tennis ball. Then his mom called at 5% 🔋\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #手機沒電 #低電量",
  "threads": "手機跳出來問：要開省電模式嗎？\n他打了一球，剛好打在「不要」上面。\n\n剩 1% 那一球最快。\n\n你是 50% 就緊張，還是 3% 還在滑？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "2f0e721d9defd36cd6b868cfb88b66cfa59a2e81",
+ "en": {
+  "title": "1% battery. One more shot?",
+  "ig": "He dismissed Low Power Mode with a tennis ball. Then his mom called at 5% 🔋"
+ }
 }
