@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "3 things changed here. Did you notice?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1334,
     1465
-   ]
+   ],
+   "en": "Watch my left hand."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1334,
     1465
-   ]
+   ],
+   "en": "Watch my left hand."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1325,
     1475
-   ]
+   ],
+   "en": "Watch my left hand."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1369,
     1470
-   ]
+   ],
+   "en": "The ball's already on the right."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1369,
     1474
-   ]
+   ],
+   "en": "A fake is a magic trick."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1375,
     1469
-   ]
+   ],
+   "en": "Except your opponent is the audience."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1388,
     1456
-   ]
+   ],
+   "en": "He's watching the moment before you hit."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1379,
     1464
-   ]
+   ],
+   "en": "One: the same setup every time."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1375,
     1469
-   ]
+   ],
+   "en": "Two: show it to him twice."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1375,
     1469
-   ]
+   ],
+   "en": "Three: change direction at the last moment."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     364,
     476
-   ]
+   ],
+   "en": "Try this today"
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     937,
     1465
-   ]
+   ],
+   "en": "Three crosscourt, one down the line."
   },
   {
    "t": [
@@ -255,7 +268,8 @@
    "y": [
     1375,
     1469
-   ]
+   ],
+   "en": "By the way, the curtain changed color."
   },
   {
    "t": [
@@ -269,7 +283,8 @@
    "y": [
     1369,
     1475
-   ]
+   ],
+   "en": "The flower became a cactus."
   },
   {
    "t": [
@@ -283,7 +298,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "The rabbit became a goose."
   },
   {
    "t": [
@@ -297,7 +313,8 @@
    "y": [
     357,
     1460
-   ]
+   ],
+   "en": "So where were you looking?"
   }
  ],
  "labels": [
@@ -330,7 +347,7 @@
    33.21
   ]
  ],
- "ig": "看我的左手。看我的左手。看我的左手。球已經在右邊了。\n\n假動作就是魔術，差別只是觀眾是對手。第一，準備動作都一樣；第二，先給他看兩次；第三，最後才改方向。\n\n對了，這支影片裡布幕換過顏色，花變成仙人掌，兔子變成鵝。三樣你第一次看抓到幾樣？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #魔術 #網球教學",
+ "ig": "看我的左手。看我的左手。看我的左手。球已經在右邊了。\n\n假動作就是魔術，差別只是觀眾是對手。第一，準備動作都一樣；第二，先給他看兩次；第三，最後才改方向。\n\n對了，這支影片裡布幕換過顏色，花變成仙人掌，兔子變成鵝。三樣你第一次看抓到幾樣？\n\nWatch my left hand. Watch my left hand. The ball is already on the right 🎩 A fake is a magic trick, and your opponent is the audience. Same setup every time, show it twice, and change direction at the last moment. Three things in this video changed. How many did you catch?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #魔術 #網球教學",
  "threads": "我在教假動作的時候，順便把舞台上三樣東西換掉了。\n\n布幕、花、兔子。說實話，你第一次看有發現哪一樣？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -350,5 +367,10 @@
    "Cañal-Bruland 等 2011：把火柴人的手臂和球拍換成另一種球，高手就判斷錯"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "e460578f8da46a7acf50d6e076c7672bbf7ce3eb",
+ "en": {
+  "title": "3 things changed here. Did you notice?",
+  "ig": "Watch my left hand. Watch my left hand. The ball is already on the right 🎩 A fake is a magic trick, and your opponent is the audience. Same setup every time, show it twice, and change direction at the last moment. Three things in this video changed. How many did you catch?"
+ }
 }
