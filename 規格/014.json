@@ -89,7 +89,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A year-long stare-down. Who snaps first?"
   },
   {
    "t": [
@@ -103,7 +104,8 @@
    "y": [
     276,
     683
-   ]
+   ],
+   "en": "First to rush loses."
   },
   {
    "t": [
@@ -117,7 +119,8 @@
    "y": [
     1198,
     1481
-   ]
+   ],
+   "en": "Old Beard has waited three minutes."
   },
   {
    "t": [
@@ -131,7 +134,8 @@
    "y": [
     1198,
     1481
-   ]
+   ],
+   "en": "So has the Scarecrow."
   },
   {
    "t": [
@@ -145,7 +149,8 @@
    "y": [
     492,
     599
-   ]
+   ],
+   "en": "Day 2. Nobody moves."
   },
   {
    "t": [
@@ -159,7 +164,8 @@
    "y": [
     492,
     599
-   ]
+   ],
+   "en": "Day 9. Someone takes photos."
   },
   {
    "t": [
@@ -173,7 +179,8 @@
    "y": [
     492,
     599
-   ]
+   ],
+   "en": "Day 47. It's snowing."
   },
   {
    "t": [
@@ -187,7 +194,8 @@
    "y": [
     492,
     599
-   ]
+   ],
+   "en": "Day 100. Grass has grown."
   },
   {
    "t": [
@@ -201,7 +209,8 @@
    "y": [
     264,
     599
-   ]
+   ],
+   "en": "Day 365. Happy anniversary."
   },
   {
    "t": [
@@ -215,7 +224,8 @@
    "y": [
     1198,
     1481
-   ]
+   ],
+   "en": "Old Beard is still waiting."
   },
   {
    "t": [
@@ -229,7 +239,8 @@
    "y": [
     1218,
     1462
-   ]
+   ],
+   "en": "Ah... ah..."
   },
   {
    "t": [
@@ -243,7 +254,8 @@
    "y": [
     228,
     631
-   ]
+   ],
+   "en": "Achoo!"
   },
   {
    "t": [
@@ -257,7 +269,8 @@
    "y": [
     741,
     899
-   ]
+   ],
+   "en": "Thud."
   },
   {
    "t": [
@@ -271,7 +284,8 @@
    "y": [
     1298,
     1481
-   ]
+   ],
+   "en": "...You rushed."
   },
   {
    "t": [
@@ -285,7 +299,8 @@
    "y": [
     468,
     908
-   ]
+   ],
+   "en": "Rush first, lose first."
   },
   {
    "t": [
@@ -299,7 +314,8 @@
    "y": [
     1119,
     1211
-   ]
+   ],
+   "en": "On clay, just wait for one more ball."
   }
  ],
  "labels": [],
@@ -317,8 +333,13 @@
    43.29
   ]
  ],
- "ig": "誰先急，誰就輸🤠\n\n第 2 天，沒有人動。\n第 9 天，有人來拍照。\n第 47 天，下雪了。\n第 100 天，草長出來了。\n第 365 天，一週年快樂。\n\n然後，他打了一個噴嚏。\n\n「……你急了。」\n\n打紅土的時候，你是等得住的，還是先急的那個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #紅土 #西部片",
+ "ig": "誰先急，誰就輸🤠\n\n第 2 天，沒有人動。\n第 9 天，有人來拍照。\n第 47 天，下雪了。\n第 100 天，草長出來了。\n第 365 天，一週年快樂。\n\n然後，他打了一個噴嚏。\n\n「……你急了。」\n\n打紅土的時候，你是等得住的，還是先急的那個？\n\nWhoever rushes first, loses. 🤠 Day 2: nobody moves. Day 47: snow. Day 365: happy anniversary. Then somebody sneezes. \"...You rushed.\"\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #紅土 #西部片",
  "threads": "兩個人隔著網站著不動，站了一整年。\n鬍子都長到地上了。\n\n然後其中一個打了噴嚏。\n「……你急了。」\n\n你是等得住的，還是先急的那個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "eeea54e8d8d40162b6cdc243cef9bc41c6f235b5",
+ "en": {
+  "title": "A year-long stare-down. Who snaps first?",
+  "ig": "Whoever rushes first, loses. 🤠 Day 2: nobody moves. Day 47: snow. Day 365: happy anniversary. Then somebody sneezes. \"...You rushed.\""
+ }
 }

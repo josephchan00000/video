@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The whole street is lit. Why isn't this?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1401,
     1490
-   ]
+   ],
+   "en": "5 p.m. The signs are still asleep."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1408,
     1483
-   ]
+   ],
+   "en": "The sun leaves. One by one, they wake up."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1413,
     1478
-   ]
+   ],
+   "en": "Orange-red is neon. Blue is argon and mercury."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1408,
     1483
-   ]
+   ],
+   "en": "Only the court's sign: dark for three years."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "They've tried plugging in everything."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "A lemon. Nothing."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "An egg. Nothing."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Forget it. Let's play."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "From seven until midnight."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "One ball goes too high."
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "So this was the missing bulb."
   },
   {
    "t": [
@@ -245,7 +257,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Then the whole street loses power."
   },
   {
    "t": [
@@ -259,7 +272,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "No wonder the boss took it out."
   },
   {
    "t": [
@@ -273,7 +287,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "It's dark. Now it begins."
   }
  ],
  "labels": [
@@ -329,8 +344,13 @@
    51.75
   ]
  ],
- "ig": "整條街都亮了，為什麼只有它沒亮？🌃\n\n下午五點，招牌都還在睡。\n太陽一走，它們一盞一盞醒來：\n橘紅色是氖氣，藍色是氬氣加一點水銀。\n\n只有球場這一盞，三年沒亮過。\n大家什麼都塞過了：\n蘋果、燈泡、包子、鴨子🦆\n檸檬，不亮。\n雞蛋，也不亮。\n\n算了，先打球。\n半夜一點，有一顆打太高了……\n原來少的是這一顆🎾\n\n然後，整條街跳電了。\n（難怪老闆要把它拿掉。）\n\n天黑了，才要開始。\n你家附近的招牌，哪一塊最好笑？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #霓虹燈 #縮時",
+ "ig": "整條街都亮了，為什麼只有它沒亮？🌃\n\n下午五點，招牌都還在睡。\n太陽一走，它們一盞一盞醒來：\n橘紅色是氖氣，藍色是氬氣加一點水銀。\n\n只有球場這一盞，三年沒亮過。\n大家什麼都塞過了：\n蘋果、燈泡、包子、鴨子🦆\n檸檬，不亮。\n雞蛋，也不亮。\n\n算了，先打球。\n半夜一點，有一顆打太高了……\n原來少的是這一顆🎾\n\n然後，整條街跳電了。\n（難怪老闆要把它拿掉。）\n\n天黑了，才要開始。\n你家附近的招牌，哪一塊最好笑？\n\nThe whole street glows, except one sign. 🌃 For three years they've tried a lemon, an egg, a bun, even a duck. Then one ball goes too high... 🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #霓虹燈 #縮時",
  "threads": "球場的招牌三年沒亮過，大家什麼都塞過了：燈泡、鴨子、檸檬、雞蛋。\n\n半夜有一顆球打太高，剛好卡進去，亮了。\n然後整條街跳電了。\n\n你家附近的招牌，哪一塊最好笑？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "eeea54e8d8d40162b6cdc243cef9bc41c6f235b5",
+ "en": {
+  "title": "The whole street is lit. Why isn't this?",
+  "ig": "The whole street glows, except one sign. 🌃 For three years they've tried a lemon, an egg, a bun, even a duck. Then one ball goes too high... 🎾"
+ }
 }

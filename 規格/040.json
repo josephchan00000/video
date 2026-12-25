@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Which line of his file is blacked out?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1378,
     1462
-   ]
+   ],
+   "en": "This file was never meant to be opened."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1370,
     1470
-   ]
+   ],
+   "en": "Code name: Silver Fox."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1370,
     1470
-   ]
+   ],
+   "en": "He watches the score, not the ball."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1370,
     1470
-   ]
+   ],
+   "en": "Every shot, calculated first."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1381,
     1459
-   ]
+   ],
+   "en": "Last time, he was almost champion."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1374,
     1466
-   ]
+   ],
+   "en": "That \"almost\" is blacked out."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1378,
     1462
-   ]
+   ],
+   "en": "The last photo has no date."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1370,
     1470
-   ]
+   ],
+   "en": "...Because it's now."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1384,
     1455
-   ]
+   ],
+   "en": "I'll peek at Champions' Night for you."
   }
  ],
  "labels": [],
@@ -233,8 +243,13 @@
    47.33
   ]
  ],
- "ig": "這份檔案，本來不該打開。\n\n代號銀狐。不看球，只看比分。\n每一球落在哪裡，他打之前就算好了。\n\n上一屆，他差一分就是冠軍。\n敗因那一行，被人塗黑了。\n\n最後一張照片沒有日期。\n……仔細看，照片裡的人會動。\n\n你覺得被塗掉的是哪幾個字？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #諜報片 #懸疑",
+ "ig": "這份檔案，本來不該打開。\n\n代號銀狐。不看球，只看比分。\n每一球落在哪裡，他打之前就算好了。\n\n上一屆，他差一分就是冠軍。\n敗因那一行，被人塗黑了。\n\n最後一張照片沒有日期。\n……仔細看，照片裡的人會動。\n\n你覺得被塗掉的是哪幾個字？\n\nCode name: Silver Fox. He watches the score, not the ball. Last time he was one point short, and the reason is blacked out. The last photo has no date... look closely, he moves.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #諜報片 #懸疑",
  "threads": "翻到一份檔案。\n代號銀狐，上屆亞軍，只差一分，敗因整行塗黑。\n\n最後一張照片是現在拍的。\n\n你猜敗因寫什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "eeea54e8d8d40162b6cdc243cef9bc41c6f235b5",
+ "en": {
+  "title": "Which line of his file is blacked out?",
+  "ig": "Code name: Silver Fox. He watches the score, not the ball. Last time he was one point short, and the reason is blacked out. The last photo has no date... look closely, he moves."
+ }
 }
