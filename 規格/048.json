@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 14,
  "color": "#00F0FF",
- "name": "平擊_你被拍到了",
- "file": "影片/048_平擊_你被拍到了.mp4",
- "cover": "首圖/048_平擊_你被拍到了.jpg",
- "music": "音軌/048_平擊_你被拍到了_音樂.m4a",
- "sfx": "音軌/048_平擊_你被拍到了_音效.m4a",
- "key": "被開單",
+ "name": "這一球太快_被警察開單了",
+ "file": "影片/048_這一球太快_被警察開單了.mp4",
+ "cover": "首圖/048_這一球太快_被警察開單了.jpg",
+ "music": "音軌/048_這一球太快_被警察開單了_音樂.m4a",
+ "sfx": "音軌/048_這一球太快_被警察開單了_音效.m4a",
+ "key": "被警察開單",
  "size": [
   1080,
   1920
@@ -73,11 +73,12 @@
    ],
    "need": 4.5,
    "words": 16,
-   "text": "同一個人打的兩顆／為什麼這顆被開單？",
+   "text": "這一球太快／被警察開單了",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "This shot was so fast it got a ticket"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Speed camera ahead."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Topspin, 108. Go ahead."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1379,
     1464
-   ]
+   ],
+   "en": "Flat, 142. Caught you."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     949,
     1465
-   ]
+   ],
+   "en": "Exhibit 1: pushed forward, no brush up."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1392,
     1468
-   ]
+   ],
+   "en": "Exhibit 2: only 46 cm over the net."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1379,
     1482
-   ]
+   ],
+   "en": "Topspin clears it by 3 times that."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "So your window for getting it in"
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "is only a third as big."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "The upside: they lose 0.3 seconds."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1395,
     1465
-   ]
+   ],
+   "en": "OK to speed: ball above waist, you inside."
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1392,
     1468
-   ]
+   ],
+   "en": "Today, hit ten: clear the net by a racket."
   },
   {
    "t": [
@@ -245,7 +257,8 @@
    "y": [
     746,
     1370
-   ]
+   ],
+   "en": "Speeding. Still worth it."
   }
  ],
  "labels": [
@@ -482,7 +495,7 @@
    57.08
   ]
  ],
- "ig": "同一個人、同樣用力，兩顆球。\n\n上旋 108 公里，過網高 149 公分，放行。\n平擊 142 公里，過網只高 46 公分，喀嚓，拍到了。\n\n平擊快在哪？拍面往前推，不往上刷，對手少 0.3 秒。\n貴在哪？能打進去的角度只剩上旋的三分之一。\n\n所以要超速，先看兩件事：球有沒有高過腰、你人有沒有站進場內。\n\n你比較常吃到哪一種罰單：掛網，還是出底線？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #平擊",
+ "ig": "同一個人、同樣用力，兩顆球。\n\n上旋 108 公里，過網高 149 公分，放行。\n平擊 142 公里，過網只高 46 公分，喀嚓，拍到了。\n\n平擊快在哪？拍面往前推，不往上刷，對手少 0.3 秒。\n貴在哪？能打進去的角度只剩上旋的三分之一。\n\n所以要超速，先看兩件事：球有沒有高過腰、你人有沒有站進場內。\n\n你比較常吃到哪一種罰單：掛網，還是出底線？\n\nSame player, same effort. Topspin: 108 km/h and 149 cm over the net. Flat: 142 km/h and only 46 cm over 📸 Go flat only when the ball is above your waist and you're inside the court.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #平擊",
  "threads": "平擊 142 公里，過網只高 46 公分。能打進去的角度，只剩上旋的三分之一。\n\n快，是要付過路費的。\n\n你的平擊比較常掛網，還是出底線？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -510,5 +523,10 @@
    "ITF 規則上限 73.7 公分，標準成人拍 27 吋"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "c55b0b7831814e3ae92a61db416db6cf086611ab",
+ "en": {
+  "title": "This shot was so fast it got a ticket",
+  "ig": "Same player, same effort. Topspin: 108 km/h and 149 cm over the net. Flat: 142 km/h and only 46 cm over 📸 Go flat only when the ball is above your waist and you're inside the court."
+ }
 }
