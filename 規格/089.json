@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Shaken all day. Who dares open him?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1286,
     1518
-   ]
+   ],
+   "en": "It's 100 degrees out!"
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1341,
     1463
-   ]
+   ],
+   "en": "He's been shaken all afternoon!"
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1349,
     1460
-   ]
+   ],
+   "en": "Whatever you do, don't touch him."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1360,
     1447
-   ]
+   ],
+   "en": "There's a match inside every bubble!"
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1344,
     1463
-   ]
+   ],
+   "en": "Sweet, sour, and a little sticky!"
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1351,
     1454
-   ]
+   ],
+   "en": "Zero fat, zero calories, zero faults!"
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1352,
     1427
-   ]
+   ],
+   "en": "(Do not serve after drinking.)"
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1319,
     1460
-   ]
+   ],
+   "en": "And when you've finished him?"
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     347,
     493
-   ]
+   ],
+   "en": "Chilled to the core."
   }
  ],
  "labels": [
@@ -279,8 +289,13 @@
    47.83
   ]
  ],
- "ig": "三十八度！☀️\n\n有一罐汽水，在球場上跑了一整個下午。\n發球、扣殺、跳來跳去。\n這時候，千萬不要碰他。\n\n……啵！🫧\n\n每一顆泡泡裡都有人在打球，酸酸甜甜，有一點黏。\n零脂肪、零熱量、零失誤！\n（飲用後請勿發球。）\n\n喝完以後，他呢？\n\n透心涼。\n\n你打完球第一口都喝什麼：水、運動飲料，還是冰汽水？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #汽水 #夏天",
+ "ig": "三十八度！☀️\n\n有一罐汽水，在球場上跑了一整個下午。\n發球、扣殺、跳來跳去。\n這時候，千萬不要碰他。\n\n……啵！🫧\n\n每一顆泡泡裡都有人在打球，酸酸甜甜，有一點黏。\n零脂肪、零熱量、零失誤！\n（飲用後請勿發球。）\n\n喝完以後，他呢？\n\n透心涼。\n\n你打完球第一口都喝什麼：水、運動飲料，還是冰汽水？\n\nZero fat, zero calories, zero faults 🫧 Please do not serve after drinking.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #汽水 #夏天",
  "threads": "一罐汽水在球場上跑了一整個下午，然後有人碰了他的蓋子。\n\n全場都很開心，只有他，透心涼。\n\n你打完球第一口喝什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "021e15c4c513fce466052e2ec68d1ea9f74d1bc6",
+ "en": {
+  "title": "Shaken all day. Who dares open him?",
+  "ig": "Zero fat, zero calories, zero faults 🫧 Please do not serve after drinking."
+ }
 }
