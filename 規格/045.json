@@ -93,7 +93,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A midnight challenger. She won't turn."
   },
   {
    "t": [
@@ -107,7 +108,8 @@
    "y": [
     1375,
     1464
-   ]
+   ],
+   "en": "11 p.m. Someone's here to challenge the gym."
   },
   {
    "t": [
@@ -121,7 +123,8 @@
    "y": [
     1361,
     1487
-   ]
+   ],
+   "en": "\"Where's the master?\""
   },
   {
    "t": [
@@ -135,7 +138,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "Nobody dares to speak."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "She didn't even turn around."
   },
   {
    "t": [
@@ -163,7 +168,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "\"I trained ten years for this day!\""
   },
   {
    "t": [
@@ -177,7 +183,8 @@
    "y": [
     1361,
     1487
-   ]
+   ],
+   "en": "\"…Shoes off first.\""
   },
   {
    "t": [
@@ -191,7 +198,8 @@
    "y": [
     1361,
     1487
-   ]
+   ],
+   "en": "\"I just mopped the floor today.\""
   },
   {
    "t": [
@@ -205,7 +213,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "He ran. His shoes stayed."
   },
   {
    "t": [
@@ -219,7 +228,8 @@
    "y": [
     1379,
     1460
-   ]
+   ],
+   "en": "Nobody dared come back for any of these."
   },
   {
    "t": [
@@ -233,7 +243,8 @@
    "y": [
     1391,
     1480
-   ]
+   ],
+   "en": "Everyone who came remembers that rain."
   }
  ],
  "labels": [
@@ -312,8 +323,13 @@
    47.25
   ]
  ],
- "ig": "半夜十一點，外面打雷，有人一腳踢開體育館的門。\n\n他苦練十年，臺詞都背好了。\n館主只回了三個字。\n\n重點不是那三個字，是門口那一整排鞋。\n\n你會乖乖脫鞋，還是直接開打？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #武俠 #功夫",
+ "ig": "半夜十一點，外面打雷，有人一腳踢開體育館的門。\n\n他苦練十年，臺詞都背好了。\n館主只回了三個字。\n\n重點不是那三個字，是門口那一整排鞋。\n\n你會乖乖脫鞋，還是直接開打？\n\n11 p.m., thunder outside, and someone kicks open the gym door ⛈️ He trained ten years for this and had his speech ready. She answered with three words. The scary part isn't the words. It's the long row of shoes by the door. Would you take yours off or start the fight?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #武俠 #功夫",
  "threads": "有人苦練十年跑來踢館，館主只跟他說三個字。\n\n看到最後那排鞋我笑出來。換作是你，脫不脫？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "1d71a405e035052291cd108ca7340fc2a405827a",
+ "en": {
+  "title": "A midnight challenger. She won't turn.",
+  "ig": "11 p.m., thunder outside, and someone kicks open the gym door ⛈️ He trained ten years for this and had his speech ready. She answered with three words. The scary part isn't the words. It's the long row of shoes by the door. Would you take yours off or start the fight?"
+ }
 }

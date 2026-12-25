@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He's at the net. Where do you pass him?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "need": 3.0,
    "words": 10,
    "text": "他衝到網前，以為封住了。",
-   "y": null
+   "y": null,
+   "en": "He's at the net and thinks it's covered."
   },
   {
    "t": [
@@ -95,7 +97,8 @@
    "need": 3.0,
    "words": 10,
    "text": "打在他手邊，他伸手就好。",
-   "y": null
+   "y": null,
+   "en": "Hit it near him, and he just reaches out."
   },
   {
    "t": [
@@ -106,7 +109,8 @@
    "need": 3.25,
    "words": 11,
    "text": "球有打到，他還是贏五成九。",
-   "y": null
+   "y": null,
+   "en": "Even if you get to it, he wins 59%."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球場寬 8.23 公尺。",
-   "y": null
+   "y": null,
+   "en": "The court is 8.23 meters wide."
   },
   {
    "t": [
@@ -128,7 +133,8 @@
    "need": 2.75,
    "words": 9,
    "text": "他手腳全開，守五公尺。",
-   "y": null
+   "y": null,
+   "en": "At full stretch, he covers 5 meters."
   },
   {
    "t": [
@@ -139,7 +145,8 @@
    "need": 2.25,
    "words": 7,
    "text": "兩邊，各留一扇門。",
-   "y": null
+   "y": null,
+   "en": "That leaves a door on each side."
   },
   {
    "t": [
@@ -150,7 +157,8 @@
    "need": 3.0,
    "words": 10,
    "text": "第一球打低，逼他往上撈。",
-   "y": null
+   "y": null,
+   "en": "First ball low, so he has to scoop it up."
   },
   {
    "t": [
@@ -161,7 +169,8 @@
    "need": 2.75,
    "words": 9,
    "text": "第二球，走空的那扇門。",
-   "y": null
+   "y": null,
+   "en": "Second ball through the open door."
   },
   {
    "t": [
@@ -172,7 +181,8 @@
    "need": 3.75,
    "words": 13,
    "text": "今天就練：邊線內一公尺，放角錐。",
-   "y": null
+   "y": null,
+   "en": "Today: a cone 1 meter inside the sideline."
   },
   {
    "t": [
@@ -183,7 +193,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先打低，再打過角錐。",
-   "y": null
+   "y": null,
+   "en": "Low first, then past the cone. 6 out of 10."
   },
   {
    "t": [
@@ -194,7 +205,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他封住了一邊。",
-   "y": null
+   "y": null,
+   "en": "He covered one side."
   }
  ],
  "labels": [],
@@ -240,7 +252,7 @@
    55.58
   ]
  ],
- "ig": "對手衝到網前，你是不是都打到他手上？\n\n球場寬 8.23 公尺，他手腳全開大概守 5 公尺。\n剩下的 3 公尺，左右各一扇門。\n\n第一球不用急著贏：打低，過網一點點就往下掉，讓他只能往上撈。\n第二球，再走空的那扇門。\n\n今天就練：邊線內一公尺放角錐，10 球過 6 顆就算過關。\n\n你被人上網的時候，第一個念頭是打直線、打斜線，還是放高？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #穿越球 #網球教學",
+ "ig": "對手衝到網前，你是不是都打到他手上？\n\n球場寬 8.23 公尺，他手腳全開大概守 5 公尺。\n剩下的 3 公尺，左右各一扇門。\n\n第一球不用急著贏：打低，過網一點點就往下掉，讓他只能往上撈。\n第二球，再走空的那扇門。\n\n今天就練：邊線內一公尺放角錐，10 球過 6 顆就算過關。\n\n你被人上網的時候，第一個念頭是打直線、打斜線，還是放高？\n\nHe's at the net, and you keep hitting it right to him? 🚪 The court is 8.23 meters wide, and at full stretch he covers about 5. That leaves a door on each side. First ball low, so he has to scoop it up. Second ball through the open door. Down the line, crosscourt or a lob: what's your first thought?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #穿越球 #網球教學",
  "threads": "他衝上來封網，其實只封得住五公尺。\n球場有 8.23 公尺。\n\n第一球打他腳邊，第二球再穿過去。\n\n你被人上網，習慣打直線還是斜線？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -264,5 +276,10 @@
    "Human Kinetics〈Developing a Game Plan〉：passing shot 的重點是把球壓低"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "1d71a405e035052291cd108ca7340fc2a405827a",
+ "en": {
+  "title": "He's at the net. Where do you pass him?",
+  "ig": "He's at the net, and you keep hitting it right to him? 🚪 The court is 8.23 meters wide, and at full stretch he covers about 5. That leaves a door on each side. First ball low, so he has to scoop it up. Second ball through the open door. Down the line, crosscourt or a lob: what's your first thought?"
+ }
 }
