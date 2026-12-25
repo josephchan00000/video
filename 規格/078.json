@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Match on, but the ball isn't drawn yet"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1392,
     1471
-   ]
+   ],
+   "en": "He's a pencil, so he draws the world."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1389,
     1474
-   ]
+   ],
+   "en": "Great swing. There's just no ball yet."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1389,
     1470
-   ]
+   ],
+   "en": "His rival is only drawn to the waist."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1389,
     1474
-   ]
+   ],
+   "en": "Someone colored outside the lines."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1381,
     1482
-   ]
+   ],
+   "en": "Every line he draws makes him shorter."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1381,
     1480
-   ]
+   ],
+   "en": "So he saves the ball for last."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1392,
     1467
-   ]
+   ],
+   "en": "First shot: into the math homework next door."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Then the eraser showed up."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1357,
     1506
-   ]
+   ],
+   "en": "Don't erase it yet."
   }
  ],
  "labels": [
@@ -249,8 +259,13 @@
    49.21
   ]
  ],
- "ig": "比賽開始了，可是球還沒畫。\n\n對手只畫到腰，還是很努力在跑。\n上色的人塗到線外面去了。\n\n鉛筆人每畫一筆就矮一點，所以他把球留到最後，畫得最仔細。\n\n然後橡皮擦來了。\n\n如果只能再畫一樣東西，你會叫他畫什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #手繪",
+ "ig": "比賽開始了，可是球還沒畫。\n\n對手只畫到腰，還是很努力在跑。\n上色的人塗到線外面去了。\n\n鉛筆人每畫一筆就矮一點，所以他把球留到最後，畫得最仔細。\n\n然後橡皮擦來了。\n\n如果只能再畫一樣東西，你會叫他畫什麼？\n\nThe match has started, but the ball isn't drawn yet ✏️ His rival only exists down to the waist and keeps running anyway. Every line makes the pencil shorter, so he saves the ball for last. Then the eraser shows up. If he could draw just one more thing, what should it be?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #手繪",
  "threads": "他是鉛筆，每畫一筆就矮一點。\n\n所以球留到最後才畫。\n\n然後橡皮擦就來了……你會幫誰求情？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "c2ed827f619426eadd92f367cf11e25ee66a21f4",
+ "en": {
+  "title": "Match on, but the ball isn't drawn yet",
+  "ig": "The match has started, but the ball isn't drawn yet ✏️ His rival only exists down to the waist and keeps running anyway. Every line makes the pencil shorter, so he saves the ball for last. Then the eraser shows up. If he could draw just one more thing, what should it be?"
+ }
 }
