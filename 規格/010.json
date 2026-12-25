@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "\"It has never moved.\" It just moved."
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1452,
     1527
-   ]
+   ],
+   "en": "Welcome to the audio guide."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1452,
     1527
-   ]
+   ],
+   "en": "Exhibit 3: a statue."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1452,
     1527
-   ]
+   ],
+   "en": "Date unknown. Made of red clay."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1452,
     1527
-   ]
+   ],
+   "en": "He has never moved."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1452,
     1527
-   ]
+   ],
+   "en": "He… has never moved."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1452,
     1527
-   ]
+   ],
+   "en": "The museum is closing early today."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1452,
     1527
-   ]
+   ],
+   "en": "New exhibits open today."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1452,
     1527
-   ]
+   ],
+   "en": "They're the two from earlier."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1452,
     1527
-   ]
+   ],
+   "en": "Next."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     774,
     925
-   ]
+   ],
+   "en": "He has all the patience in the world."
   }
  ],
  "labels": [],
@@ -227,8 +238,13 @@
    30.46
   ]
  ],
- "ig": "三號展品：石像。\n材質：紅土、耐心。\n語音導覽說，他從來沒有動過。\n\n（燈閃了一下）\n\n四號、五號展品，今天開幕。\n就是剛才那兩位🗿\n\n請勿觸摸。真的。\n你一個人，敢逛到閉館嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪咖球員 #石像",
+ "ig": "三號展品：石像。\n材質：紅土、耐心。\n語音導覽說，他從來沒有動過。\n\n（燈閃了一下）\n\n四號、五號展品，今天開幕。\n就是剛才那兩位🗿\n\n請勿觸摸。真的。\n你一個人，敢逛到閉館嗎？\n\nExhibit 3: a statue. Made of red clay and patience. The audio guide says he has never moved 🗿 The lights flicker, and exhibits 4 and 5 open today.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪咖球員 #石像",
  "threads": "語音導覽：「他從來沒有動過。」\n燈閃了一下。\n\n四號、五號展品今天開幕，就是剛才站在他前面那兩位。\n你一個人，敢逛到閉館嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "9e9468f74beca9b4b3d5b9559da1356f4e2075cc",
+ "en": {
+  "title": "\"It has never moved.\" It just moved.",
+  "ig": "Exhibit 3: a statue. Made of red clay and patience. The audio guide says he has never moved 🗿 The lights flicker, and exhibits 4 and 5 open today."
+ }
 }
