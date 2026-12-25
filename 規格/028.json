@@ -93,7 +93,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What does your fridge do while you sleep?"
   },
   {
    "t": [
@@ -107,7 +108,8 @@
    "y": [
     33,
     109
-   ]
+   ],
+   "en": "Midnight. Everyone's asleep."
   },
   {
    "t": [
@@ -121,7 +123,8 @@
    "y": [
     35,
     130
-   ]
+   ],
+   "en": "Not the fridge."
   },
   {
    "t": [
@@ -135,7 +138,8 @@
    "y": [
     35,
     130
-   ]
+   ],
+   "en": "His opponent: the coffee maker."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "y": [
     35,
     126
-   ]
+   ],
+   "en": "He's had too much. He can't sleep."
   },
   {
    "t": [
@@ -163,7 +168,8 @@
    "y": [
     35,
     130
-   ]
+   ],
+   "en": "The fridge catches with his door."
   },
   {
    "t": [
@@ -177,7 +183,8 @@
    "y": [
     33,
     117
-   ]
+   ],
+   "en": "What comes back isn't always a ball."
   },
   {
    "t": [
@@ -191,7 +198,8 @@
    "y": [
     41,
     167
-   ]
+   ],
+   "en": "An egg."
   },
   {
    "t": [
@@ -205,7 +213,8 @@
    "y": [
     41,
     167
-   ]
+   ],
+   "en": "Ice cubes."
   },
   {
    "t": [
@@ -219,7 +228,8 @@
    "y": [
     37,
     139
-   ]
+   ],
+   "en": "…Yesterday's lunch box."
   },
   {
    "t": [
@@ -233,7 +243,8 @@
    "y": [
     35,
     130
-   ]
+   ],
+   "en": "Someone's coming."
   },
   {
    "t": [
@@ -247,7 +258,8 @@
    "y": [
     35,
     130
-   ]
+   ],
+   "en": "He left the door open."
   },
   {
    "t": [
@@ -261,7 +273,8 @@
    "y": [
     39,
     156
-   ]
+   ],
+   "en": "Please close the door after use."
   }
  ],
  "labels": [],
@@ -287,8 +300,13 @@
    45.0
   ]
  ],
- "ig": "你睡著以後，冰箱都在做什麼？\n\n半夜十二點，大家都睡了。冰箱還沒。\n對手是咖啡機，他喝太多了，睡不著☕\n\n冰箱用門接球。\n還的時候，不一定是球：\n雞蛋。🍳\n冰塊。🧊\n……昨天的便當。🍱\n\n有人來了，全部趴下。\n那個人拿完飲料就走了，沒有關門。\n\n用完，請關門。\n\n你們家忘記關冰箱的，是你，還是別人？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #定格動畫 #冰箱",
+ "ig": "你睡著以後，冰箱都在做什麼？\n\n半夜十二點，大家都睡了。冰箱還沒。\n對手是咖啡機，他喝太多了，睡不著☕\n\n冰箱用門接球。\n還的時候，不一定是球：\n雞蛋。🍳\n冰塊。🧊\n……昨天的便當。🍱\n\n有人來了，全部趴下。\n那個人拿完飲料就走了，沒有關門。\n\n用完，請關門。\n\n你們家忘記關冰箱的，是你，還是別人？\n\nMidnight, and the fridge is still up, playing the coffee maker ☕ He catches with his door. What he sends back isn't always a ball: an egg, ice cubes, yesterday's lunch. Who leaves the fridge open at your place?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #定格動畫 #冰箱",
  "threads": "半夜的廚房，冰箱用門接球，還回去的是雞蛋、冰塊，還有昨天的便當。\n\n然後有人走進來拿飲料，忘了關門。\n用完，請關門。\n\n你們家忘記關冰箱的是誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "d0bef3c67fe94be684552f4d877fcfedb9c5d001",
+ "en": {
+  "title": "What does your fridge do while you sleep?",
+  "ig": "Midnight, and the fridge is still up, playing the coffee maker ☕ He catches with his door. What he sends back isn't always a ball: an egg, ice cubes, yesterday's lunch. Who leaves the fridge open at your place?"
+ }
 }
