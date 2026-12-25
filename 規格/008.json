@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 3,
  "color": "#00F0FF",
- "name": "放小球_偷偷來",
- "file": "影片/008_放小球_偷偷來.mp4",
- "cover": "首圖/008_放小球_偷偷來.jpg",
- "music": "音軌/008_放小球_偷偷來_音樂.m4a",
- "sfx": "音軌/008_放小球_偷偷來_音效.m4a",
- "key": "偷偷放小球",
+ "name": "放小球之前_先騙他你要重打",
+ "file": "影片/008_放小球之前_先騙他你要重打.mp4",
+ "cover": "首圖/008_放小球之前_先騙他你要重打.jpg",
+ "music": "音軌/008_放小球之前_先騙他你要重打_音樂.m4a",
+ "sfx": "音軌/008_放小球之前_先騙他你要重打_音效.m4a",
+ "key": "先騙他",
  "size": [
   1080,
   1920
@@ -69,11 +69,12 @@
    ],
    "need": 4.5,
    "words": 16,
-   "text": "賽末點偷偷放小球／守衛反應得過來嗎？",
+   "text": "放小球之前／先騙他你要重打",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Before a drop shot, fake a big hit"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "Code name: Drop Shot."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1387,
     1485
-   ]
+   ],
+   "en": "Target: 2 meters behind the net."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1385,
     1488
-   ]
+   ],
+   "en": "Cap. Skill: total silence."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1385,
     1488
-   ]
+   ],
+   "en": "The guard: Mr. Double-Check."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "Weakness: he checks everything."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1385,
     1488
-   ]
+   ],
+   "en": "One: pretend to hit it hard."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "He backs up, and the front is empty."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     575,
     1481
-   ]
+   ],
+   "en": "Two: open the face, relax your hand."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     -592,
     1480
-   ]
+   ],
+   "en": "Three: keep the peak on your side."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "First bounce."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1387,
     1485
-   ]
+   ],
+   "en": "Second bounce, still inside the box."
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     1385,
     1489
-   ]
+   ],
+   "en": "\"…Confirmed. Two bounces.\""
   },
   {
    "t": [
@@ -255,7 +268,8 @@
    "y": [
     1403,
     1469
-   ]
+   ],
+   "en": "Today: two bounces before the service line."
   },
   {
    "t": [
@@ -269,7 +283,8 @@
    "y": [
     1184,
     1476
-   ]
+   ],
+   "en": "Shh."
   }
  ],
  "labels": [
@@ -366,7 +381,7 @@
    50.42
   ]
  ],
- "ig": "賽末點，他決定放小球🤫\n\n守衛一名，雷射十二道，一顆戴眼罩的球。\n\n① 先假裝要重擊，他往後退，前場就空了\n② 拍面打開、手放鬆，由上往下輕輕切\n③ 最高點留在自己這邊，過網只高 30 公分\n\n落地離網 1.8 公尺，第二跳還沒出發球線。\n等守衛確認完，已經兩跳了。\n\n今天就練：放小球，看它在對面發球線以前能不能跳兩下。十球進五球，就可以出任務了。\n\n換成你，賽末點敢放嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #放小球",
+ "ig": "賽末點，他決定放小球🤫\n\n守衛一名，雷射十二道，一顆戴眼罩的球。\n\n① 先假裝要重擊，他往後退，前場就空了\n② 拍面打開、手放鬆，由上往下輕輕切\n③ 最高點留在自己這邊，過網只高 30 公分\n\n落地離網 1.8 公尺，第二跳還沒出發球線。\n等守衛確認完，已經兩跳了。\n\n今天就練：放小球，看它在對面發球線以前能不能跳兩下。十球進五球，就可以出任務了。\n\n換成你，賽末點敢放嗎？\n\nMatch point, and he goes for a drop shot 🤫 One guard, twelve lasers, and a ball in a mask. Fake a big hit so they back up. Open the face, relax your hand, and keep the highest point on your side of the net. By the time the guard has checked, it's bounced twice. Would you dare on match point?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #放小球",
  "threads": "賽末點偷偷放小球，過網只高 30 公分。\n\n重點不是手感，是先假裝要重擊。他一退，前場就空了。\n（帽帽，專長：不出聲。……匡！）\n\n換成你，賽末點敢放嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -386,5 +401,10 @@
    "UTR Sports、Human Kinetics《Tennis Skills & Drills》放小球篇"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "9476fd2bfa8809f4ba58a0d6b2bb4b8582d8ad02",
+ "en": {
+  "title": "Before a drop shot, fake a big hit",
+  "ig": "Match point, and he goes for a drop shot 🤫 One guard, twelve lasers, and a ball in a mask. Fake a big hit so they back up. Open the face, relax your hand, and keep the highest point on your side of the net. By the time the guard has checked, it's bounced twice. Would you dare on match point?"
+ }
 }
