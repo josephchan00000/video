@@ -3,12 +3,12 @@
  "series": "霓虹世界檔案",
  "ep": 34,
  "color": "#A855F7",
- "name": "賽末點_耳鳴",
- "file": "影片/096_賽末點_耳鳴.mp4",
- "cover": "首圖/096_賽末點_耳鳴.jpg",
- "music": "音軌/096_賽末點_耳鳴_音樂.m4a",
- "sfx": "音軌/096_賽末點_耳鳴_音效.m4a",
- "key": "聽不到",
+ "name": "全場都在尖叫_你只聽到心跳",
+ "file": "影片/096_全場都在尖叫_你只聽到心跳.mp4",
+ "cover": "首圖/096_全場都在尖叫_你只聽到心跳.jpg",
+ "music": "音軌/096_全場都在尖叫_你只聽到心跳_音樂.m4a",
+ "sfx": "音軌/096_全場都在尖叫_你只聽到心跳_音效.m4a",
+ "key": "只聽到心跳",
  "size": [
   1080,
   1920
@@ -37,11 +37,12 @@
    ],
    "need": 3.75,
    "words": 13,
-   "text": "一萬個人在喊／為什麼我聽不到？",
+   "text": "全場都在尖叫／你只聽到心跳",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "All screaming. You hear just a heartbeat."
   },
   {
    "t": [
@@ -52,7 +53,8 @@
    "need": 3.0,
    "words": 10,
    "text": "一萬個人，在喊我的名字。",
-   "y": null
+   "y": null,
+   "en": "Ten thousand people are screaming my name."
   },
   {
    "t": [
@@ -63,7 +65,8 @@
    "need": 2.25,
    "words": 7,
    "text": "然後，聲音不見了。",
-   "y": null
+   "y": null,
+   "en": "And then the sound is gone."
   },
   {
    "t": [
@@ -74,7 +77,8 @@
    "need": 1.8,
    "words": 4,
    "text": "只剩心跳。",
-   "y": null
+   "y": null,
+   "en": "Just my heartbeat."
   },
   {
    "t": [
@@ -85,7 +89,8 @@
    "need": 2.5,
    "words": 8,
    "text": "全世界，只剩一顆球。",
-   "y": null
+   "y": null,
+   "en": "The whole world is one ball."
   },
   {
    "t": [
@@ -96,7 +101,8 @@
    "need": 1.8,
    "words": 5,
    "text": "它飛得好慢。",
-   "y": null
+   "y": null,
+   "en": "It's flying so slowly."
   },
   {
    "t": [
@@ -107,7 +113,8 @@
    "need": 1.8,
    "words": 1,
    "text": "呼。",
-   "y": null
+   "y": null,
+   "en": "Phew."
   }
  ],
  "labels": [],
@@ -137,8 +144,13 @@
    46.33
   ]
  ],
- "ig": "賽末點。\n\n一萬個人在喊我的名字。然後，聲音不見了。\n只剩心跳，跟一顆飛得好慢的球。\n\n等我聽到聲音的時候，球已經不在我這邊了。\n\n呼。\n\n你最緊張的那一次，耳朵裡聽到什麼？（戴耳機看）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #賽末點 #緊張",
+ "ig": "賽末點。\n\n一萬個人在喊我的名字。然後，聲音不見了。\n只剩心跳，跟一顆飛得好慢的球。\n\n等我聽到聲音的時候，球已經不在我這邊了。\n\n呼。\n\n你最緊張的那一次，耳朵裡聽到什麼？（戴耳機看）\n\nMatch point 🎾 Ten thousand people are screaming my name, and then the sound is gone. Just my heartbeat and one very slow ball. When the noise came back, the ball was already on the other side. (Best with headphones.) What did you hear at your most nervous moment?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #賽末點 #緊張",
  "threads": "賽末點的時候，觀眾的聲音會不見。\n真的會不見，只剩自己的心跳。\n\n你最緊張的那一次，聽到什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "ca9e05a886252e85582c0489361b1e10afc6bdea",
+ "en": {
+  "title": "All screaming. You hear just a heartbeat.",
+  "ig": "Match point 🎾 Ten thousand people are screaming my name, and then the sound is gone. Just my heartbeat and one very slow ball. When the noise came back, the ball was already on the other side. (Best with headphones.) What did you hear at your most nervous moment?"
+ }
 }

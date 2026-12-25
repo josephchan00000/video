@@ -41,7 +41,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A ball goes up. Why does he crack first?"
   },
   {
    "t": [
@@ -55,7 +56,8 @@
    "y": [
     1397,
     1478
-   ]
+   ],
+   "en": "A moonball: slow, high and annoying."
   },
   {
    "t": [
@@ -69,7 +71,8 @@
    "y": [
     1397,
     1478
-   ]
+   ],
+   "en": "On Earth, it takes 2.4 seconds."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "y": [
     1393,
     1479
-   ]
+   ],
+   "en": "A normal ball takes just 0.8."
   },
   {
    "t": [
@@ -97,7 +101,8 @@
    "y": [
     1397,
     1475
-   ]
+   ],
+   "en": "Its job is to make you impatient."
   },
   {
    "t": [
@@ -111,7 +116,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "Three ways to deal with it."
   },
   {
    "t": [
@@ -125,7 +131,8 @@
    "y": [
     1390,
     1482
-   ]
+   ],
+   "en": "Two steps back. Let it drop to your waist."
   },
   {
    "t": [
@@ -139,7 +146,8 @@
    "y": [
     1384,
     1488
-   ]
+   ],
+   "en": "Hit it as soon as it bounces."
   },
   {
    "t": [
@@ -153,7 +161,8 @@
    "y": [
     1393,
     1478
-   ]
+   ],
+   "en": "Or don't let it bounce at all."
   },
   {
    "t": [
@@ -167,7 +176,8 @@
    "y": [
     1384,
     1491
-   ]
+   ],
+   "en": "…Here it comes."
   },
   {
    "t": [
@@ -181,7 +191,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "He's waiting for you to get mad first."
   }
  ],
  "labels": [
@@ -433,7 +444,7 @@
    48.08
   ]
  ],
- "ig": "一般的球，零點八秒就到你面前。月亮球要飛兩點四秒。\n\n多出來那段時間，就是拿來讓你煩的。\n\n三個辦法：退後兩步等它掉到腰、剛彈起來就打、或者根本不讓它落地。\n\n千萬不要做的只有一件：急。\n\n你最怕遇到哪一種對手？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #月亮球 #網球教學",
+ "ig": "一般的球，零點八秒就到你面前。月亮球要飛兩點四秒。\n\n多出來那段時間，就是拿來讓你煩的。\n\n三個辦法：退後兩步等它掉到腰、剛彈起來就打、或者根本不讓它落地。\n\n千萬不要做的只有一件：急。\n\n你最怕遇到哪一種對手？\n\nA normal ball reaches you in 0.8 seconds. A moonball takes 2.4, and that extra time is there to annoy you 🌕 Step back and let it drop to your waist, hit it on the rise, or take it before it bounces. Just don't rush. What kind of opponent drives you crazy?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #月亮球 #網球教學",
  "threads": "月亮球的戰術就是把你煩死。\n\n一般球飛 0.8 秒，它飛 2.4 秒。\n\n退後等、彈起來就打、或在空中直接打掉，三選一。就是不要生氣。\n\n你會選哪一個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -457,5 +468,10 @@
    "用算的：月球重力 1.62 m/s²（NASA）、沒有空氣，往上初速約 34 m/s"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "ca9e05a886252e85582c0489361b1e10afc6bdea",
+ "en": {
+  "title": "A ball goes up. Why does he crack first?",
+  "ig": "A normal ball reaches you in 0.8 seconds. A moonball takes 2.4, and that extra time is there to annoy you 🌕 Step back and let it drop to your waist, hit it on the rise, or take it before it bounces. Just don't rush. What kind of opponent drives you crazy?"
+ }
 }
