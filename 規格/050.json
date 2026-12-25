@@ -57,7 +57,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One ball. How many players can it reach?"
   },
   {
    "t": [
@@ -71,7 +72,8 @@
    "y": [
     1388,
     1488
-   ]
+   ],
+   "en": "Banana hits it to Avocado."
   },
   {
    "t": [
@@ -85,7 +87,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "Avocado hits it to Fridge."
   },
   {
    "t": [
@@ -99,7 +102,8 @@
    "y": [
     1384,
     1492
-   ]
+   ],
+   "en": "Fridge hits it to Snowman."
   },
   {
    "t": [
@@ -113,7 +117,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "Snowman hits it to Toilet Paper."
   },
   {
    "t": [
@@ -127,7 +132,8 @@
    "y": [
     1384,
     1492
-   ]
+   ],
+   "en": "Nobody knows the next player."
   },
   {
    "t": [
@@ -141,7 +147,8 @@
    "y": [
     1384,
     1492
-   ]
+   ],
+   "en": "And nobody drops it."
   },
   {
    "t": [
@@ -155,7 +162,8 @@
    "y": [
     1384,
     1492
-   ]
+   ],
+   "en": "But everybody knows this ball."
   },
   {
    "t": [
@@ -169,7 +177,8 @@
    "y": [
     1393,
     1480
-   ]
+   ],
+   "en": "Video 50. Who gets the next ball?"
   }
  ],
  "labels": [],
@@ -195,8 +204,13 @@
    49.96
   ]
  ],
- "ig": "香蕉打給酪梨，\n酪梨打給冰箱，\n冰箱打給雪人，\n雪人打給衛生紙。\n\n沒有人認識下一個人，也沒有人漏接。\n\n一顆球，五十個人，同一個姿勢。\n這是第五十支影片。\n\n下一球，你想打給誰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #接力 #匹配剪輯",
+ "ig": "香蕉打給酪梨，\n酪梨打給冰箱，\n冰箱打給雪人，\n雪人打給衛生紙。\n\n沒有人認識下一個人，也沒有人漏接。\n\n一顆球，五十個人，同一個姿勢。\n這是第五十支影片。\n\n下一球，你想打給誰？\n\nOne ball, fifty players, one swing 🎾 Banana hits it to Avocado, Avocado to Fridge, Fridge to Snowman, Snowman to Toilet Paper. Nobody knows the next player, and nobody drops it. This is video number 50. Who would you hit the next one to?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #接力 #匹配剪輯",
  "threads": "香蕉打給酪梨，酪梨打給冰箱，冰箱打給雪人……\n一路傳到第五十個人，沒有人漏接。\n\n如果第五十一個是你認識的人，你會傳給誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "9e9468f74beca9b4b3d5b9559da1356f4e2075cc",
+ "en": {
+  "title": "One ball. How many players can it reach?",
+  "ig": "One ball, fifty players, one swing 🎾 Banana hits it to Avocado, Avocado to Fridge, Fridge to Snowman, Snowman to Toilet Paper. Nobody knows the next player, and nobody drops it. This is video number 50. Who would you hit the next one to?"
+ }
 }
