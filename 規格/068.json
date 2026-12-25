@@ -86,7 +86,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Called out. Let's zoom in 1,000 times."
   },
   {
    "t": [
@@ -97,7 +98,8 @@
    "need": 1.8,
    "words": 2,
    "text": "出界！",
-   "y": null
+   "y": null,
+   "en": "Out!"
   },
   {
    "t": [
@@ -108,7 +110,8 @@
    "need": 1.8,
    "words": 4,
    "text": "我要挑戰。",
-   "y": null
+   "y": null,
+   "en": "I challenge."
   },
   {
    "t": [
@@ -122,7 +125,8 @@
    "y": [
     274,
     386
-   ]
+   ],
+   "en": "Down the line is the riskier shot."
   },
   {
    "t": [
@@ -136,7 +140,8 @@
    "y": [
     274,
     386
-   ]
+   ],
+   "en": "Crosscourt is 1.4 m longer."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "need": 2.75,
    "words": 9,
    "text": "網子中間，低十五公分。",
-   "y": null
+   "y": null,
+   "en": "The net is 15 cm lower in the middle."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球短、人站穩，才打直線。",
-   "y": null
+   "y": null,
+   "en": "Short ball, feet set? Then go down the line."
   },
   {
    "t": [
@@ -169,7 +176,8 @@
    "need": 2.75,
    "words": 9,
    "text": "歪兩度，就差七十公分。",
-   "y": null
+   "y": null,
+   "en": "Two degrees off means 70 cm off."
   },
   {
    "t": [
@@ -180,7 +188,8 @@
    "need": 1.8,
    "words": 3,
    "text": "好，放大。",
-   "y": null
+   "y": null,
+   "en": "OK, zoom in."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "need": 1.8,
    "words": 3,
    "text": "再放大。",
-   "y": null
+   "y": null,
+   "en": "Closer."
   },
   {
    "t": [
@@ -202,7 +212,8 @@
    "need": 1.8,
    "words": 3,
    "text": "再放大。",
-   "y": null
+   "y": null,
+   "en": "Closer."
   },
   {
    "t": [
@@ -213,7 +224,8 @@
    "need": 1.8,
    "words": 5,
    "text": "有，壓到我了。",
-   "y": null
+   "y": null,
+   "en": "Yep, it touched me."
   },
   {
    "t": [
@@ -224,7 +236,8 @@
    "need": 1.8,
    "words": 3,
    "text": "兩公釐。",
-   "y": null
+   "y": null,
+   "en": "Two millimeters."
   },
   {
    "t": [
@@ -235,7 +248,8 @@
    "need": 1.8,
    "words": 2,
    "text": "界內！",
-   "y": null
+   "y": null,
+   "en": "In!"
   },
   {
    "t": [
@@ -246,7 +260,8 @@
    "need": 2.5,
    "words": 8,
    "text": "壓到一點點，就算進。",
-   "y": null
+   "y": null,
+   "en": "If it touches the line at all, it's in."
   },
   {
    "t": [
@@ -257,7 +272,8 @@
    "need": 2.75,
    "words": 9,
    "text": "今天練：十顆，八顆斜線。",
-   "y": null
+   "y": null,
+   "en": "Today: ten balls, eight crosscourt."
   },
   {
    "t": [
@@ -268,7 +284,8 @@
    "need": 2.0,
    "words": 6,
    "text": "剩兩顆，等球短。",
-   "y": null
+   "y": null,
+   "en": "Save the last two for short balls."
   }
  ],
  "labels": [
@@ -465,7 +482,7 @@
    52.08
   ]
  ],
- "ig": "裁判喊出界，她舉手挑戰。那就放大一千倍來看🔍\n\n等審查的時候，先講為什麼平常不要一直打直線：\n斜線比直線多 1.38 公尺可以落地，網子中間又低了 15 公分。\n方向歪兩度，落點就差 70 公分。\n\n那她為什麼敢打直線？球短，人也站穩了。\n\n放大。再放大。再放大。\n住在線上的證人說：「有，壓到我了。」\n2 公釐，界內。壓到一點點，就算進。\n\n今天就練：十顆裡面八顆打斜線，剩下兩顆等球短再打直線。\n\n你被喊過最不服氣的一次出界，是哪一球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #出界 #壓線 #斜線",
+ "ig": "裁判喊出界，她舉手挑戰。那就放大一千倍來看🔍\n\n等審查的時候，先講為什麼平常不要一直打直線：\n斜線比直線多 1.38 公尺可以落地，網子中間又低了 15 公分。\n方向歪兩度，落點就差 70 公分。\n\n那她為什麼敢打直線？球短，人也站穩了。\n\n放大。再放大。再放大。\n住在線上的證人說：「有，壓到我了。」\n2 公釐，界內。壓到一點點，就算進。\n\n今天就練：十顆裡面八顆打斜線，剩下兩顆等球短再打直線。\n\n你被喊過最不服氣的一次出界，是哪一球？\n\nThe line judge calls it out. She challenges, so we zoom in a thousand times 🔍 While we wait: crosscourt gives you 1.38 m more court and a net 15 cm lower, so hit most balls there. Go down the line when the ball is short and your feet are set. The witness who lives on the line says: \"Yep, it touched me.\" Two millimeters. In. Which \"out\" call do you still not accept?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #出界 #壓線 #斜線",
  "threads": "裁判喊出界，放大一千倍再看。\n\n住在線上的證人說：「有，壓到我了。」\n\n2 公釐，界內。\n\n你被喊過最不服氣的出界，是哪一球？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -496,5 +513,10 @@
    "住在線上的人",
    "劇情"
   ]
- ]
+ ],
+ "zh": "85eecf1bdc7b2a00fc7f708d49ac45d0c0ad10b6",
+ "en": {
+  "title": "Called out. Let's zoom in 1,000 times.",
+  "ig": "The line judge calls it out. She challenges, so we zoom in a thousand times 🔍 While we wait: crosscourt gives you 1.38 m more court and a net 15 cm lower, so hit most balls there. Go down the line when the ball is short and your feet are set. The witness who lives on the line says: \"Yep, it touched me.\" Two millimeters. In. Which \"out\" call do you still not accept?"
+ }
 }
