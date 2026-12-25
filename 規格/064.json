@@ -53,7 +53,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The night he lost. Who left last?"
   },
   {
    "t": [
@@ -67,7 +68,8 @@
    "y": [
     1386,
     1489
-   ]
+   ],
+   "en": "Six-love, six-love."
   },
   {
    "t": [
@@ -81,7 +83,8 @@
    "y": [
     1386,
     1486
-   ]
+   ],
+   "en": "Everyone went home."
   },
   {
    "t": [
@@ -95,7 +98,8 @@
    "y": [
     1386,
     1487
-   ]
+   ],
+   "en": "He didn't."
   },
   {
    "t": [
@@ -109,7 +113,8 @@
    "y": [
     1395,
     1477
-   ]
+   ],
+   "en": "The last ball, he thought it was going out."
   },
   {
    "t": [
@@ -123,7 +128,8 @@
    "y": [
     1386,
     1487
-   ]
+   ],
+   "en": "It landed on the line."
   },
   {
    "t": [
@@ -137,7 +143,8 @@
    "y": [
     1386,
     1487
-   ]
+   ],
+   "en": "See you tomorrow."
   }
  ],
  "labels": [],
@@ -167,8 +174,13 @@
    50.83
   ]
  ],
- "ig": "六比零，六比零。\n\n燈一盞一盞關掉，大家都回家了。只有他還坐在底線上。\n\n最後一球，他以為會出界。它壓在線上。\n\n你有沒有輸過那種，坐很久才站得起來的一場？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #輸球 #深夜",
+ "ig": "六比零，六比零。\n\n燈一盞一盞關掉，大家都回家了。只有他還坐在底線上。\n\n最後一球，他以為會出界。它壓在線上。\n\n你有沒有輸過那種，坐很久才站得起來的一場？\n\nSix-love, six-love. The lights went off one by one, and everyone went home but him 🌙 He thought the last ball was going out. It landed on the line. Ever had a loss you couldn't get up from?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #輸球 #深夜",
  "threads": "輸球那天，時間真的很慢。\n\n他坐到燈都關了，才把球撿起來。\n\n然後最後那盞燈，自己又亮了一次。\n\n你輸最慘的那次，後來怎麼站起來的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "1ce7aa853343ba4c1985f39d293e46512c413dc0",
+ "en": {
+  "title": "The night he lost. Who left last?",
+  "ig": "Six-love, six-love. The lights went off one by one, and everyone went home but him 🌙 He thought the last ball was going out. It landed on the line. Ever had a loss you couldn't get up from?"
+ }
 }
