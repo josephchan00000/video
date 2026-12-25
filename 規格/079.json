@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Four chairs, three taken. Who's the last?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1326,
     1426
-   ]
+   ],
+   "en": "The team cup takes four players."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1309,
     1395
-   ]
+   ],
+   "en": "After her slice, the ball won't bounce."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1304,
     1399
-   ]
+   ],
+   "en": "You're still thinking. He's already there."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1304,
     1399
-   ]
+   ],
+   "en": "After his smash, there's no ball to pick up."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1326,
     1426
-   ]
+   ],
+   "en": "One more to go."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1328,
     1424
-   ]
+   ],
+   "en": "There's no name on the list."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1257,
     1383
-   ]
+   ],
+   "en": "We're missing you."
   }
  ],
  "labels": [
@@ -276,8 +284,13 @@
    49.54
   ]
  ],
- "ig": "團體盃，要四個人。\n\n第一個，會切的。被她切過的球，不想再彈。\n第二個，會跑的。你還在想，他已經到了。\n第三個，會扣的。他扣下去，就不用撿了。\n\n桌上還有一張牌，蓋著。\n翻過來，沒有寫名字。\n\n還缺一個你。🎾\n\n如果你要組一隊四個人，你自己會是哪一種：會切的、會跑的、會扣的，還是負責買飲料的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #團體賽 #網球隊",
+ "ig": "團體盃，要四個人。\n\n第一個，會切的。被她切過的球，不想再彈。\n第二個，會跑的。你還在想，他已經到了。\n第三個，會扣的。他扣下去，就不用撿了。\n\n桌上還有一張牌，蓋著。\n翻過來，沒有寫名字。\n\n還缺一個你。🎾\n\n如果你要組一隊四個人，你自己會是哪一種：會切的、會跑的、會扣的，還是負責買飲料的？\n\nThe team cup takes four players 🎾 The slicer: after her slice, the ball won't bounce. The runner: he's there before you think. The smasher: no ball left to pick up. The last card has no name on it. Which one would you be, or are you in charge of drinks?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #團體賽 #網球隊",
  "threads": "一個會切，一個會跑，一個會扣。\n四張椅子，坐了三個。\n\n還缺一個你。\n\n你在球隊裡是哪一種：會切、會跑、會扣，還是負責買飲料？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "aa29efc6ba717973f783b4736c2588401f82200d",
+ "en": {
+  "title": "Four chairs, three taken. Who's the last?",
+  "ig": "The team cup takes four players 🎾 The slicer: after her slice, the ball won't bounce. The runner: he's there before you think. The smasher: no ball left to pick up. The last card has no name on it. Which one would you be, or are you in charge of drinks?"
+ }
 }
