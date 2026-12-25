@@ -85,7 +85,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why is this video the same backward?"
   },
   {
    "t": [
@@ -99,7 +100,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "Going is coming, coming is going."
   },
   {
    "t": [
@@ -113,7 +115,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "Front is back, back is front."
   },
   {
    "t": [
@@ -127,7 +130,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "Sand falls down, down falls sand."
   },
   {
    "t": [
@@ -141,7 +145,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "Time awaits man, man awaits time."
   },
   {
    "t": [
@@ -155,7 +160,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "Ball hits man, man hits ball."
   },
   {
    "t": [
@@ -169,7 +175,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "Stop."
   },
   {
    "t": [
@@ -183,7 +190,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "Ball hits man, man hits ball."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "Time awaits man, man awaits time."
   },
   {
    "t": [
@@ -211,7 +220,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "Sand falls down, down falls sand."
   },
   {
    "t": [
@@ -225,7 +235,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "Front is back, back is front."
   },
   {
    "t": [
@@ -239,7 +250,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "Going is coming, coming is going."
   },
   {
    "t": [
@@ -253,7 +265,8 @@
    "y": [
     1314,
     1558
-   ]
+   ],
+   "en": "Play this video backward. It's the same."
   },
   {
    "t": [
@@ -267,7 +280,8 @@
    "y": [
     1323,
     1549
-   ]
+   ],
+   "en": "Back and forth were always the same thing."
   }
  ],
  "labels": [],
@@ -313,8 +327,13 @@
    45.54
   ]
  ],
- "ig": "這支影片，正著放跟倒著放，是一樣的。\n\n畫面一樣，字幕一樣，連鋼琴都一樣。\n「球打人，人打球。」你從後面唸回來看看。\n\n這座球場叫逆秒大劇院，時間會倒退也是很合理的。\n\n你有想到哪一句話，倒過來唸也一樣嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #迴文 #倒著看",
+ "ig": "這支影片，正著放跟倒著放，是一樣的。\n\n畫面一樣，字幕一樣，連鋼琴都一樣。\n「球打人，人打球。」你從後面唸回來看看。\n\n這座球場叫逆秒大劇院，時間會倒退也是很合理的。\n\n你有想到哪一句話，倒過來唸也一樣嗎？\n\nPlay it forward, play it backward: the picture, the words, even the piano are the same ⏳ \"Ball hits man, man hits ball.\" Now read that from the end.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #迴文 #倒著看",
  "threads": "我做了一支倒著放也一模一樣的影片。\n字幕也是：「他等我，我等他。」從後面唸回來，還是他等我，我等他。\n\n你還想得到哪一句？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "8ec7e849b05f4fe0143b6e88b781a01d0fc3c382",
+ "en": {
+  "title": "Why is this video the same backward?",
+  "ig": "Play it forward, play it backward: the picture, the words, even the piano are the same ⏳ \"Ball hits man, man hits ball.\" Now read that from the end."
+ }
 }
