@@ -1,340 +1,441 @@
 {
  "id": "027",
  "series": "霓虹網球教室",
- "ep": 9,
+ "ep": 0,
+ "cap": 2,
  "color": "#00F0FF",
- "name": "他跑得比你慢_為什麼都接得到",
- "file": "影片/027_他跑得比你慢_為什麼都接得到.mp4",
- "cover": "首圖/027_他跑得比你慢_為什麼都接得到.jpg",
- "music": "音軌/027_他跑得比你慢_為什麼都接得到_音樂.m4a",
- "sfx": "音軌/027_他跑得比你慢_為什麼都接得到_音效.m4a",
- "key": "都接得到",
+ "name": "公園阿伯沒在打球_他在遛你",
+ "file": "影片/027_公園阿伯沒在打球_他在遛你.mp4",
+ "cover": "首圖/027_公園阿伯沒在打球_他在遛你.jpg",
+ "music": "音軌/027_公園阿伯沒在打球_他在遛你_音樂.m4a",
+ "sfx": "音軌/027_公園阿伯沒在打球_他在遛你_音效.m4a",
+ "key": "遛你",
  "size": [
   1080,
   1920
  ],
  "fps": 24,
- "seconds": 50.21,
+ "seconds": 54.0,
  "opening": [
   0,
-  4.0
+  3.5
  ],
  "shots": [
   [
    0.0,
-   4.0
+   3.5
   ],
   [
-   4.0,
-   7.42
+   3.5,
+   7.5
   ],
   [
-   7.42,
-   11.0
+   7.5,
+   11.5
   ],
   [
-   11.0,
-   14.21
+   11.5,
+   15.5
   ],
   [
-   14.21,
-   18.08
+   15.5,
+   19.0
   ],
   [
-   18.08,
-   21.71
+   19.0,
+   22.5
   ],
   [
-   21.71,
-   25.29
+   22.5,
+   26.5
   ],
   [
-   25.29,
-   28.71
+   26.5,
+   30.5
   ],
   [
-   28.71,
-   32.08
+   30.5,
+   35.0
   ],
   [
-   32.08,
-   37.92
+   35.0,
+   39.5
   ],
   [
-   37.92,
-   41.08
-  ],
-  [
-   41.08,
+   39.5,
    44.0
   ],
   [
    44.0,
-   50.21
+   48.5
+  ],
+  [
+   48.5,
+   54.0
   ]
  ],
  "lines": [
   {
    "t": [
     0,
-    4.0
+    3.5
    ],
-   "need": 4.0,
-   "words": 14,
-   "text": "他跑得比你慢／為什麼都接得到？",
+   "need": 3.5,
+   "words": 12,
+   "text": "公園阿伯沒在打球／他在遛你",
    "y": [
     1240,
     1560
    ],
-   "en": "He's slower. How does he reach it all?"
+   "en": "He's not playing. He's walking you."
   },
   {
    "t": [
-    4.33,
-    6.83
+    4.0,
+    6.75
    ],
-   "stays": 6.83,
-   "need": 2.5,
-   "words": 8,
-   "text": "從上面看，一看就懂。",
-   "y": [
-    274,
-    394
-   ],
-   "en": "From above, it all makes sense."
+   "stays": 6.75,
+   "need": 2.75,
+   "words": 9,
+   "text": "這個阿伯，幾乎沒在動。",
+   "y": null,
+   "en": "This old man hardly moves."
   },
   {
    "t": [
-    7.71,
-    10.71
+    7.79,
+    10.79
    ],
-   "stays": 10.71,
+   "stays": 10.79,
    "need": 3.0,
    "words": 10,
-   "text": "兔子打完，先跑回正中間。",
-   "y": [
-    283,
-    384
-   ],
-   "en": "Rabbit hits, then runs to the middle."
+   "text": "你呢？前面，後面，前面，後面。",
+   "y": null,
+   "en": "And you? Front, back, front, back."
   },
   {
    "t": [
-    11.33,
-    13.83
+    11.83,
+    14.83
    ],
-   "stays": 13.83,
-   "need": 2.5,
-   "words": 8,
-   "text": "烏龜打完，只走一步。",
-   "y": [
-    274,
-    394
-   ],
-   "en": "Turtle hits, then takes one step."
-  },
-  {
-   "t": [
-    14.5,
-    17.75
-   ],
-   "stays": 17.75,
-   "need": 3.25,
-   "words": 11,
-   "text": "他能打的範圍，是一個扇形。",
-   "y": [
-    287,
-    377
-   ],
-   "en": "All the shots he can hit form a fan."
-  },
-  {
-   "t": [
-    18.42,
-    21.42
-   ],
-   "stays": 21.42,
+   "stays": 14.83,
    "need": 3.0,
    "words": 10,
-   "text": "站在扇形的正中間，就好。",
-   "y": [
-    283,
-    376
-   ],
-   "en": "Just stand in the middle of the fan."
+   "text": "六顆球，你跑了六十公尺。",
+   "y": null,
+   "en": "Six balls. You ran 60 meters."
   },
   {
    "t": [
-    22.0,
-    24.75
+    15.79,
+    18.54
    ],
-   "stays": 24.75,
+   "stays": 18.54,
    "need": 2.75,
    "words": 9,
-   "text": "打斜線，跑 2.5 公尺。",
-   "y": [
-    274,
-    389
-   ],
-   "en": "Hit crosscourt: run 2.5 m."
+   "text": "「他沒在打球，他在遛你。」",
+   "y": null,
+   "en": "\"He's not playing. He's walking you.\""
   },
   {
    "t": [
-    25.62,
-    28.38
+    19.33,
+    21.83
    ],
-   "stays": 28.38,
-   "need": 2.75,
-   "words": 9,
-   "text": "打直線，跑 4.5 公尺。",
-   "y": [
-    274,
-    389
-   ],
-   "en": "Hit down the line: run 4.5 m."
-  },
-  {
-   "t": [
-    29.0,
-    31.75
-   ],
-   "stays": 31.75,
-   "need": 2.75,
-   "words": 9,
-   "text": "對手碰球之前，先站定。",
-   "y": [
-    279,
-    385
-   ],
-   "en": "Be set before he touches the ball."
-  },
-  {
-   "t": [
-    38.21,
-    40.71
-   ],
-   "stays": 40.71,
+   "stays": 21.83,
    "need": 2.5,
    "words": 8,
-   "text": "兔子，跑出一碗泡麵。",
-   "y": [
-    274,
-    394
-   ],
-   "en": "Rabbit ran a bowl of noodles."
+   "text": "而且，你還會叼回來。",
+   "y": null,
+   "en": "And you even bring it back."
   },
   {
    "t": [
-    41.42,
-    43.67
+    22.83,
+    25.83
    ],
-   "stays": 43.67,
+   "stays": 25.83,
+   "need": 3.0,
+   "words": 10,
+   "text": "問題是，你一直急著回家。",
+   "y": null,
+   "en": "The problem: you keep hurrying home."
+  },
+  {
+   "t": [
+    26.92,
+    29.92
+   ],
+   "stays": 29.92,
+   "need": 3.0,
+   "words": 10,
+   "text": "剛到家，他又放一顆短的。",
+   "y": null,
+   "en": "Just home, and he drops another one."
+  },
+  {
+   "t": [
+    30.83,
+    33.33
+   ],
+   "stays": 33.33,
+   "need": 2.5,
+   "words": 8,
+   "text": "追到了，推深，推直線。",
+   "y": [
+    1080,
+    1179
+   ],
+   "en": "Got it? Push it deep, down the line."
+  },
+  {
+   "t": [
+    35.33,
+    38.08
+   ],
+   "stays": 38.08,
+   "need": 2.75,
+   "words": 9,
+   "text": "然後，留在前面，別回家。",
+   "y": null,
+   "en": "Then stay up front. Don't go home."
+  },
+  {
+   "t": [
+    39.79,
+    42.04
+   ],
+   "stays": 42.04,
    "need": 2.25,
    "words": 7,
-   "text": "烏龜，跑出一朵花。",
-   "y": [
-    270,
-    389
-   ],
-   "en": "Turtle ran a flower."
+   "text": "他只剩一招：挑高。",
+   "y": null,
+   "en": "He has one trick left: the lob."
   },
   {
    "t": [
-    44.29,
-    46.29
+    44.33,
+    47.58
    ],
-   "stays": 50.09,
+   "stays": 47.58,
+   "need": 3.25,
+   "words": 11,
+   "text": "今天練：放短，推深，留下，十次。",
+   "y": [
+    500,
+    1364
+   ],
+   "en": "Today: short, deep, stay. Ten times."
+  },
+  {
+   "t": [
+    48.92,
+    50.92
+   ],
+   "stays": 50.92,
    "need": 2.0,
    "words": 6,
-   "text": "今天就練這個",
-   "y": [
-    270,
-    396
-   ],
-   "en": "Practice this today"
+   "text": "隔天早上六點。",
+   "y": null,
+   "en": "Next morning, 6 a.m."
   },
   {
    "t": [
-    46.5,
-    50.0
+    51.79,
+    53.59
    ],
-   "stays": 50.09,
-   "need": 3.5,
-   "words": 12,
-   "text": "打完斜線，停在中線旁邊一步。",
-   "y": [
-    406,
-    491
-   ],
-   "en": "After a crosscourt, stop a step off center."
+   "stays": 53.59,
+   "need": 1.8,
+   "words": 2,
+   "text": "「……走吧。」",
+   "y": null,
+   "en": "\"...Let's go.\""
   }
  ],
  "labels": [
   {
    "t": [
-    4.0,
-    50.24
+    11.75,
+    15.49
    ],
-   "text": "網球教室 09",
+   "text": "今日遛狗",
    "y": [
-    152,
-    200
+    148,
+    229
    ]
   },
   {
    "t": [
-    4.0,
-    50.24
+    11.75,
+    15.49
    ],
-   "text": "跑位",
+   "text": "阿伯 2 公尺",
    "y": [
-    152,
-    200
+    294,
+    348
+   ]
+  },
+  {
+   "t": [
+    11.75,
+    15.49
+   ],
+   "text": "便便 0 次",
+   "y": [
+    294,
+    348
+   ]
+  },
+  {
+   "t": [
+    21.12,
+    22.37
+   ],
+   "text": "好乖。",
+   "y": [
+    528,
+    632
+   ]
+  },
+  {
+   "t": [
+    24.5,
+    26.37
+   ],
+   "text": "10 公尺",
+   "y": [
+    1279,
+    1380
+   ]
+  },
+  {
+   "t": [
+    28.62,
+    29.37
+   ],
+   "text": "咚。",
+   "y": [
+    947,
+    1073
+   ]
+  },
+  {
+   "t": [
+    36.62,
+    39.37
+   ],
+   "text": "發球線前兩步",
+   "y": [
+    343,
+    440
+   ]
+  },
+  {
+   "t": [
+    44.25,
+    48.49
+   ],
+   "text": "今日遛阿伯",
+   "y": [
+    148,
+    229
+   ]
+  },
+  {
+   "t": [
+    44.25,
+    48.49
+   ],
+   "text": "你 兩步",
+   "y": [
+    294,
+    348
+   ]
+  },
+  {
+   "t": [
+    44.25,
+    48.49
+   ],
+   "text": "便便 0 次",
+   "y": [
+    294,
+    348
    ]
   }
  ],
  "free": [
   [
-   6.83,
-   7.71
+   6.75,
+   7.79
   ],
   [
-   24.75,
-   25.62
+   10.79,
+   11.83
   ],
   [
-   31.75,
-   38.21
+   14.83,
+   15.79
+  ],
+  [
+   21.83,
+   22.83
+  ],
+  [
+   25.83,
+   26.92
+  ],
+  [
+   29.92,
+   30.83
+  ],
+  [
+   33.33,
+   35.33
+  ],
+  [
+   38.08,
+   39.79
+  ],
+  [
+   42.04,
+   44.33
+  ],
+  [
+   47.58,
+   48.92
+  ],
+  [
+   50.92,
+   51.79
   ]
  ],
- "ig": "兔子跑得比較快，為什麼輸給烏龜？🐢🐇\n\n從正上方看，一看就懂：\n兔子打完，每次都先跑回正中間。\n烏龜打完，只走一步。\n\n重點在「扇形」：對手能打的範圍是一個扇形，站在扇形的正中間就好，那裡通常不是球場的正中間。\n\n① 打斜線：回位跑 2.5 公尺，停在中線旁邊一步（你打球的那一側）\n② 打直線：要跑 4.5 公尺，過了中線再一步\n③ 對手碰球之前，先站定\n\n最後，兔子跑出一碗泡麵，烏龜跑出一朵花🌸\n\n你在場上比較像兔子，還是烏龜？\n\nWhy does the turtle reach everything? He doesn't run back to the middle of the court. He stands in the middle of the fan of shots you can hit 🐢 After a crosscourt, stop one step off center, and be set before he hits.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #龜兔賽跑",
- "threads": "從正上方看網球，才知道為什麼有人一直跑一直輸。\n\n打完別急著回正中間。打斜線，停在中線旁邊一步就好；打直線才要跑過中線。\n同一場球，兔子跑出一碗泡麵，烏龜跑出一朵花。\n\n你比較像哪一隻？\n\n#獨立遊戲開發 #霓虹破發",
+ "ig": "公園阿伯沒在打球，他在遛你。🐕\n\n這個阿伯，幾乎沒在動。\n你呢？前面，後面，前面，後面。\n六顆球，你跑了六十公尺。\n而且，你還會把球叼回來。\n\n問題是，你追到短球以後，一直急著回家。\n剛跑回底線，他又放一顆短的。\n\n把繩子剪斷，三個動作：\n1️⃣ 追到了，推深，推直線\n2️⃣ 留在前面，別回家（發球線前兩步）\n3️⃣ 他只剩一招，挑高。你已經在等了\n\n今天練：請朋友放短，你推深、留下，十次。\n\n傳給那個常常被公園阿伯遛的人。\n\nThe old man at the park isn't playing tennis. He's walking you. 🐕 Six balls, 60 meters for you, two steps for him. The mistake: you reach the drop shot and hurry home, and he drops another one. Next time push it deep, down the line, and stay up front, two steps inside the service line. All he has left is the lob, and you're waiting for it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #放小球",
+ "threads": "公園阿伯沒在打球，他在遛你。\n\n六顆球，你跑了六十公尺，他走了兩步。\n\n你錯在哪裡？追到短球，就急著跑回底線。剛到家，他又放一顆短的。\n\n下次追到了：推深，推直線，然後留在前面，發球線前兩步。\n他就只剩一招，挑高。\n\n隔天早上六點，你自己叼著繩子去找他。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
-   "站在對手能打的角度的正中間（角平分線）",
-   "Cochet 1933 的角度理論；Scientific Reports 2024（PMC10858201）用現代方法重新驗證"
+   "追到放短球，推深、推直線，再守住網前",
+   "The Tennis Tribe〈How to Hit a Drop Shot〉：好手常把放短球推深、推直線，這樣最守得住網前；另一招是再放一顆短的回去"
   ],
   [
-   "打斜線回位跑 2.5 公尺、打直線跑 4.5 公尺",
-   "用球場尺寸算的：對手在角落（離中線 3.5 公尺），能打到單打邊線和發球線邊上，角平分線落在中線旁邊約 1 公尺"
+   "打完短球不要急著跑回底線",
+   "TennisOne〈Short Ball〉：打完短球想退回底線，多半來不及，就留在網前"
   ],
   [
-   "斜線停在中線旁邊、直線要過中線",
-   "Tennis.com：打斜線回到中線旁幾呎，打直線要再過中線幾步"
+   "放短之後接挑高，是一套固定打法",
+   "Human Kinetics〈Strategies give players a competitive edge〉：先放短把人叫上來，再挑高過頭；Sportplan 的練習也有放短接挑高"
   ],
   [
-   "對手碰球前先站定",
-   "分腿跳的共識（同 EP07）"
+   "不要貼網站，退到發球線附近，高球才打得到",
+   "TennisOne〈Shrinking the Court〉：貼著網站會一直被挑高，退到發球線附近就能把高球打掉。片中站在發球線前兩步（離網 5 公尺），下一顆短球三公尺內就到"
   ],
   [
-   "151 公尺和 62 公尺",
-   "片子裡兩個人的路線真的加起來的長度"
+   "一趟 10 公尺，六趟 60 公尺",
+   "自己算的：底線後一公尺（離網 12.9 公尺）跑到網前三公尺，一趟 9.95 公尺"
   ]
  ],
- "cap": 2,
- "zh": "fd64f5a12d9381b081c8542044c4348bafcc766a",
  "en": {
-  "title": "He's slower. How does he reach it all?",
-  "ig": "Why does the turtle reach everything? He doesn't run back to the middle of the court. He stands in the middle of the fan of shots you can hit 🐢 After a crosscourt, stop one step off center, and be set before he hits."
+  "title": "He's not playing. He's walking you.",
+  "ig": "The old man at the park isn't playing tennis. He's walking you. 🐕 Six balls, 60 meters for you, two steps for him. The mistake: you reach the drop shot and hurry home, and he drops another one. Next time push it deep, down the line, and stay up front, two steps inside the service line. All he has left is the lob, and you're waiting for it."
  }
 }
