@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 9,
  "color": "#00F0FF",
- "name": "跑位_兔子和烏龜",
- "file": "影片/027_跑位_兔子和烏龜.mp4",
- "cover": "首圖/027_跑位_兔子和烏龜.jpg",
- "music": "音軌/027_跑位_兔子和烏龜_音樂.m4a",
- "sfx": "音軌/027_跑位_兔子和烏龜_音效.m4a",
- "key": "輸給烏龜",
+ "name": "他跑得比你慢_為什麼都接得到",
+ "file": "影片/027_他跑得比你慢_為什麼都接得到.mp4",
+ "cover": "首圖/027_他跑得比你慢_為什麼都接得到.jpg",
+ "music": "音軌/027_他跑得比你慢_為什麼都接得到_音樂.m4a",
+ "sfx": "音軌/027_他跑得比你慢_為什麼都接得到_音效.m4a",
+ "key": "都接得到",
  "size": [
   1080,
   1920
@@ -81,11 +81,12 @@
    ],
    "need": 4.0,
    "words": 14,
-   "text": "兔子跑得比較快／為什麼輸給烏龜？",
+   "text": "他跑得比你慢／為什麼都接得到？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He's slower. How does he reach it all?"
   },
   {
    "t": [
@@ -99,7 +100,8 @@
    "y": [
     274,
     394
-   ]
+   ],
+   "en": "From above, it all makes sense."
   },
   {
    "t": [
@@ -113,7 +115,8 @@
    "y": [
     283,
     384
-   ]
+   ],
+   "en": "Rabbit hits, then runs to the middle."
   },
   {
    "t": [
@@ -127,7 +130,8 @@
    "y": [
     274,
     394
-   ]
+   ],
+   "en": "Turtle hits, then takes one step."
   },
   {
    "t": [
@@ -141,7 +145,8 @@
    "y": [
     287,
     377
-   ]
+   ],
+   "en": "All the shots he can hit form a fan."
   },
   {
    "t": [
@@ -155,7 +160,8 @@
    "y": [
     283,
     376
-   ]
+   ],
+   "en": "Just stand in the middle of the fan."
   },
   {
    "t": [
@@ -169,7 +175,8 @@
    "y": [
     274,
     389
-   ]
+   ],
+   "en": "Hit crosscourt: run 2.5 m."
   },
   {
    "t": [
@@ -183,7 +190,8 @@
    "y": [
     274,
     389
-   ]
+   ],
+   "en": "Hit down the line: run 4.5 m."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "y": [
     279,
     385
-   ]
+   ],
+   "en": "Be set before he touches the ball."
   },
   {
    "t": [
@@ -211,7 +220,8 @@
    "y": [
     274,
     394
-   ]
+   ],
+   "en": "Rabbit ran a bowl of noodles."
   },
   {
    "t": [
@@ -225,7 +235,8 @@
    "y": [
     270,
     389
-   ]
+   ],
+   "en": "Turtle ran a flower."
   },
   {
    "t": [
@@ -239,7 +250,8 @@
    "y": [
     270,
     396
-   ]
+   ],
+   "en": "Practice this today"
   },
   {
    "t": [
@@ -253,7 +265,8 @@
    "y": [
     406,
     491
-   ]
+   ],
+   "en": "After a crosscourt, stop a step off center."
   }
  ],
  "labels": [
@@ -294,7 +307,7 @@
    38.21
   ]
  ],
- "ig": "兔子跑得比較快，為什麼輸給烏龜？🐢🐇\n\n從正上方看，一看就懂：\n兔子打完，每次都先跑回正中間。\n烏龜打完，只走一步。\n\n重點在「扇形」：對手能打的範圍是一個扇形，站在扇形的正中間就好，那裡通常不是球場的正中間。\n\n① 打斜線：回位跑 2.5 公尺，停在中線旁邊一步（你打球的那一側）\n② 打直線：要跑 4.5 公尺，過了中線再一步\n③ 對手碰球之前，先站定\n\n最後，兔子跑出一碗泡麵，烏龜跑出一朵花🌸\n\n你在場上比較像兔子，還是烏龜？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #龜兔賽跑",
+ "ig": "兔子跑得比較快，為什麼輸給烏龜？🐢🐇\n\n從正上方看，一看就懂：\n兔子打完，每次都先跑回正中間。\n烏龜打完，只走一步。\n\n重點在「扇形」：對手能打的範圍是一個扇形，站在扇形的正中間就好，那裡通常不是球場的正中間。\n\n① 打斜線：回位跑 2.5 公尺，停在中線旁邊一步（你打球的那一側）\n② 打直線：要跑 4.5 公尺，過了中線再一步\n③ 對手碰球之前，先站定\n\n最後，兔子跑出一碗泡麵，烏龜跑出一朵花🌸\n\n你在場上比較像兔子，還是烏龜？\n\nWhy does the turtle reach everything? He doesn't run back to the middle of the court. He stands in the middle of the fan of shots you can hit 🐢 After a crosscourt, stop one step off center, and be set before he hits.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #龜兔賽跑",
  "threads": "從正上方看網球，才知道為什麼有人一直跑一直輸。\n\n打完別急著回正中間。打斜線，停在中線旁邊一步就好；打直線才要跑過中線。\n同一場球，兔子跑出一碗泡麵，烏龜跑出一朵花。\n\n你比較像哪一隻？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -318,5 +331,10 @@
    "片子裡兩個人的路線真的加起來的長度"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "fd64f5a12d9381b081c8542044c4348bafcc766a",
+ "en": {
+  "title": "He's slower. How does he reach it all?",
+  "ig": "Why does the turtle reach everything? He doesn't run back to the middle of the court. He stands in the middle of the fan of shots you can hit 🐢 After a crosscourt, stop one step off center, and be set before he hits."
+ }
 }

@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Those two: which one is upside down?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1384,
     1491
-   ]
+   ],
+   "en": "This court has no floor."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1382,
     1493
-   ]
+   ],
+   "en": "Next to it is a black hole."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "Down is wherever your feet are."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1393,
     1480
-   ]
+   ],
+   "en": "She thinks he's on the ceiling."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1382,
     1491
-   ]
+   ],
+   "en": "He thinks the same about her."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1393,
     1480
-   ]
+   ],
+   "en": "Halfway across, up and down swap."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1399,
     1474
-   ]
+   ],
+   "en": "Forget which way is down. Just hit it."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1396,
     1477
-   ]
+   ],
+   "en": "That ring of light? All the lost balls."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1382,
     1491
-   ]
+   ],
+   "en": "Turn your phone upside down."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     426,
     537
-   ]
+   ],
+   "en": "Now the other one is upside down."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     426,
     537
-   ]
+   ],
+   "en": "OK, you can turn it back."
   }
  ],
  "labels": [],
@@ -265,8 +277,13 @@
    48.0
   ]
  ],
- "ig": "他們兩個，誰是倒過來的？🙃\n\n這座球場，沒有地板。\n旁邊，是一顆黑洞。\n\n腳踩到的，就是下面。\n她覺得，對手在天花板上。\n對手，也這樣覺得。\n\n球飛到一半，上下會交換。\n所以別管哪邊是下面，球來了就打。\n\n（旁邊那圈光，都是打丟的球。）\n\n最後，把手機倒過來📱\n現在，換另一個人倒著。\n\n……好，可以轉回來了。\n\n老實說，你剛剛有沒有真的把手機倒過來？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #黑洞 #宇宙",
+ "ig": "他們兩個，誰是倒過來的？🙃\n\n這座球場，沒有地板。\n旁邊，是一顆黑洞。\n\n腳踩到的，就是下面。\n她覺得，對手在天花板上。\n對手，也這樣覺得。\n\n球飛到一半，上下會交換。\n所以別管哪邊是下面，球來了就打。\n\n（旁邊那圈光，都是打丟的球。）\n\n最後，把手機倒過來📱\n現在，換另一個人倒著。\n\n……好，可以轉回來了。\n\n老實說，你剛剛有沒有真的把手機倒過來？\n\nThis court has no floor, and there's a black hole next to it. She thinks he's on the ceiling. He thinks she is 🙃 Now turn your phone upside down. Did you really do it?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #黑洞 #宇宙",
  "threads": "兩座球場面對面，中間一顆黑洞。她覺得對手在天花板上，對手也這樣覺得。\n\n影片最後要把手機倒過來看，字才讀得懂。\n（旁邊那圈光，都是打丟的球。）\n\n老實說，你有倒過來嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "fd64f5a12d9381b081c8542044c4348bafcc766a",
+ "en": {
+  "title": "Those two: which one is upside down?",
+  "ig": "This court has no floor, and there's a black hole next to it. She thinks he's on the ceiling. He thinks she is 🙃 Now turn your phone upside down. Did you really do it?"
+ }
 }
