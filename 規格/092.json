@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The cheapest seat sees a different match"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1340,
     1459
-   ]
+   ],
+   "en": "This is the cheapest ticket here."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1340,
     1459
-   ]
+   ],
+   "en": "They're only this big."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1340,
     1459
-   ]
+   ],
+   "en": "So I brought binoculars."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1340,
     1459
-   ]
+   ],
+   "en": "Near and far disappeared."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1340,
     1459
-   ]
+   ],
+   "en": "The ball hung between them."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1340,
     1459
-   ]
+   ],
+   "en": "It looked like a dance."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1340,
     1459
-   ]
+   ],
+   "en": "The front row sees who wins."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1357,
     1443
-   ]
+   ],
+   "en": "The last row sees them standing together."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1228,
     1512
-   ]
+   ],
+   "en": "The cheapest ticket, the best angle."
   }
  ],
  "labels": [],
@@ -237,7 +247,12 @@
    47.08
   ]
  ],
- "ig": "這張票，全場最便宜。\n他們只有這麼小，所以我帶了望遠鏡。\n\n然後，遠近不見了。\n兩個人明明隔著一整座球場，\n從這裡看，球就停在他們中間，像在跳舞。\n\n前排的人，看到誰贏。\n最後一排，看到他們站在一起。\n\n最便宜的票，最好的角度。\n\n看比賽你會買前排，還是最後一排？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #看台 #長焦",
+ "ig": "這張票，全場最便宜。\n他們只有這麼小，所以我帶了望遠鏡。\n\n然後，遠近不見了。\n兩個人明明隔著一整座球場，\n從這裡看，球就停在他們中間，像在跳舞。\n\n前排的人，看到誰贏。\n最後一排，看到他們站在一起。\n\n最便宜的票，最好的角度。\n\n看比賽你會買前排，還是最後一排？\n\nThis was the cheapest ticket in the whole arena, so I brought binoculars 🔭 Then near and far disappeared. They were a whole court apart, but from here the ball hung between them, and it looked like a dance. Front row or last row: which would you buy?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #看台 #長焦",
  "threads": "最後一排帶望遠鏡看比賽，遠近會不見。\n兩個對手像站在同一個地方，球停在中間，像在跳舞。\n\n最便宜的票，最好的角度。\n你會買前排，還是最後一排？\n\n#獨立遊戲開發 #霓虹破發",
- "facts": []
+ "facts": [],
+ "zh": "c55b0b7831814e3ae92a61db416db6cf086611ab",
+ "en": {
+  "title": "The cheapest seat sees a different match",
+  "ig": "This was the cheapest ticket in the whole arena, so I brought binoculars 🔭 Then near and far disappeared. They were a whole court apart, but from here the ball hung between them, and it looked like a dance. Front row or last row: which would you buy?"
+ }
 }

@@ -45,7 +45,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "1,000 balls at the pier. One photo."
   },
   {
    "t": [
@@ -59,7 +60,8 @@
    "y": [
     425,
     522
-   ]
+   ],
+   "en": "Into the net."
   },
   {
    "t": [
@@ -73,7 +75,8 @@
    "y": [
     425,
     522
-   ]
+   ],
+   "en": "Out."
   },
   {
    "t": [
@@ -87,7 +90,8 @@
    "y": [
     425,
     522
-   ]
+   ],
+   "en": "Still out."
   },
   {
    "t": [
@@ -101,7 +105,8 @@
    "y": [
     425,
     522
-   ]
+   ],
+   "en": "Blisters now."
   },
   {
    "t": [
@@ -115,7 +120,8 @@
    "y": [
     425,
     522
-   ]
+   ],
+   "en": "The last boat left."
   },
   {
    "t": [
@@ -129,7 +135,8 @@
    "y": [
     425,
     522
-   ]
+   ],
+   "en": "The Ferris wheel went dark."
   },
   {
    "t": [
@@ -143,7 +150,8 @@
    "y": [
     425,
     522
-   ]
+   ],
+   "en": "It's almost dawn."
   },
   {
    "t": [
@@ -154,7 +162,8 @@
    "need": 2.25,
    "words": 7,
    "text": "1,000 球，一個落點。",
-   "y": null
+   "y": null,
+   "en": "1,000 balls, one landing spot."
   },
   {
    "t": [
@@ -165,7 +174,8 @@
    "need": 2.25,
    "words": 7,
    "text": "曝光時間，六小時。",
-   "y": null
+   "y": null,
+   "en": "Exposure time: six hours."
   }
  ],
  "labels": [
@@ -213,8 +223,13 @@
    26.62
   ]
  ],
- "ig": "這張照片，曝光了一整晚📷\n\n第 1 球，掛網。\n第 2 球，出界。\n第 100 球，手起泡了。\n第 300 球，最後一班船開走了。\n第 900 球，天快亮了。\n998、999、1000。\n\n一千球，練的只有一件事：讓它們疊在一起。\n\n你練最久的一次，是打到手痠，還是打到被趕走？\n\n（一千條光，都是用空氣阻力和旋轉公式一球一球算的）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #凜 #長曝光",
+ "ig": "這張照片，曝光了一整晚📷\n\n第 1 球，掛網。\n第 2 球，出界。\n第 100 球，手起泡了。\n第 300 球，最後一班船開走了。\n第 900 球，天快亮了。\n998、999、1000。\n\n一千球，練的只有一件事：讓它們疊在一起。\n\n你練最久的一次，是打到手痠，還是打到被趕走？\n\n（一千條光，都是用空氣阻力和旋轉公式一球一球算的）\n\nThis photo was exposed all night long 📷 Ball 1, into the net. Ball 2, out. Ball 100, blisters. Ball 300, the last boat left. Ball 900, almost dawn. A thousand balls, just to stack them all on one spot. What ended your longest practice: a sore arm, or the lights going out?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #凜 #長曝光",
  "threads": "快門開了一整晚，她打了一千球，光全部疊在同一條線上。\n\n第 1 球掛網，第 2 球出界，第 900 球天快亮了。\n你練最久的一次，打到幾點？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "c55b0b7831814e3ae92a61db416db6cf086611ab",
+ "en": {
+  "title": "1,000 balls at the pier. One photo.",
+  "ig": "This photo was exposed all night long 📷 Ball 1, into the net. Ball 2, out. Ball 100, blisters. Ball 300, the last boat left. Ball 900, almost dawn. A thousand balls, just to stack them all on one spot. What ended your longest practice: a sore arm, or the lights going out?"
+ }
 }

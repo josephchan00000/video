@@ -49,7 +49,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Seven faces on the wall. Who's eighth?"
   },
   {
    "t": [
@@ -63,7 +64,8 @@
    "y": [
     1390,
     1482
-   ]
+   ],
+   "en": "There are seven faces on this wall."
   },
   {
    "t": [
@@ -77,7 +79,8 @@
    "y": [
     1386,
     1486
-   ]
+   ],
+   "en": "Same crime: making people lose."
   },
   {
    "t": [
@@ -91,7 +94,8 @@
    "y": [
     1381,
     1491
-   ]
+   ],
+   "en": "Kai won't let you pass."
   },
   {
    "t": [
@@ -105,7 +109,8 @@
    "y": [
     1381,
     1491
-   ]
+   ],
+   "en": "Sarah asks the wind for help."
   },
   {
    "t": [
@@ -119,7 +124,8 @@
    "y": [
     1381,
     1493
-   ]
+   ],
+   "en": "The Statue never misses."
   },
   {
    "t": [
@@ -133,7 +139,8 @@
    "y": [
     1381,
     1491
-   ]
+   ],
+   "en": "Gale hits three shots and leaves."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "y": [
     1381,
     1491
-   ]
+   ],
+   "en": "The Master arrives with thunder."
   },
   {
    "t": [
@@ -161,7 +169,8 @@
    "y": [
     1381,
     1491
-   ]
+   ],
+   "en": "Silver Fox fakes a sore leg."
   },
   {
    "t": [
@@ -175,7 +184,8 @@
    "y": [
     1381,
     1491
-   ]
+   ],
+   "en": "Rin keeps saying \"one more ball.\""
   },
   {
    "t": [
@@ -189,7 +199,8 @@
    "y": [
     1381,
     1491
-   ]
+   ],
+   "en": "The eighth one is blank."
   },
   {
    "t": [
@@ -203,7 +214,8 @@
    "y": [
     1381,
     1492
-   ]
+   ],
+   "en": "You're next."
   }
  ],
  "labels": [],
@@ -249,8 +261,13 @@
    44.33
   ]
  ],
- "ig": "這面牆上，貼了七個人。\n罪名都一樣：讓人輸球。\n\n阿凱，不讓你過。\n莎拉，叫風幫忙。\n石像，從來不失誤。\n疾風，打三拍就走。\n館主，跟雷一起到。\n銀狐，假裝腿痛。\n凜，一直說再一球。\n\n第八張是空的。\n看清楚那個影子。\n\n你的罪名會寫什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #西部片 #通緝令",
+ "ig": "這面牆上，貼了七個人。\n罪名都一樣：讓人輸球。\n\n阿凱，不讓你過。\n莎拉，叫風幫忙。\n石像，從來不失誤。\n疾風，打三拍就走。\n館主，跟雷一起到。\n銀狐，假裝腿痛。\n凜，一直說再一球。\n\n第八張是空的。\n看清楚那個影子。\n\n你的罪名會寫什麼？\n\nSeven faces on this wall, all wanted for the same crime: making people lose 🤠 Kai won't let you pass. Sarah asks the wind for help. The Statue never misses. Rin keeps saying \"one more ball.\" The eighth poster is blank, so take a good look at that shadow. What would your crime be?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #西部片 #通緝令",
  "threads": "七張通緝令，罪名都是讓人輸球。\n其中一個是「假裝腿痛」。\n\n第八張是空的，下面寫：罪名，還沒開始。\n\n如果貼的是你，你的罪名是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "c55b0b7831814e3ae92a61db416db6cf086611ab",
+ "en": {
+  "title": "Seven faces on the wall. Who's eighth?",
+  "ig": "Seven faces on this wall, all wanted for the same crime: making people lose 🤠 Kai won't let you pass. Sarah asks the wind for help. The Statue never misses. Rin keeps saying \"one more ball.\" The eighth poster is blank, so take a good look at that shadow. What would your crime be?"
+ }
 }
