@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A robot looks at you. What does it see?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "System starting."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1393,
     1481
-   ]
+   ],
+   "en": "Today's mission: hit the ball back."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1399,
     1475
-   ]
+   ],
+   "en": "Opponent found. 97 percent sure."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     385,
     1491
-   ]
+   ],
+   "en": "Threat level: banana."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1390,
     1482
-   ]
+   ],
+   "en": "He does four billion calculations a second."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1384,
     1491
-   ]
+   ],
+   "en": "Flying object detected."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1384,
     1492
-   ]
+   ],
+   "en": "Analyzing…"
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1384,
     1491
-   ]
+   ],
+   "en": "Analysis complete. It's a ball."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     771,
     1482
-   ]
+   ],
+   "en": "New version found. Updating."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1384,
     1492
-   ]
+   ],
+   "en": "Please do not turn off."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "Update complete. Love-forty."
   },
   {
    "t": [
@@ -237,7 +249,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "He's coming over."
   },
   {
    "t": [
@@ -251,7 +264,8 @@
    "y": [
     1384,
     1492
-   ]
+   ],
+   "en": "He's holding out his hand."
   },
   {
    "t": [
@@ -265,7 +279,8 @@
    "y": [
     1384,
     1488
-   ]
+   ],
+   "en": "Cannot identify: banana."
   }
  ],
  "labels": [
@@ -516,8 +531,13 @@
    46.17
   ]
  ],
- "ig": "它一秒可以運算四十億次。\n\n它認得三角錐、認得飲料機、認得隔壁的垃圾桶（同事）。\n\n它就是不認得，那顆已經飛過它頭頂的球。\n\n你身邊有沒有這種人：分析得超完整，然後事情已經結束了？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #機器人 #人工智慧",
+ "ig": "它一秒可以運算四十億次。\n\n它認得三角錐、認得飲料機、認得隔壁的垃圾桶（同事）。\n\n它就是不認得，那顆已經飛過它頭頂的球。\n\n你身邊有沒有這種人：分析得超完整，然後事情已經結束了？\n\nHe does four billion calculations a second 🤖 He can spot a traffic cone, a vending machine and the trash can next door (a coworker). He just can't spot the ball that already flew over his head.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #機器人 #人工智慧",
  "threads": "機器人打網球：\n分析中……分析中……\n分析完成，是球。\n\n球在它後面三公尺。\n\n你是先做再說，還是想完才發現來不及的那種？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "9a5a668c6aa4ddcf0a987f269d38c111b399da98",
+ "en": {
+  "title": "A robot looks at you. What does it see?",
+  "ig": "He does four billion calculations a second 🤖 He can spot a traffic cone, a vending machine and the trash can next door (a coworker). He just can't spot the ball that already flew over his head."
+ }
 }
