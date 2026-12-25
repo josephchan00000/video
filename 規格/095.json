@@ -81,7 +81,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Who keeps flying through the final?"
   },
   {
    "t": [
@@ -95,7 +96,8 @@
    "y": [
     1264,
     1495
-   ]
+   ],
+   "en": "Excuse me."
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "y": [
     1353,
     1466
-   ]
+   ],
+   "en": "There's a final going on here."
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "y": [
     1344,
     1475
-   ]
+   ],
+   "en": "First point. Excuse me."
   },
   {
    "t": [
@@ -137,7 +141,8 @@
    "y": [
     1359,
     1461
-   ]
+   ],
+   "en": "Nobody saw who hit that."
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "y": [
     1344,
     1475
-   ]
+   ],
+   "en": "Second point. Excuse me again."
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "y": [
     1364,
     1456
-   ]
+   ],
+   "en": "He just wants a drink from over there."
   },
   {
    "t": [
@@ -179,7 +186,8 @@
    "y": [
     1346,
     1473
-   ]
+   ],
+   "en": "...Sold out."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "y": [
     1353,
     1466
-   ]
+   ],
+   "en": "So, excuse me one more time."
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "y": [
     1351,
     1468
-   ]
+   ],
+   "en": "The champion: a passerby."
   },
   {
    "t": [
@@ -221,7 +231,8 @@
    "y": [
     1260,
     1499
-   ]
+   ],
+   "en": "Excuse me."
   }
  ],
  "labels": [
@@ -263,8 +274,13 @@
    39.29
   ]
  ],
- "ig": "網球決賽打到一半，有人滑過去說借過。\n\n第一次借過，順手得一分。\n第二次借過，又一分。\n他只是想去對面買飲料。\n\n最後冠軍……你看下去就知道。\n\n你有沒有路過，結果不小心贏了什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #滑板 #搞笑",
+ "ig": "網球決賽打到一半，有人滑過去說借過。\n\n第一次借過，順手得一分。\n第二次借過，又一分。\n他只是想去對面買飲料。\n\n最後冠軍……你看下去就知道。\n\n你有沒有路過，結果不小心贏了什麼？\n\nHalfway through the final, somebody skates by: excuse me. One point. Excuse me again. Another point. He only wants a drink from the other side. 🛹 Ever won something just by walking past?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #滑板 #搞笑",
  "threads": "網球決賽，冠軍是一塊路過要買飲料的滑板。\n\n你有沒有過這種：只是路過，結果變主角？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "872dabc4733d27c5a23cf96ae53e8e1f12600099",
+ "en": {
+  "title": "Who keeps flying through the final?",
+  "ig": "Halfway through the final, somebody skates by: excuse me. One point. Excuse me again. Another point. He only wants a drink from the other side. 🛹 Ever won something just by walking past?"
+ }
 }

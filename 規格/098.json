@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "185 names in the credits. Who's last?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1393,
     1491
-   ]
+   ],
+   "en": "The film's over. Don't leave yet."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1397,
     1485
-   ]
+   ],
+   "en": "There are 185 names here."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1397,
     1485
-   ]
+   ],
+   "en": "Each one has a swing of their own."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1389,
     1493
-   ]
+   ],
+   "en": "Some appeared for just one second."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1393,
     1490
-   ]
+   ],
+   "en": "Some haven't walked into frame yet."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1397,
     1487
-   ]
+   ],
+   "en": "At the end, one line is left blank."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "He just got here."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "And you. Thanks for watching."
   }
  ],
  "labels": [
@@ -829,8 +838,13 @@
    52.33
   ]
  ],
- "ig": "片子播完了，先不要走。\n\n片尾名單上有一百八十五個名字，每一個旁邊都有自己的那一拍。\n\n有人只出場過一秒，也有人到現在還沒走進畫面（蛞蝓人，加油）。\n\n名單最後留了一行空白。\n\n你看電影會把片尾名單看完嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #片尾名單",
+ "ig": "片子播完了，先不要走。\n\n片尾名單上有一百八十五個名字，每一個旁邊都有自己的那一拍。\n\n有人只出場過一秒，也有人到現在還沒走進畫面（蛞蝓人，加油）。\n\n名單最後留了一行空白。\n\n你看電影會把片尾名單看完嗎？\n\nThe film's over, but don't leave yet. 185 names in the credits, each one with a swing of their own. 🎬 At the very end, one line is left blank.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #片尾名單",
  "threads": "一百八十五個名字，我每一個都幫他拍了一拍。\n\n蛞蝓人從第二十秒開始走進來，走到快結束才到。\n\n你在名單裡第一個看到誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "872dabc4733d27c5a23cf96ae53e8e1f12600099",
+ "en": {
+  "title": "185 names in the credits. Who's last?",
+  "ig": "The film's over, but don't leave yet. 185 names in the credits, each one with a swing of their own. 🎬 At the very end, one line is left blank."
+ }
 }

@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Eyes closed: can you tell the shot?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "Close your eyes first. Listen."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     219,
     1475
-   ]
+   ],
+   "en": "That's a flat shot. Crisp and short."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     221,
     1471
-   ]
+   ],
+   "en": "Topspin: a brush, then a thud."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     220,
     1484
-   ]
+   ],
+   "en": "Slice: like tearing paper."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     223,
     1479
-   ]
+   ],
+   "en": "Drop shot: almost no sound."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     221,
     1479
-   ]
+   ],
+   "en": "Overhead: the whole court hears it."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "More spin, less sound."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "The louder it is, the deeper we guess."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1392,
     1471
-   ]
+   ],
+   "en": "Today: turn your back, listen, call the shot."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1376,
     1486
-   ]
+   ],
+   "en": "Your turn to guess."
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1389,
     1474
-   ]
+   ],
+   "en": "Eyes closed, and you still know."
   }
  ],
  "labels": [
@@ -406,7 +418,7 @@
    54.71
   ]
  ],
- "ig": "這支請開聲音看。\n\n平擊很脆，上旋先刷一下，切球像撕紙，放小球幾乎沒聲音，扣殺全場都聽到。\n\n研究真的做過：拍聲越大，人會猜球落得越深。球轉得越多，聲音反而越小。\n\n所以耳朵也是要練的：背對球場，用聽的，喊出名字。\n\n影片後面那兩題，你猜對幾題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #聽聲辨位",
+ "ig": "這支請開聲音看。\n\n平擊很脆，上旋先刷一下，切球像撕紙，放小球幾乎沒聲音，扣殺全場都聽到。\n\n研究真的做過：拍聲越大，人會猜球落得越深。球轉得越多，聲音反而越小。\n\n所以耳朵也是要練的：背對球場，用聽的，喊出名字。\n\n影片後面那兩題，你猜對幾題？\n\nSound on for this one. 👂 Flat is crisp and short, topspin brushes then thuds, slice sounds like tearing paper. Studies show the louder the hit, the deeper we guess the ball will land. How many of the last two did you get right?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #聽聲辨位",
  "threads": "開聲音看：五種球，五種聲音。\n\n轉得越多，聲音越小。聲音越大，人會猜球落得越深。\n\n閉著眼睛，你分得出哪幾種？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -422,5 +434,10 @@
    "畫面上的波形就是影片裡那一聲的真實波形（聲音是自己合成的）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "872dabc4733d27c5a23cf96ae53e8e1f12600099",
+ "en": {
+  "title": "Eyes closed: can you tell the shot?",
+  "ig": "Sound on for this one. 👂 Flat is crisp and short, topspin brushes then thuds, slice sounds like tearing paper. Studies show the louder the hit, the deeper we guess the ball will land. How many of the last two did you get right?"
+ }
 }
