@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A ball to the face. Not even a blink."
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     38,
     111
-   ]
+   ],
+   "en": "The Ice Arena. Nine a.m. sharp."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     38,
     118
-   ]
+   ],
+   "en": "The ball comes. He doesn't move."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     38,
     118
-   ]
+   ],
+   "en": "His rival thinks it's pressure."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     38,
     118
-   ]
+   ],
+   "en": "The umpire thinks it's composure."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     38,
     118
-   ]
+   ],
+   "en": "The crowd thinks it's strategy."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     38,
     128
-   ]
+   ],
+   "en": "He's won nine in a row."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     38,
     128
-   ]
+   ],
+   "en": "Not a flicker of emotion."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     38,
     111
-   ]
+   ],
+   "en": "Eleven p.m. Everyone's gone home."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     38,
     111
-   ]
+   ],
+   "en": "He's been standing here since Tuesday."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     38,
     128
-   ]
+   ],
+   "en": "He was just a little cold."
   }
  ],
  "labels": [
@@ -275,8 +286,13 @@
    48.83
   ]
  ],
- "ig": "冰原競技場，上午九點整。🐧\n\n球來了，他沒有動。\n對手覺得他在施壓。\n裁判覺得他很沉著。\n觀眾覺得他在布局。\n\n就這樣，他已經連贏九場。\n球打在臉上，一點表情都沒有。\n\n直到晚上十一點，大家都下班了……\n才發現他從星期二就站在那裡。\n\n他只是有點冷。🧊\n\n你身邊有沒有一個人，看起來很冷靜，其實只是當機？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #企鵝 #冷靜",
+ "ig": "冰原競技場，上午九點整。🐧\n\n球來了，他沒有動。\n對手覺得他在施壓。\n裁判覺得他很沉著。\n觀眾覺得他在布局。\n\n就這樣，他已經連贏九場。\n球打在臉上，一點表情都沒有。\n\n直到晚上十一點，大家都下班了……\n才發現他從星期二就站在那裡。\n\n他只是有點冷。🧊\n\n你身邊有沒有一個人，看起來很冷靜，其實只是當機？\n\nNine wins in a row without moving a muscle. Everyone calls it genius 🐧 He's been frozen since Tuesday.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #企鵝 #冷靜",
  "threads": "對手覺得他在施壓，裁判覺得他很沉著，觀眾覺得他在布局。\n\n他只是腳結冰了。\n\n你有沒有那種「大家以為你很穩，其實是嚇傻」的時候？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "e237f13bbda2f6c500f214ef8acc94757d921be1",
+ "en": {
+  "title": "A ball to the face. Not even a blink.",
+  "ig": "Nine wins in a row without moving a muscle. Everyone calls it genius 🐧 He's been frozen since Tuesday."
+ }
 }
