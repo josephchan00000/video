@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Same swing. Why does yours go out?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1391,
     1481
-   ]
+   ],
+   "en": "Same speed. Same angle."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     560,
     1488
-   ]
+   ],
+   "en": "One lands in. One flies out."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "What's the difference?"
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1399,
     1474
-   ]
+   ],
+   "en": "A pro forehand spins at 2,800 rpm."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1398,
     1474
-   ]
+   ],
+   "en": "The spin drags air and pushes the ball down."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1387,
     1485
-   ]
+   ],
+   "en": "Like it's suddenly almost 80% heavier."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1387,
     1485
-   ]
+   ],
+   "en": "One: hit the ball in front of you."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "Over your front foot, at waist height."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1395,
     1480
-   ]
+   ],
+   "en": "Two: drop the racket head, then brush up."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1387,
     1485
-   ]
+   ],
+   "en": "Three: close the racket face just a bit."
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "Too much, and it hits the net."
   },
   {
    "t": [
@@ -245,7 +257,8 @@
    "y": [
     1392,
     1480
-   ]
+   ],
+   "en": "Your window over the net: 2.4x as big."
   },
   {
    "t": [
@@ -259,7 +272,8 @@
    "y": [
     1387,
     1485
-   ]
+   ],
+   "en": "Try this today: from the service line,"
   },
   {
    "t": [
@@ -273,7 +287,8 @@
    "y": [
     746,
     1467
-   ]
+   ],
+   "en": "clear the net by a racket length, 20 in a row."
   },
   {
    "t": [
@@ -287,7 +302,8 @@
    "y": [
     1262,
     1398
-   ]
+   ],
+   "en": "The only difference is spin."
   }
  ],
  "labels": [
@@ -472,7 +488,7 @@
    58.54
   ]
  ],
- "ig": "一樣用力，為什麼別人的球會進，你的會出界？\n\n同樣時速 122 公里、同樣的角度打出去：\n一顆落在界內 3.1 公尺，一顆飛出底線 5.6 公尺。\n差別只有旋轉🎾\n\n職業正拍一分鐘轉 2,844 圈，\n空氣會把球往下壓，等於球突然重了將近八成。\n\n想讓球自己掉下來，照這三步：\n① 球在身體前面 30～40 公分打，腰的高度\n② 拍頭先掉到球下面，再往上 30 度刷過去\n③ 拍面只蓋 5～10 度就好（蓋太多就掛網，別問我怎麼知道）\n\n今天就練：站在發球線，讓球高過網子一支球拍，連續 20 球。\n\n你平常是出界比較多，還是掛網比較多？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #上旋",
+ "ig": "一樣用力，為什麼別人的球會進，你的會出界？\n\n同樣時速 122 公里、同樣的角度打出去：\n一顆落在界內 3.1 公尺，一顆飛出底線 5.6 公尺。\n差別只有旋轉🎾\n\n職業正拍一分鐘轉 2,844 圈，\n空氣會把球往下壓，等於球突然重了將近八成。\n\n想讓球自己掉下來，照這三步：\n① 球在身體前面 30～40 公分打，腰的高度\n② 拍頭先掉到球下面，再往上 30 度刷過去\n③ 拍面只蓋 5～10 度就好（蓋太多就掛網，別問我怎麼知道）\n\n今天就練：站在發球線，讓球高過網子一支球拍，連續 20 球。\n\n你平常是出界比較多，還是掛網比較多？\n\nSame speed, same angle, but one ball lands in and the other sails long 🎾 The difference is topspin. Three steps to make your ball drop.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #上旋",
  "threads": "同樣時速 122 公里、同樣的角度，一顆進，一顆飛出底線 5.6 公尺。\n差別只有轉不轉。\n\n拍頭先掉到球下面，再往上 30 度刷過去，就這樣。\n（說得很簡單，練起來是二十球起跳。）\n\n你平常是出界多，還是掛網多？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -500,5 +516,10 @@
    "同一套公式：網子上緣到「剛好壓在底線」那顆球的高度"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "e237f13bbda2f6c500f214ef8acc94757d921be1",
+ "en": {
+  "title": "Same swing. Why does yours go out?",
+  "ig": "Same speed, same angle, but one ball lands in and the other sails long 🎾 The difference is topspin. Three steps to make your ball drop."
+ }
 }
