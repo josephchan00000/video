@@ -81,7 +81,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He waves a red cape at a minotaur"
   },
   {
    "t": [
@@ -95,7 +96,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "He lowers his head and paws the ground."
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "Across from him, something red goes up."
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "y": [
     1365,
     1474
-   ]
+   ],
+   "en": "Nobody dares to breathe."
   },
   {
    "t": [
@@ -137,7 +141,8 @@
    "y": [
     1365,
     1474
-   ]
+   ],
+   "en": "One pass."
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "y": [
     1365,
     1474
-   ]
+   ],
+   "en": "Another pass."
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "The third time, he stops."
   },
   {
    "t": [
@@ -179,7 +186,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "Bulls can't actually see red."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "y": [
     1375,
     1464
-   ]
+   ],
+   "en": "He's mad because he booked this court."
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "y": [
     1365,
     1474
-   ]
+   ],
+   "en": "…Wrong time slot."
   },
   {
    "t": [
@@ -221,7 +231,8 @@
    "y": [
     1308,
     1491
-   ]
+   ],
+   "en": "Olé."
   }
  ],
  "labels": [
@@ -285,8 +296,13 @@
    42.0
   ]
  ],
- "ig": "紅土、夕陽、紅布，全場屏住呼吸。\n\n牛頭人低頭刨了三下地，衝了兩次。\n第三次他停下來，指著一塊牌子。\n\n原來他氣的從來不是紅色。\n\n你有沒有訂好場地，結果被人站走過？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #佛朗明哥 #搞笑",
+ "ig": "紅土、夕陽、紅布，全場屏住呼吸。\n\n牛頭人低頭刨了三下地，衝了兩次。\n第三次他停下來，指著一塊牌子。\n\n原來他氣的從來不是紅色。\n\n你有沒有訂好場地，結果被人站走過？\n\nRed clay, a sunset, a red cape. The minotaur charges twice, then stops and points at a sign 🐂 Bulls can't even see red. He's mad because he booked this court first.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #佛朗明哥 #搞笑",
  "threads": "牛頭人衝了兩次紅布，第三次停下來指著場地預約表。\n\n牛看不到紅色，但他看得到時間。你被占過場嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "5a22c49c2bfae5c787923636495039aa35d71db5",
+ "en": {
+  "title": "He waves a red cape at a minotaur",
+  "ig": "Red clay, a sunset, a red cape. The minotaur charges twice, then stops and points at a sign 🐂 Bulls can't even see red. He's mad because he booked this court first."
+ }
 }
