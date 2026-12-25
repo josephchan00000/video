@@ -85,7 +85,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He ran so long, the rabbit got married."
   },
   {
    "t": [
@@ -99,7 +100,8 @@
    "y": [
     1339,
     1493
-   ]
+   ],
+   "en": "He's running!!"
   },
   {
    "t": [
@@ -113,7 +115,8 @@
    "y": [
     1344,
     1487
-   ]
+   ],
+   "en": "He's really running!!"
   },
   {
    "t": [
@@ -127,7 +130,8 @@
    "y": [
     1360,
     1472
-   ]
+   ],
+   "en": "At 0.3 km/h!"
   },
   {
    "t": [
@@ -141,7 +145,8 @@
    "y": [
     1339,
     1492
-   ]
+   ],
+   "en": "The ball's still up!"
   },
   {
    "t": [
@@ -155,7 +160,8 @@
    "y": [
     1339,
     1492
-   ]
+   ],
+   "en": "Yes! Still in the air!"
   },
   {
    "t": [
@@ -169,7 +175,8 @@
    "y": [
     379,
     1472
-   ]
+   ],
+   "en": "The rabbit's already there!"
   },
   {
    "t": [
@@ -183,7 +190,8 @@
    "y": [
     1360,
     1472
-   ]
+   ],
+   "en": "He's having a drink!"
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "y": [
     256,
     487
-   ]
+   ],
+   "en": "Turtle Express. It'll get there someday."
   },
   {
    "t": [
@@ -211,7 +220,8 @@
    "y": [
     1351,
     1480
-   ]
+   ],
+   "en": "He's moved forty centimetres!!"
   },
   {
    "t": [
@@ -225,7 +235,8 @@
    "y": [
     379,
     1492
-   ]
+   ],
+   "en": "The rabbit got married!!"
   },
   {
    "t": [
@@ -239,7 +250,8 @@
    "y": [
     1339,
     1492
-   ]
+   ],
+   "en": "Congratulations, rabbit!!"
   },
   {
    "t": [
@@ -253,7 +265,8 @@
    "y": [
     1360,
     1472
-   ]
+   ],
+   "en": "Summer. Autumn. Winter."
   },
   {
    "t": [
@@ -267,7 +280,8 @@
    "y": [
     1339,
     1492
-   ]
+   ],
+   "en": "He's still running!!"
   },
   {
    "t": [
@@ -281,7 +295,8 @@
    "y": [
     1360,
     1472
-   ]
+   ],
+   "en": "Dad retired. I'm on the mic now."
   },
   {
    "t": [
@@ -295,7 +310,8 @@
    "y": [
     1344,
     1487
-   ]
+   ],
+   "en": "Dad!! He's almost there!!"
   },
   {
    "t": [
@@ -309,7 +325,8 @@
    "y": [
     1360,
     1472
-   ]
+   ],
+   "en": "He made it…"
   },
   {
    "t": [
@@ -323,7 +340,8 @@
    "y": [
     401,
     709
-   ]
+   ],
+   "en": "0.003 seconds before the second bounce."
   },
   {
    "t": [
@@ -337,7 +355,8 @@
    "y": [
     578,
     1072
-   ]
+   ],
+   "en": "Slow, but he got there."
   }
  ],
  "labels": [
@@ -700,8 +719,12 @@
    44.62
   ]
  ],
- "ig": "河堤盃救球大賽，全程 3 公尺🐢🏁\n\n「他跑起來了！！他真的跑起來了！！」\n「時速〇‧三公里！」\n「兔子已經到了！他在喝飲料！」\n「兔子結婚了！！恭喜兔子！！」\n「我爸退休了，換我播。」\n\n第二跳之前，0.003 秒。\n慢，但是有到。\n\n你身邊那個每次都說「我快到了」的，是誰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪咖球員 #龜兔賽跑",
+ "ig": "河堤盃救球大賽，全程 3 公尺🐢🏁\n\n「他跑起來了！！他真的跑起來了！！」\n「時速〇‧三公里！」\n「兔子已經到了！他在喝飲料！」\n「兔子結婚了！！恭喜兔子！！」\n「我爸退休了，換我播。」\n\n第二跳之前，0.003 秒。\n慢，但是有到。\n\n你身邊那個每次都說「我快到了」的，是誰？\n\n\"He's running!! He's REALLY running!!\" A three-metre race that outlives the commentator 🐢 Who's always \"almost there\" in your life?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪咖球員 #龜兔賽跑",
  "threads": "烏龜要救一顆 3 公尺外的球。\n播報員從年輕播到退休，兔子都結婚了。\n\n第二跳之前 0.003 秒。慢，但是有到。\n你身邊那個每次都說「我快到了」的，是誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "He ran so long, the rabbit got married.",
+  "ig": "\"He's running!! He's REALLY running!!\" A three-metre race that outlives the commentator 🐢 Who's always \"almost there\" in your life?"
+ }
 }
