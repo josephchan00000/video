@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How far can a pizza's cheese stretch?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1357,
     1456
-   ]
+   ],
+   "en": "Today's special: first, sear one ball."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1347,
     1465
-   ]
+   ],
+   "en": "Three seconds a side."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1352,
     1460
-   ]
+   ],
+   "en": "Pizza, cheese pulled to the baseline."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1347,
     1466
-   ]
+   ],
+   "en": "Hot dog, mustard with topspin."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     376,
     485
-   ]
+   ],
+   "en": "Sandwich, one layer at a time."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1352,
     1462
-   ]
+   ],
+   "en": "Loaded taco. It really goes off."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1346,
     1453
-   ]
+   ],
+   "en": "(Filling sold separately)"
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1347,
     1466
-   ]
+   ],
+   "en": "\"For here or to go?\""
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1347,
     1466
-   ]
+   ],
+   "en": "\"To go.\""
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1347,
     1467
-   ]
+   ],
+   "en": "\"One to go, coming up.\""
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     728,
     911
-   ]
+   ],
+   "en": "HIT TO ORDER"
   }
  ],
  "labels": [
@@ -364,8 +376,13 @@
    36.75
   ]
  ],
- "ig": "今日特餐🍕\n\n前菜：煎一顆網球，兩面各三秒。\n主菜一：披薩，起司牽到底線。\n主菜二：熱狗，芥末走上旋。\n主菜三：三明治，一層一層來。\n招牌：塔可爆料，真的會爆。（餡料另計）\n\n「內用，還是外帶？」\n「外帶。」\n……然後那一份就飛到月球去了。\n\n現點現打，一份 15–0。你要點哪一道？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪咖球員 #美食",
+ "ig": "今日特餐🍕\n\n前菜：煎一顆網球，兩面各三秒。\n主菜一：披薩，起司牽到底線。\n主菜二：熱狗，芥末走上旋。\n主菜三：三明治，一層一層來。\n招牌：塔可爆料，真的會爆。（餡料另計）\n\n「內用，還是外帶？」\n「外帶。」\n……然後那一份就飛到月球去了。\n\n現點現打，一份 15–0。你要點哪一道？\n\nToday's special 🍕 One seared tennis ball, three seconds a side. Pizza with cheese pulled to the baseline. Hot dog, mustard with topspin. \"For here or to go?\" \"To go.\"\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪咖球員 #美食",
  "threads": "今日特餐：煎網球，兩面各三秒。\n披薩的起司從這一拍牽到對面底線。\n\n內用還是外帶？企鵝說外帶，廚房就把它打到月球了。\n你要點哪一道？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "a714c8e1e97a551d20cdb070afd2cb785da12d00",
+ "en": {
+  "title": "How far can a pizza's cheese stretch?",
+  "ig": "Today's special 🍕 One seared tennis ball, three seconds a side. Pizza with cheese pulled to the baseline. Hot dog, mustard with topspin. \"For here or to go?\" \"To go.\""
+ }
 }
