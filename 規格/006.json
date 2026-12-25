@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Off by 0.01 seconds. Miss by 7 meters?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1387,
     1485
-   ]
+   ],
+   "en": "Same swing, three endings."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1270,
     1490
-   ]
+   ],
+   "en": "One in, two out."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1391,
     1481
-   ]
+   ],
+   "en": "Your racket turns like the hand of a clock."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1385,
     1488
-   ]
+   ],
+   "en": "It turns 17 degrees every 0.01 seconds."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     198,
     1481
-   ]
+   ],
+   "en": "0.01 seconds off means 7 meters off."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1394,
     1481
-   ]
+   ],
+   "en": "Aim dead center and you have 10° each way."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "That's a window of just 0.012 seconds."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     668,
     1477
-   ]
+   ],
+   "en": "One: turn before the ball crosses the net."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1391,
     1481
-   ]
+   ],
+   "en": "Two: meet the ball over your front foot."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     406,
     1475
-   ]
+   ],
+   "en": "Three: push through for an extra 20 cm."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1401,
     1472
-   ]
+   ],
+   "en": "Today: call \"bounce,\" then \"hit,\" out loud."
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "Get it right 20 times in a row."
   },
   {
    "t": [
@@ -247,7 +260,8 @@
    "y": [
     1387,
     1488
-   ]
+   ],
+   "en": "Next time it sails out, don't blame power."
   },
   {
    "t": [
@@ -261,7 +275,8 @@
    "y": [
     1332,
     1516
-   ]
+   ],
+   "en": "You were 0.01 seconds off."
   }
  ],
  "labels": [
@@ -406,7 +421,7 @@
    52.75
   ]
  ],
- "ig": "揮拍只差 0.01 秒，落點就差 7 公尺⌚\n\n球拍其實就是一根指針，一直在轉。\n拍頭每秒跑 33 公尺，0.01 秒拍面就轉了 17 度。\n瞄正中間，左右各只有 10 度的空間，換算下來你只有 0.012 秒。\n\n（先說，不是你的力氣有問題。）\n\n把這個空檔變大的方法：\n① 球過網以前，拍子就先轉好\n② 在前腳上方、身體前面就碰到球\n③ 拍面朝目標多送 20 公分，別急著收拍\n\n今天就練：球落地喊「彈」，碰到球喊「打」，連續喊對 20 球。\n旁邊的人可能會看你，沒關係。\n\n你比較常太早，還是太晚？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #擊球時機",
+ "ig": "揮拍只差 0.01 秒，落點就差 7 公尺⌚\n\n球拍其實就是一根指針，一直在轉。\n拍頭每秒跑 33 公尺，0.01 秒拍面就轉了 17 度。\n瞄正中間，左右各只有 10 度的空間，換算下來你只有 0.012 秒。\n\n（先說，不是你的力氣有問題。）\n\n把這個空檔變大的方法：\n① 球過網以前，拍子就先轉好\n② 在前腳上方、身體前面就碰到球\n③ 拍面朝目標多送 20 公分，別急著收拍\n\n今天就練：球落地喊「彈」，碰到球喊「打」，連續喊對 20 球。\n旁邊的人可能會看你，沒關係。\n\n你比較常太早，還是太晚？\n\nYour racket turns like a clock hand: 0.01 seconds early or late and the ball lands 7 meters away. To widen that window, turn early, meet the ball over your front foot, and push through ⌚\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #擊球時機",
  "threads": "早 0.01 秒出界，晚 0.01 秒也出界，落點差 7 公尺。\n\n最簡單的練法：球落地喊「彈」，碰到球喊「打」，連續喊對 20 球。\n（隔壁場可能會以為你在下訂單。）\n\n你通常是太早，還是太晚？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -434,5 +449,10 @@
    "一般正拍教學的共同要點；拍面朝向維持得越久，容許的時間誤差越大（同上的換算）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "d9238bfd26c4df3dd359eda9ada8473dd43d74f2",
+ "en": {
+  "title": "Off by 0.01 seconds. Miss by 7 meters?",
+  "ig": "Your racket turns like a clock hand: 0.01 seconds early or late and the ball lands 7 meters away. To widen that window, turn early, meet the ball over your front foot, and push through ⌚"
+ }
 }
