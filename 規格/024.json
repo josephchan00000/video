@@ -89,7 +89,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Four tough guys. One line from the desk."
   },
   {
    "t": [
@@ -103,7 +104,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "They're here."
   },
   {
    "t": [
@@ -117,7 +119,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "Out of the way."
   },
   {
    "t": [
@@ -131,7 +134,8 @@
    "y": [
     370,
     1483
-   ]
+   ],
+   "en": "The Boss. Steals your court."
   },
   {
    "t": [
@@ -145,7 +149,8 @@
    "y": [
     370,
     1483
-   ]
+   ],
+   "en": "Drumstick. Fried twice."
   },
   {
    "t": [
@@ -159,7 +164,8 @@
    "y": [
     370,
     1483
-   ]
+   ],
+   "en": "Bacon. Smells too good."
   },
   {
    "t": [
@@ -173,7 +179,8 @@
    "y": [
     370,
     1483
-   ]
+   ],
+   "en": "Baldy. Too shiny."
   },
   {
    "t": [
@@ -187,7 +194,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "Nobody says a word."
   },
   {
    "t": [
@@ -201,7 +209,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "Tonight, we play doubles."
   },
   {
    "t": [
@@ -215,7 +224,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "You're booked for tomorrow."
   },
   {
    "t": [
@@ -229,7 +239,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "...See you tomorrow."
   },
   {
    "t": [
@@ -243,7 +254,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "That's the bathroom."
   },
   {
    "t": [
@@ -257,7 +269,8 @@
    "y": [
     366,
     860
-   ]
+   ],
+   "en": "Tomorrow. Doubles."
   }
  ],
  "labels": [
@@ -344,8 +357,13 @@
    43.92
   ]
  ],
- "ig": "他們來了。別擋路。\n\n教父：搶場地。\n雞腿：炸過兩次。\n培根：太香。\n光頭：太亮。\n\n全場安靜。\n「今晚，我們要雙打。」\n\n櫃台翻了一下本子。\n「你們訂的，是明天。」\n\n「……明天見。」\n（那間是廁所。）\n\n你有沒有氣勢滿分、結果跑錯天的經驗？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪咖球員 #黑幫電影",
+ "ig": "他們來了。別擋路。\n\n教父：搶場地。\n雞腿：炸過兩次。\n培根：太香。\n光頭：太亮。\n\n全場安靜。\n「今晚，我們要雙打。」\n\n櫃台翻了一下本子。\n「你們訂的，是明天。」\n\n「……明天見。」\n（那間是廁所。）\n\n你有沒有氣勢滿分、結果跑錯天的經驗？\n\nThey walked in like they owned the place. The court was booked for tomorrow. 🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪咖球員 #黑幫電影",
  "threads": "四個人氣勢滿分走進球場：「今晚，我們要雙打。」\n\n櫃台翻了一下：「你們訂的，是明天。」\n「……明天見。」\n然後轉身走進廁所。\n你跑錯過天，還是跑錯過場地？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "0cafe47e0e83bf59e81bcf564b49f74ec5c9413b",
+ "en": {
+  "title": "Four tough guys. One line from the desk.",
+  "ig": "They walked in like they owned the place. The court was booked for tomorrow. 🎾"
+ }
 }

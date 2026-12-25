@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Ball down the middle: \"Yours!\" \"Yours!\""
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1302,
     1503
-   ]
+   ],
+   "en": "Left: what he sees."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1302,
     1500
-   ]
+   ],
+   "en": "Right: what I see."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1382,
     1463
-   ]
+   ],
+   "en": "Down the middle. Nobody moves."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     585,
     684
-   ]
+   ],
+   "en": "\"Yours.\" \"Yours.\""
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1374,
     1466
-   ]
+   ],
+   "en": "Next time, we both go."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1374,
     1471
-   ]
+   ],
+   "en": "One: closer to the net takes it."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     976,
     1466
-   ]
+   ],
+   "en": "Two: same distance? Forehand's ball."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     976,
     1466
-   ]
+   ],
+   "en": "The left player's forehand is in the middle."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1370,
     1470
-   ]
+   ],
+   "en": "Three: speak up."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1374,
     1471
-   ]
+   ],
+   "en": "Winning teams talk twice as much."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     344,
     461
-   ]
+   ],
+   "en": "Try this today"
   },
   {
    "t": [
@@ -237,7 +249,8 @@
    "y": [
     1382,
     1463
-   ]
+   ],
+   "en": "Every middle ball, somebody calls it."
   },
   {
    "t": [
@@ -251,7 +264,8 @@
    "y": [
     512,
     607
-   ]
+   ],
+   "en": "\"Mine!\" \"Mine!\""
   },
   {
    "t": [
@@ -265,7 +279,8 @@
    "y": [
     1379,
     1462
-   ]
+   ],
+   "en": "So whose ball was it?"
   }
  ],
  "labels": [
@@ -350,7 +365,7 @@
    33.67
   ]
  ],
- "ig": "左邊，他看到的。右邊，我看到的。中間那顆，兩個人都看到了，然後兩個人都沒動。\n\n第二次更好，兩個人都衝，球拍先打到球拍。\n\n其實有順序：離網近的先拿；一樣近，正拍在中間的那個拿（兩個右撇子，就是站左邊的）；還有，開口。研究裡，贏球的雙打組合講的話是輸球那組的兩倍。\n\n你跟你的搭檔，中間那球都怎麼分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球雙打 #雙打",
+ "ig": "左邊，他看到的。右邊，我看到的。中間那顆，兩個人都看到了，然後兩個人都沒動。\n\n第二次更好，兩個人都衝，球拍先打到球拍。\n\n其實有順序：離網近的先拿；一樣近，正拍在中間的那個拿（兩個右撇子，就是站左邊的）；還有，開口。研究裡，贏球的雙打組合講的話是輸球那組的兩倍。\n\n你跟你的搭檔，中間那球都怎麼分？\n\nBall down the middle, and you both say \"Yours\". There's an order: whoever is closer to the net takes it; same distance, the forehand takes it; and somebody has to call it. Winning doubles teams talk about twice as much. 🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球雙打 #雙打",
  "threads": "雙打最難的不是球，是兩個人在看同一顆球。\n\n一句「我的！」可以救掉一半的誤會。你們隊上喊得比較多的是「我的」還是「你的」？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -370,5 +385,10 @@
    "兩個右撇子時，站左半邊的人正拍朝中線"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "0cafe47e0e83bf59e81bcf564b49f74ec5c9413b",
+ "en": {
+  "title": "Ball down the middle: \"Yours!\" \"Yours!\"",
+  "ig": "Ball down the middle, and you both say \"Yours\". There's an order: whoever is closer to the net takes it; same distance, the forehand takes it; and somebody has to call it. Winning doubles teams talk about twice as much. 🎾"
+ }
 }

@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Everyone's home. The shadows play on."
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1395,
     1466
-   ]
+   ],
+   "en": "6:03 PM. Everyone's gone home."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1381,
     1481
-   ]
+   ],
+   "en": "The shadows haven't."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1381,
     1481
-   ]
+   ],
+   "en": "Shadows have no faces,"
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1382,
     1479
-   ]
+   ],
+   "en": "so you see the moves better."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1381,
     1481
-   ]
+   ],
+   "en": "They played a whole set."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1399,
     1462
-   ]
+   ],
+   "en": "The lower the sun, the longer they get."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1391,
     1470
-   ]
+   ],
+   "en": "Nobody saw the last point."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1381,
     1481
-   ]
+   ],
+   "en": "Handshake."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1351,
     1450
-   ]
+   ],
+   "en": "The shadow hit it, too."
   }
  ],
  "labels": [],
@@ -233,8 +243,13 @@
    45.25
   ]
  ],
- "ig": "六點零三分，人都回家了。影子還沒。\n\n影子沒有表情，所以動作看得比較清楚。太陽每低一點，他們就長一點。打到最後一分，沒有人看到，他們自己握手。\n\n你小時候，天黑以前最後在玩什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #黃昏 #影子",
+ "ig": "六點零三分，人都回家了。影子還沒。\n\n影子沒有表情，所以動作看得比較清楚。太陽每低一點，他們就長一點。打到最後一分，沒有人看到，他們自己握手。\n\n你小時候，天黑以前最後在玩什麼？\n\n6:03 PM and everyone's gone home. The shadows are still playing. No faces, just the moves, and nobody saw the last point. 🌇\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #黃昏 #影子",
  "threads": "黃昏的球場只剩兩個影子在打球，打完還會握手。\n\n你小時候都是被誰喊回家吃飯的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "0cafe47e0e83bf59e81bcf564b49f74ec5c9413b",
+ "en": {
+  "title": "Everyone's home. The shadows play on.",
+  "ig": "6:03 PM and everyone's gone home. The shadows are still playing. No faces, just the moves, and nobody saw the last point. 🌇"
+ }
 }
