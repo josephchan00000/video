@@ -3,12 +3,12 @@
  "series": "霓虹世界檔案",
  "ep": 28,
  "color": "#A855F7",
- "name": "開箱_傳說球拍",
- "file": "影片/082_開箱_傳說球拍.mp4",
- "cover": "首圖/082_開箱_傳說球拍.jpg",
- "music": "音軌/082_開箱_傳說球拍_音樂.m4a",
- "sfx": "音軌/082_開箱_傳說球拍_音效.m4a",
- "key": "什麼顏色",
+ "name": "抽卡的人都懂_先看光的顏色",
+ "file": "影片/082_抽卡的人都懂_先看光的顏色.mp4",
+ "cover": "首圖/082_抽卡的人都懂_先看光的顏色.jpg",
+ "music": "音軌/082_抽卡的人都懂_先看光的顏色_音樂.m4a",
+ "sfx": "音軌/082_抽卡的人都懂_先看光的顏色_音效.m4a",
+ "key": "光的顏色",
  "size": [
   1080,
   1920
@@ -65,11 +65,12 @@
    ],
    "need": 4.25,
    "words": 15,
-   "text": "盒子打開一條縫／先看光是什麼顏色？",
+   "text": "抽卡的人都懂／先看光的顏色",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "If you pull loot, you check the glow first"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1349,
     1451
-   ]
+   ],
+   "en": "This box has waited a long time."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1349,
     1451
-   ]
+   ],
+   "en": "First, peel the seal."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1349,
     1451
-   ]
+   ],
+   "en": "Take it slow."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1349,
     1451
-   ]
+   ],
+   "en": "Don't look at what it is yet."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1349,
     1451
-   ]
+   ],
+   "en": "Look at the light."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1328,
     1471
-   ]
+   ],
+   "en": "Blue."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1328,
     1471
-   ]
+   ],
+   "en": "…Purple."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1349,
     1451
-   ]
+   ],
+   "en": "Wait."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1328,
     1471
-   ]
+   ],
+   "en": "Phoenix Plume. Legendary."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1341,
     1458
-   ]
+   ],
+   "en": "You know what this light means."
   }
  ],
  "labels": [],
@@ -247,7 +258,12 @@
    45.67
   ]
  ],
- "ig": "先拆封條。慢慢來。\n\n盒子打開一條縫，先不要看它長怎樣。\n看光。\n\n藍的。\n……紫的。\n等一下。\n\n✨\n\n鳳翎。傳說。\n抽到的那一秒，永遠比拿到以後更爽。\n\n你抽到大獎的時候，是會尖叫，還是假裝沒事？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #開箱 #抽卡",
+ "ig": "先拆封條。慢慢來。\n\n盒子打開一條縫，先不要看它長怎樣。\n看光。\n\n藍的。\n……紫的。\n等一下。\n\n✨\n\n鳳翎。傳說。\n抽到的那一秒，永遠比拿到以後更爽。\n\n你抽到大獎的時候，是會尖叫，還是假裝沒事？\n\nPeel the seal. Take it slow. Open it just a crack, and don't look at what it is. Look at the light. Blue… purple… wait ✨ The second you pull it always beats owning it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #開箱 #抽卡",
  "threads": "盒子打開一條縫，先不要看它長怎樣，看光。\n藍的。……紫的。等一下。\n\n✨這個光，你懂的。\n\n你抽到大獎會尖叫，還是假裝沒事？\n\n#獨立遊戲開發 #霓虹破發",
- "facts": []
+ "facts": [],
+ "zh": "c11d91373834df6194c4ecf49ca38477454a4f28",
+ "en": {
+  "title": "If you pull loot, you check the glow first",
+  "ig": "Peel the seal. Take it slow. Open it just a crack, and don't look at what it is. Look at the light. Blue… purple… wait ✨ The second you pull it always beats owning it."
+ }
 }
