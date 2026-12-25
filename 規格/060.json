@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He wrecked a whole city to get one ball"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1299,
     1467
-   ]
+   ],
+   "en": "Breaking news: there's a monster downtown."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1372,
     1475
-   ]
+   ],
+   "en": "It's about 30 stories tall."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1372,
     1475
-   ]
+   ],
+   "en": "Experts say it's very angry."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1372,
     1475
-   ]
+   ],
+   "en": "Experts say it's looking for something."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1370,
     1477
-   ]
+   ],
+   "en": "Please stay calm."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1370,
     1477
-   ]
+   ],
+   "en": "It found it."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1370,
     1477
-   ]
+   ],
+   "en": "It just came to get its ball."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1372,
     1475
-   ]
+   ],
+   "en": "There's the ball. Everybody run."
   }
  ],
  "labels": [
@@ -297,8 +306,13 @@
    46.25
   ]
  ],
- "ig": "緊急快報，市區出現怪獸。\n\n身高大約三十層樓。\n專家說，牠非常憤怒。\n專家又說，牠在找東西。\n\n請大家保持冷靜。（沒有人保持冷靜）\n\n牠只是來撿球。\n\n……然後牠決定，現場發一球。\n你家附近有沒有這種小孩？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪獸 #特攝",
+ "ig": "緊急快報，市區出現怪獸。\n\n身高大約三十層樓。\n專家說，牠非常憤怒。\n專家又說，牠在找東西。\n\n請大家保持冷靜。（沒有人保持冷靜）\n\n牠只是來撿球。\n\n……然後牠決定，現場發一球。\n你家附近有沒有這種小孩？\n\nBreaking news: there's a monster downtown, about 30 stories tall 🦖 Experts say it's angry. Experts also say it's looking for something. It just came to get its ball, and then it decided to serve right there. Is there a kid like this in your neighborhood?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪獸 #特攝",
  "threads": "緊急快報：市區出現怪獸，三十層樓高，非常憤怒。\n\n查明原因了。\n牠來撿球。\n\n牠現在要發球了，你要往哪邊跑？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "b93a7a095eda62c449bd0ad327106f6c075054e4",
+ "en": {
+  "title": "He wrecked a whole city to get one ball",
+  "ig": "Breaking news: there's a monster downtown, about 30 stories tall 🦖 Experts say it's angry. Experts also say it's looking for something. It just came to get its ball, and then it decided to serve right there. Is there a kid like this in your neighborhood?"
+ }
 }
