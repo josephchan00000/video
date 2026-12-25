@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "In doubles, beware of your partner"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1343,
     1448
-   ]
+   ],
+   "en": "Hi everyone. I'm Cool Cone."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1339,
     1433
-   ]
+   ],
+   "en": "Today's topic: safety in doubles."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1335,
     1437
-   ]
+   ],
+   "en": "Here comes a ball down the middle."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     518,
     680
-   ]
+   ],
+   "en": "Yours."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     475,
     638
-   ]
+   ],
+   "en": "Yours."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1339,
     1452
-   ]
+   ],
+   "en": "Both players feel very confident."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1365,
     1455
-   ]
+   ],
+   "en": "(No hydrants were harmed)"
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1339,
     1452
-   ]
+   ],
+   "en": "It causes countless crashes every year."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     260,
     1452
-   ]
+   ],
+   "en": "The right way: call it out first."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     476,
     803
-   ]
+   ],
+   "en": "Mine!"
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1365,
     1455
-   ]
+   ],
+   "en": "(After you. No, after you)"
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     1335,
     1437
-   ]
+   ],
+   "en": "See? Isn't that easy?"
   },
   {
    "t": [
@@ -247,7 +260,8 @@
    "y": [
     398,
     1121
-   ]
+   ],
+   "en": "Mine!"
   },
   {
    "t": [
@@ -261,7 +275,8 @@
    "y": [
     1269,
     1396
-   ]
+   ],
+   "en": "Call it out, stay safe."
   },
   {
    "t": [
@@ -275,7 +290,8 @@
    "y": [
     1427,
     1497
-   ]
+   ],
+   "en": "Your neighborhood cares"
   }
  ],
  "labels": [
@@ -328,7 +344,12 @@
    45.62
   ]
  ],
- "ig": "酷三角錐提醒您⚠️\n\n雙打的時候，球往中間來：\n❌「你的。」「你的。」（球自己落地）\n❌「我來！」「我來！」（兩支消防栓一起噴水）\n⭕ 早一點喊：「我的！」\n\n三角錐本人出來講安全，沒有人敢不聽。\n……直到有一顆球往他那邊飛過去。\n\n喊一聲，保平安。\n\n你的雙打搭檔，是都不喊的那種，還是每一球都喊的那種？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雙打 #宣導影片",
+ "ig": "酷三角錐提醒您⚠️\n\n雙打的時候，球往中間來：\n❌「你的。」「你的。」（球自己落地）\n❌「我來！」「我來！」（兩支消防栓一起噴水）\n⭕ 早一點喊：「我的！」\n\n三角錐本人出來講安全，沒有人敢不聽。\n……直到有一顆球往他那邊飛過去。\n\n喊一聲，保平安。\n\n你的雙打搭檔，是都不喊的那種，還是每一球都喊的那種？\n\nA safety message from Cool Cone ⚠️ When the ball comes down the middle: \"Yours.\" \"Yours.\" No! Somebody call it early: \"Mine!\"\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雙打 #宣導影片",
  "threads": "雙打最危險的不是對手，是你的隊友。\n\n「你的。」「你的。」\n（球自己落地）\n\n酷三角錐提醒您：喊一聲，保平安。\n你的搭檔是都不喊，還是每球都喊？\n\n#獨立遊戲開發 #霓虹破發",
- "facts": []
+ "facts": [],
+ "zh": "51f620eb0a6469f5e98ba2280cd9f65dfed9b354",
+ "en": {
+  "title": "In doubles, beware of your partner",
+  "ig": "A safety message from Cool Cone ⚠️ When the ball comes down the middle: \"Yours.\" \"Yours.\" No! Somebody call it early: \"Mine!\""
+ }
 }

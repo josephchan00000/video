@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Nine spots. Only one is right."
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "Nine boxes. Which one is easiest to hit?"
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     348,
     1485
-   ]
+   ],
+   "en": "Too late: your elbow jams."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     348,
     1483
-   ]
+   ],
+   "en": "Too early: arm straight, no power."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     348,
     1482
-   ]
+   ],
+   "en": "Too high: you can't bring it down."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     348,
     1482
-   ]
+   ],
+   "en": "Too low: you can only scoop it."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "The four corners: two problems at once."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "Only the middle one is left."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "One racket head in front of you,"
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     774,
     1482
-   ]
+   ],
+   "en": "between waist and chest."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1395,
     1468
-   ]
+   ],
+   "en": "Today: drop a ball, let it bounce,"
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "and hit it in this box. 20 times."
   },
   {
    "t": [
@@ -245,7 +257,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "Shorter players get a lower box."
   },
   {
    "t": [
@@ -259,7 +272,8 @@
    "y": [
     1397,
     1466
-   ]
+   ],
+   "en": "Try the other eight and you'll remember this one."
   }
  ],
  "labels": [
@@ -342,7 +356,7 @@
    49.5
   ]
  ],
- "ig": "球，要在哪裡碰到？九宮格全部試一次給你看。\n\n太晚：手肘卡住。\n太早：手伸直，沒力。\n太高：壓不下去。\n太低：只能用撈的。\n角落四格：兩個毛病一起。\n\n只剩中間這一格：\n身體前面大約一個拍面（30 公分），腰到胸口的高度。\n\n今天就練：自己丟球，等它彈起來，在這一格碰到，二十下。\n（握法不同、身高不同，格子會差一點點。）\n\n你最常打在哪一格？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #擊球點",
+ "ig": "球，要在哪裡碰到？九宮格全部試一次給你看。\n\n太晚：手肘卡住。\n太早：手伸直，沒力。\n太高：壓不下去。\n太低：只能用撈的。\n角落四格：兩個毛病一起。\n\n只剩中間這一格：\n身體前面大約一個拍面（30 公分），腰到胸口的高度。\n\n今天就練：自己丟球，等它彈起來，在這一格碰到，二十下。\n（握法不同、身高不同，格子會差一點點。）\n\n你最常打在哪一格？\n\nWhere should you hit the ball? We tried all nine boxes. Late, early, high and low all go wrong. The sweet one: about 30 cm in front of you, between waist and chest 🎯\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #擊球點",
  "threads": "球要在哪裡碰到？九格只有一格對：\n\n身體前面大約一個拍面，腰到胸口的高度。\n\n太晚手肘卡住，太早手伸直沒力。\n\n你最常打在哪一格？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -362,5 +376,10 @@
    "Net News 2023，The Strike Zone"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "51f620eb0a6469f5e98ba2280cd9f65dfed9b354",
+ "en": {
+  "title": "Nine spots. Only one is right.",
+  "ig": "Where should you hit the ball? We tried all nine boxes. Late, early, high and low all go wrong. The sweet one: about 30 cm in front of you, between waist and chest 🎯"
+ }
 }
