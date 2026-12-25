@@ -81,7 +81,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Classy ad. Then a ball hits the coffee"
   },
   {
    "t": [
@@ -95,7 +96,8 @@
    "y": [
     1374,
     1491
-   ]
+   ],
+   "en": "Seven a.m."
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "The river isn't awake yet."
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "y": [
     1374,
     1491
-   ]
+   ],
+   "en": "Neither is he."
   },
   {
    "t": [
@@ -137,7 +141,8 @@
    "y": [
     1374,
     1490
-   ]
+   ],
+   "en": "Across from him: fresh milk."
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "y": [
     1374,
     1490
-   ]
+   ],
+   "en": "Softly, she hits one over."
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Good morning, latte."
   },
   {
    "t": [
@@ -179,7 +186,8 @@
    "y": [
     1374,
     1490
-   ]
+   ],
+   "en": "He used to be black coffee."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "y": [
     1374,
     1488
-   ]
+   ],
+   "en": "Sorry, got some in you."
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "y": [
     1374,
     1488
-   ]
+   ],
+   "en": "Far away, someone else arrives."
   },
   {
    "t": [
@@ -221,7 +231,8 @@
    "y": [
     1374,
     1490
-   ]
+   ],
+   "en": "…Wait, that's salt."
   },
   {
    "t": [
@@ -235,7 +246,8 @@
    "y": [
     1374,
     1488
-   ]
+   ],
+   "en": "Here's to another full cup."
   }
  ],
  "labels": [],
@@ -285,8 +297,13 @@
    49.42
   ]
  ],
- "ig": "早上七點，河還沒醒，他也還沒。\n\n本來是一支很安靜的咖啡廣告，\n直到對面那位鮮奶，輕輕地打了一球過來。\n\n他早上出門的時候是黑咖啡。\n\n你早上那一杯，是黑的還是加奶的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #咖啡 #早安",
+ "ig": "早上七點，河還沒醒，他也還沒。\n\n本來是一支很安靜的咖啡廣告，\n直到對面那位鮮奶，輕輕地打了一球過來。\n\n他早上出門的時候是黑咖啡。\n\n你早上那一杯，是黑的還是加奶的？\n\nThis was meant to be a quiet coffee ad. Then the milk gently hit one over ☕ He left home this morning as a black coffee. How do you take yours?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #咖啡 #早安",
  "threads": "出門是黑咖啡，打完一球變拿鐵。\n\n你今天那杯，加了什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "ca9e05a886252e85582c0489361b1e10afc6bdea",
+ "en": {
+  "title": "Classy ad. Then a ball hits the coffee",
+  "ig": "This was meant to be a quiet coffee ad. Then the milk gently hit one over ☕ He left home this morning as a black coffee. How do you take yours?"
+ }
 }
