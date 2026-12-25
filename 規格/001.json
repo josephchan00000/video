@@ -61,7 +61,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Someone shook the globe. They play on."
   },
   {
    "t": [
@@ -75,7 +76,8 @@
    "y": [
     345,
     454
-   ]
+   ],
+   "en": "Christmas Eve. Open as usual."
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     1419,
     1521
-   ]
+   ],
+   "en": "…Not again."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "y": [
     1419,
     1521
-   ]
+   ],
+   "en": "The ball hasn't landed,"
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     1419,
     1521
-   ]
+   ],
+   "en": "so it isn't over."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     1419,
     1521
-   ]
+   ],
+   "en": "…Carry on."
   },
   {
    "t": [
@@ -145,7 +151,8 @@
    "y": [
     1413,
     1522
-   ]
+   ],
+   "en": "Merry Christmas. Finish, then sleep."
   }
  ],
  "labels": [],
@@ -167,8 +174,12 @@
    21.67
   ]
  ],
- "ig": "有人把雪花球拿起來搖。\n裡面的人飄在半空，球拍還握著。\n\n「……又來了。」\n球還沒落地，就還沒結束。\n\n搖的那個，最後自己先睡著了🎄\n\n聖誕快樂。你今晚是先睡的，還是還在打的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #聖誕節",
+ "ig": "有人把雪花球拿起來搖。\n裡面的人飄在半空，球拍還握著。\n\n「……又來了。」\n球還沒落地，就還沒結束。\n\n搖的那個，最後自己先睡著了🎄\n\n聖誕快樂。你今晚是先睡的，還是還在打的？\n\nA tennis court inside a snow globe. Someone picks it up and shakes it, and they still play the point 🎄 Merry Christmas.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #聖誕節",
  "threads": "有人把雪花球拿起來搖，裡面的人飄在半空還在打球。\n「……又來了。」\n\n搖的那個，最後自己先睡著。\n你今晚是先睡的，還是還在打的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Someone shook the globe. They play on.",
+  "ig": "A tennis court inside a snow globe. Someone picks it up and shakes it, and they still play the point 🎄 Merry Christmas."
+ }
 }
