@@ -81,7 +81,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The treasure is just another map"
   },
   {
    "t": [
@@ -95,7 +96,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Three captains, one map."
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "One ball at every stop."
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "Stop one: the ice field."
   },
   {
    "t": [
@@ -137,7 +141,8 @@
    "y": [
     1375,
     1487
-   ]
+   ],
+   "en": "The ball can't stop."
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "Neither can he."
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "Stop two: the deep sea."
   },
   {
    "t": [
@@ -179,7 +186,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "Luckily, one of them glows."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "And one of them sinks really fast."
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "Stop three: off the map."
   },
   {
    "t": [
@@ -221,7 +231,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "The ball never came down again."
   },
   {
    "t": [
@@ -235,7 +246,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "The end: X marks the spot."
   },
   {
    "t": [
@@ -249,7 +261,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Inside was another map."
   },
   {
    "t": [
@@ -263,7 +276,8 @@
    "y": [
     1375,
     1487
-   ]
+   ],
+   "en": "You pick the next stop."
   }
  ],
  "labels": [],
@@ -305,8 +319,13 @@
    52.83
   ]
  ],
- "ig": "三個船長，一張地圖，每到一站就下來打一球。\n\n冰原那站，球停不下來，海盜也停不下來。\n深海那站，船錨沉得特別快。\n第三站直接開出地圖了。\n\n寶箱打開，裡面是另一張地圖。\n\n下一站在哪，你來選？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #航海 #藏寶圖",
+ "ig": "三個船長，一張地圖，每到一站就下來打一球。\n\n冰原那站，球停不下來，海盜也停不下來。\n深海那站，船錨沉得特別快。\n第三站直接開出地圖了。\n\n寶箱打開，裡面是另一張地圖。\n\n下一站在哪，你來選？\n\nThree captains, one map, and one ball at every stop 🏴‍☠️ On the ice, the ball can't stop, and neither can the pirate. In the deep sea, the anchor sinks really fast. Stop three is off the map. Then they open the chest, and it's another map. Where should they go next?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #航海 #藏寶圖",
  "threads": "找了一整張地圖的寶藏，\n打開是另一張地圖。\n\n下一站你想去哪打球？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "22a91f36ecf966321fa9e7072730ef9b647f760b",
+ "en": {
+  "title": "The treasure is just another map",
+  "ig": "Three captains, one map, and one ball at every stop 🏴‍☠️ On the ice, the ball can't stop, and neither can the pirate. In the deep sea, the anchor sinks really fast. Stop three is off the map. Then they open the chest, and it's another map. Where should they go next?"
+ }
 }
