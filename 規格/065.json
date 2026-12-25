@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A bed taps you to sleep. Can you reach 10?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1360,
     1460
-   ]
+   ],
+   "en": "Turn the volume down a little."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1361,
     1458
-   ]
+   ],
+   "en": "Up here, only I can put you to sleep."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1365,
     1454
-   ]
+   ],
+   "en": "On tap ten, he fell asleep first."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1360,
     1460
-   ]
+   ],
+   "en": "I'm more awake with every count."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1360,
     1460
-   ]
+   ],
+   "en": "Good night, ball ten."
   }
  ],
  "labels": [
@@ -177,8 +183,13 @@
    45.75
   ]
  ],
- "ig": "睡前滑到這支，就別滑了。\n\n酷床鋪會敲你的螢幕十下，叩、叩、叩。\n很多人說數到六就不行了。\n\n至於誰先睡著……看到最後就知道。\n\n你數到第幾下？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #晚安 #助眠",
+ "ig": "睡前滑到這支，就別滑了。\n\n酷床鋪會敲你的螢幕十下，叩、叩、叩。\n很多人說數到六就不行了。\n\n至於誰先睡著……看到最後就知道。\n\n你數到第幾下？\n\nIf this shows up at bedtime, stop scrolling 🛏️ Cool Bed taps your screen ten times. Most people don't make it past six. As for who falls asleep first… watch to the end.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #晚安 #助眠",
  "threads": "一張會打網球的床，說要敲十下哄你睡。\n\n結果第十下沒有來。你數到第幾下？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "9ad1fd39433861690709646402e84bb8334237ae",
+ "en": {
+  "title": "A bed taps you to sleep. Can you reach 10?",
+  "ig": "If this shows up at bedtime, stop scrolling 🛏️ Cool Bed taps your screen ten times. Most people don't make it past six. As for who falls asleep first… watch to the end."
+ }
 }
