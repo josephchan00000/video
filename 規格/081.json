@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He doodles in class. Who shows up?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "Math class."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1382,
     1489
-   ]
+   ],
+   "en": "There's a man in the corner of the page."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1388,
     1484
-   ]
+   ],
+   "en": "He borrows a 0 from the book."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "Then a 9."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1382,
     1489
-   ]
+   ],
+   "en": "No opponent? Draw one."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "Flip faster and faster."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "Even the text falls over."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "The last page."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "Places, everyone!"
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "Teacher's here."
   }
  ],
  "labels": [
@@ -258,8 +269,13 @@
    46.67
   ]
  ],
- "ig": "數學課，課本角落有一個人。\n\n他跟課本借了一個 0 當球，再借一支 9 當球拍。\n沒有對手，就自己畫一個。\n翻到最後，連課文都被他打倒了。\n\n然後老師來了。\n\n你課本角落畫過最扯的東西是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #手翻書 #上課塗鴉",
+ "ig": "數學課，課本角落有一個人。\n\n他跟課本借了一個 0 當球，再借一支 9 當球拍。\n沒有對手，就自己畫一個。\n翻到最後，連課文都被他打倒了。\n\n然後老師來了。\n\n你課本角落畫過最扯的東西是什麼？\n\nMath class. A stick figure borrows a 0 for a ball and a 9 for a racket, then takes down the whole page ✏️ Then the teacher shows up. What did you draw in your textbooks?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #手翻書 #上課塗鴉",
  "threads": "課本角落的火柴人，跟課本借了 0 當球、9 當球拍。\n越翻越快，連課文都倒了。\n\n然後老師來了，還改了他的揮拍動作。\n\n你上課都偷畫什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "35829df19fc530816cf3ccc0ba2c49afdf3f1036",
+ "en": {
+  "title": "He doodles in class. Who shows up?",
+  "ig": "Math class. A stick figure borrows a 0 for a ball and a 9 for a racket, then takes down the whole page ✏️ Then the teacher shows up. What did you draw in your textbooks?"
+ }
 }
