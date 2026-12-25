@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Only one in the world. Want it?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1353,
     1455
-   ]
+   ],
+   "en": "True luxury"
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1353,
     1455
-   ]
+   ],
+   "en": "needs no explanation."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1363,
     1445
-   ]
+   ],
+   "en": "Every layer, finished by time."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1353,
     1455
-   ]
+   ],
+   "en": "Handmade."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1353,
     1455
-   ]
+   ],
+   "en": "…Sort of."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1353,
     1455
-   ]
+   ],
+   "en": "Cannot be copied."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1353,
     1455
-   ]
+   ],
+   "en": "Flies included at random."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1353,
     1454
-   ]
+   ],
+   "en": "Touching is not available."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1347,
     1461
-   ]
+   ],
+   "en": "In all the world, one pile."
   }
  ],
  "labels": [],
@@ -237,8 +247,13 @@
    45.5
   ]
  ],
- "ig": "真正的奢華，不需要解釋。\n\n每一層，都由時間完成。\n純手工。……算是。\n\n不可複製。\n蒼蠅，隨機附贈。\n觸感，不開放體驗。\n\n全球，只有一坨。\n\n這種等級的精品，你會擺客廳還是擺辦公室？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #精品廣告 #限量",
+ "ig": "真正的奢華，不需要解釋。\n\n每一層，都由時間完成。\n純手工。……算是。\n\n不可複製。\n蒼蠅，隨機附贈。\n觸感，不開放體驗。\n\n全球，只有一坨。\n\n這種等級的精品，你會擺客廳還是擺辦公室？\n\nTrue luxury needs no explanation 💩 Handmade. Sort of. Flies included at random.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #精品廣告 #限量",
  "threads": "每一層，都由時間完成。\n純手工。……算是。\n\n全球，只有一坨。\n\n你會擺客廳，還是擺辦公室？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "3721d397dee863926464d2edb4c8c68b3ed2983a",
+ "en": {
+  "title": "Only one in the world. Want it?",
+  "ig": "True luxury needs no explanation 💩 Handmade. Sort of. Flies included at random."
+ }
 }
