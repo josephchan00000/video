@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why are the X's on the board running?"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "need": 3.0,
    "words": 10,
    "text": "雷教練說，先畫兩個叉叉。",
-   "y": null
+   "y": null,
+   "en": "Coach Ray says: first, draw two X's."
   },
   {
    "t": [
@@ -99,7 +101,8 @@
    "need": 2.5,
    "words": 8,
    "text": "叉叉，自己跑起來了。",
-   "y": null
+   "y": null,
+   "en": "The X's start running by themselves."
   },
   {
    "t": [
@@ -113,7 +116,8 @@
    "y": [
     267,
     393
-   ]
+   ],
+   "en": "First shot: crosscourt."
   },
   {
    "t": [
@@ -124,7 +128,8 @@
    "need": 2.75,
    "words": 9,
    "text": "網子中間，低十五公分。",
-   "y": null
+   "y": null,
+   "en": "The net is 15 cm lower in the middle."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "need": 2.5,
    "words": 8,
    "text": "斜線，還多一公尺四。",
-   "y": null
+   "y": null,
+   "en": "And you get 1.4 m more court."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     289,
     370
-   ]
+   ],
+   "en": "He's pulled wide and hits it short."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "need": 2.75,
    "words": 9,
    "text": "踩進底線裡，才換直線。",
-   "y": null
+   "y": null,
+   "en": "Inside the baseline? Now go down the line."
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     292,
     367
-   ]
+   ],
+   "en": "Pros do this three times out of four."
   },
   {
    "t": [
@@ -185,7 +194,8 @@
    "need": 2.0,
    "words": 6,
    "text": "今天就練這個",
-   "y": null
+   "y": null,
+   "en": "Try this today"
   },
   {
    "t": [
@@ -196,7 +206,8 @@
    "need": 3.75,
    "words": 13,
    "text": "斜線對打，踩進場內才准打直線。",
-   "y": null
+   "y": null,
+   "en": "Rally crosscourt; go straight only from inside."
   },
   {
    "t": [
@@ -268,7 +279,7 @@
    49.0
   ]
  ],
- "ig": "雷教練說，先畫兩個叉叉。\n然後叉叉自己跑起來了。✏️\n\n這堂課只有兩句：\n斜線拉開，直線結束。\n\n為什麼先打斜線？\n網子中間比兩邊低 15 公分，對角又多 1.4 公尺，比較不會掛、也比較不會出界。\n什麼時候換直線？\n等他被拉到場外、回一顆短的，你踩進底線裡再換。職業選手站進場內的時候，四次有三次打直線。\n\n今天就練：跟朋友斜線對打，踩進場內才准打直線。\n\n你比賽最常死在哪裡：太早變直線，還是永遠不敢變？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #單打戰術 #斜線直線",
+ "ig": "雷教練說，先畫兩個叉叉。\n然後叉叉自己跑起來了。✏️\n\n這堂課只有兩句：\n斜線拉開，直線結束。\n\n為什麼先打斜線？\n網子中間比兩邊低 15 公分，對角又多 1.4 公尺，比較不會掛、也比較不會出界。\n什麼時候換直線？\n等他被拉到場外、回一顆短的，你踩進底線裡再換。職業選手站進場內的時候，四次有三次打直線。\n\n今天就練：跟朋友斜線對打，踩進場內才准打直線。\n\n你比賽最常死在哪裡：太早變直線，還是永遠不敢變？\n\nCoach Ray draws two X's, and they start running. ✏️ Two lines to remember: crosscourt opens the court, down the line finishes the point. Go straight only when he's pulled wide and you're inside the baseline.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #單打戰術 #斜線直線",
  "threads": "雷教練的黑板只有兩句話：斜線拉開，直線結束。\n\n重點是中間那一步：踩進底線裡，才換直線。站在後面硬變線，球就是會飛出去。\n\n你是太早變直線，還是永遠不敢變？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -288,5 +299,10 @@
    "Nick Bollettieri，Active.com"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "8d52e058f249ae3fb5a979a834b230469f03836c",
+ "en": {
+  "title": "Why are the X's on the board running?",
+  "ig": "Coach Ray draws two X's, and they start running. ✏️ Two lines to remember: crosscourt opens the court, down the line finishes the point. Go straight only when he's pulled wide and you're inside the baseline."
+ }
 }
