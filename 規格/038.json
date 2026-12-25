@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "300 m deep. Does the ball clear the net?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1383,
     1459
-   ]
+   ],
+   "en": "300 meters down, there's a tennis court."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1366,
     1474
-   ]
+   ],
+   "en": "The lights have never gone off."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1366,
     1476
-   ]
+   ],
+   "en": "Inside, it's all ocean too."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1368,
     1474
-   ]
+   ],
+   "en": "Down here, the ball moves slowly."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1377,
     1463
-   ]
+   ],
+   "en": "So slow, you're sure you'll reach it."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1373,
     1467
-   ]
+   ],
+   "en": "But the water holds your legs, too."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "One step short."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1366,
     1476
-   ]
+   ],
+   "en": "He ran the whole match."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1373,
     1469
-   ]
+   ],
+   "en": "The other one took three steps."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1373,
     1468
-   ]
+   ],
+   "en": "You can't rush in water. Set up early."
   }
  ],
  "labels": [],
@@ -255,8 +266,13 @@
    49.29
   ]
  ],
- "ig": "海面下三百公尺，有人在打網球。\n\n球走得很慢，慢到你覺得一定追得到。\n然後你發現，水也拉著你的腳。\n\n一個人跑了整場，另一個人只走了三步。\n\n你是跑整場的那個，還是只走三步的那個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #深海",
+ "ig": "海面下三百公尺，有人在打網球。\n\n球走得很慢，慢到你覺得一定追得到。\n然後你發現，水也拉著你的腳。\n\n一個人跑了整場，另一個人只走了三步。\n\n你是跑整場的那個，還是只走三步的那個？\n\nThree hundred meters down, someone is playing tennis. The ball is slow, but so are your legs 🐠 One ran the whole match. The other took three steps. Which one are you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #深海",
  "threads": "在海底打網球，球很慢，可是人更慢。\n\n跑整場的那個累到不行，對面那位只走了三步。\n\n你打球比較像哪一個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "e24fccccb4f0ef4c802b6bdc6689281b87d14723",
+ "en": {
+  "title": "300 m deep. Does the ball clear the net?",
+  "ig": "Three hundred meters down, someone is playing tennis. The ball is slow, but so are your legs 🐠 One ran the whole match. The other took three steps. Which one are you?"
+ }
 }
