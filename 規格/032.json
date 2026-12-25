@@ -85,7 +85,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A fin comes up. Then the ball is gone."
   },
   {
    "t": [
@@ -99,7 +100,8 @@
    "y": [
     1382,
     1489
-   ]
+   ],
+   "en": "The water was calm."
   },
   {
    "t": [
@@ -113,7 +115,8 @@
    "y": [
     1382,
     1490
-   ]
+   ],
+   "en": "Until the fin showed up."
   },
   {
    "t": [
@@ -127,7 +130,8 @@
    "y": [
     1388,
     1485
-   ]
+   ],
+   "en": "Player one hit a drop shot."
   },
   {
    "t": [
@@ -141,7 +145,8 @@
    "y": [
     1382,
     1492
-   ]
+   ],
+   "en": "The ball was gone."
   },
   {
    "t": [
@@ -155,7 +160,8 @@
    "y": [
     1382,
     1492
-   ]
+   ],
+   "en": "Player two hit one, too."
   },
   {
    "t": [
@@ -169,7 +175,8 @@
    "y": [
     1382,
     1492
-   ]
+   ],
+   "en": "This time, only a cap was left."
   },
   {
    "t": [
@@ -183,7 +190,8 @@
    "y": [
     1382,
     1492
-   ]
+   ],
+   "en": "Experts studied it for three days"
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "y": [
     1383,
     1491
-   ]
+   ],
+   "en": "and found it never goes to the backcourt."
   },
   {
    "t": [
@@ -211,7 +220,8 @@
    "y": [
     1388,
     1487
-   ]
+   ],
+   "en": "Because back there, it's 2 meters deep."
   },
   {
    "t": [
@@ -225,7 +235,8 @@
    "y": [
     1382,
     1489
-   ]
+   ],
+   "en": "And this shark"
   },
   {
    "t": [
@@ -239,7 +250,8 @@
    "y": [
     1380,
     1492
-   ]
+   ],
+   "en": "can't swim."
   },
   {
    "t": [
@@ -253,7 +265,8 @@
    "y": [
     1380,
     1492
-   ]
+   ],
+   "en": "That fin is a kickboard."
   },
   {
    "t": [
@@ -267,7 +280,8 @@
    "y": [
     1380,
     1492
-   ]
+   ],
+   "en": "So hit it deep,"
   },
   {
    "t": [
@@ -281,7 +295,8 @@
    "y": [
     1380,
     1492
-   ]
+   ],
+   "en": "and all it can do is watch."
   },
   {
    "t": [
@@ -295,7 +310,8 @@
    "y": [
     1388,
     1484
-   ]
+   ],
+   "en": "…Can anyone teach it to swim?"
   }
  ],
  "labels": [],
@@ -325,8 +341,13 @@
    50.71
   ]
  ],
- "ig": "水裡那片鰭，為什麼只追短球？🦈\n\n第一位，放了一顆短球。\n球，不見了。\n第二位，也放短球。\n這次，剩一頂帽子🧢\n\n專家研究了三天，發現牠從來不去後場。\n因為後場，水深兩公尺。\n\n而這隻鯊魚……\n不會游泳。\n\n那片鰭，是浮板。\n（幼兒班的。）\n\n所以對付他很簡單：球打深一點，他就只能看著。\n（還穿雨鞋。）\n\n有人要教他游泳嗎？你學游泳，第一堂是憋氣還是哭？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #鯊魚 #游泳",
+ "ig": "水裡那片鰭，為什麼只追短球？🦈\n\n第一位，放了一顆短球。\n球，不見了。\n第二位，也放短球。\n這次，剩一頂帽子🧢\n\n專家研究了三天，發現牠從來不去後場。\n因為後場，水深兩公尺。\n\n而這隻鯊魚……\n不會游泳。\n\n那片鰭，是浮板。\n（幼兒班的。）\n\n所以對付他很簡單：球打深一點，他就只能看著。\n（還穿雨鞋。）\n\n有人要教他游泳嗎？你學游泳，第一堂是憋氣還是哭？\n\nWhy does that fin only chase drop shots? 🦈 Player one's ball vanished. Player two left only a cap. Experts found it never goes to the backcourt, because it's 2 meters deep there, and this shark can't swim. So hit it deep. Who wants to teach him to swim?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #鯊魚 #游泳",
  "threads": "海洋驚悚片看到一半，鏡頭往下沉，才發現那片鰭是一塊浮板，上面寫著幼兒班。\n\n這隻鯊魚不會游泳，所以只敢在網前抓短球。\n想贏他，打深一點就好。\n\n有人要教他游泳嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "c11d91373834df6194c4ecf49ca38477454a4f28",
+ "en": {
+  "title": "A fin comes up. Then the ball is gone.",
+  "ig": "Why does that fin only chase drop shots? 🦈 Player one's ball vanished. Player two left only a cap. Experts found it never goes to the backcourt, because it's 2 meters deep there, and this shark can't swim. So hit it deep. Who wants to teach him to swim?"
+ }
 }
