@@ -53,7 +53,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "This video has no end. Spot the seam?"
   },
   {
    "t": [
@@ -67,7 +68,8 @@
    "y": [
     1387,
     1472
-   ]
+   ],
+   "en": "One ball played through 99 videos."
   },
   {
    "t": [
@@ -81,7 +83,8 @@
    "y": [
     1382,
     1477
-   ]
+   ],
+   "en": "A banana hit it. So did a fridge."
   },
   {
    "t": [
@@ -95,7 +98,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Some won. Some are still asleep."
   },
   {
    "t": [
@@ -109,7 +113,8 @@
    "y": [
     1387,
     1472
-   ]
+   ],
+   "en": "It's not over till the ball lands."
   },
   {
    "t": [
@@ -123,7 +128,8 @@
    "y": [
     1334,
     1525
-   ]
+   ],
+   "en": "One more ball."
   }
  ],
  "labels": [],
@@ -153,7 +159,7 @@
    44.0
   ]
  ],
- "ig": "第一百支。\n\n一顆球從第一支片的雪花球前面出發，飛過前面的每一個場景，最後掉回同一張桌子上。\n\n香蕉打過，冰箱也打過。有人贏，有人還在睡。\n球還沒落地，就還沒結束。\n\n這支片沒有結尾，最後一格會接回第一格。讓它多跑幾圈，看看你找不找得到接點。\n\n你第一眼認出來的是哪一個場景？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #動畫 #網球",
+ "ig": "第一百支。\n\n一顆球從第一支片的雪花球前面出發，飛過前面的每一個場景，最後掉回同一張桌子上。\n\n香蕉打過，冰箱也打過。有人贏，有人還在睡。\n球還沒落地，就還沒結束。\n\n這支片沒有結尾，最後一格會接回第一格。讓它多跑幾圈，看看你找不找得到接點。\n\n你第一眼認出來的是哪一個場景？\n\nVideo one hundred. One ball leaves the snow globe, flies through every scene so far, and drops back onto the same table ❄️ The last frame runs into the first, so let it loop and look for the seam.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #動畫 #網球",
  "threads": "第一百支片：沒有結尾。\n\n一顆球飛過前面所有的場景，最後掉回出發的那張桌子。\n最後一格接第一格，會一直轉下去。\n\n你看了幾圈才發現？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -161,5 +167,10 @@
    "沒有外部數據"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "e2b8f1ba0e6b40ca86924f98e5664555d5c897db",
+ "en": {
+  "title": "This video has no end. Spot the seam?",
+  "ig": "Video one hundred. One ball leaves the snow globe, flies through every scene so far, and drops back onto the same table ❄️ The last frame runs into the first, so let it loop and look for the seam."
+ }
 }

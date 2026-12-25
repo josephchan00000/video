@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "0.3 seconds at the net. Can you react?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1384,
     1491
-   ]
+   ],
+   "en": "Outside the gates, a ball is coming."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1384,
     1488
-   ]
+   ],
+   "en": "Cool Sword takes a big backswing."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "…The ball's already gone by."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     396,
     1533
-   ]
+   ],
+   "en": "0.3 seconds. Just reading it takes 0.2."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     686,
     1533
-   ]
+   ],
+   "en": "That leaves your racket 40 cm to move."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1384,
     1491
-   ]
+   ],
+   "en": "At the net, use a shield, not a sword."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1339,
     1533
-   ]
+   ],
+   "en": "One: racket up at your chest, like a shield."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1393,
     1482
-   ]
+   ],
+   "en": "Two: when they hit, take a small hop."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1339,
     1536
-   ]
+   ],
+   "en": "Three: meet it in front, squeeze on contact."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1203,
     1535
-   ]
+   ],
+   "en": "Today: 3 meters from a wall, 20 in a row."
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "Sword at the baseline, shield at the net."
   },
   {
    "t": [
@@ -245,7 +257,8 @@
    "y": [
     1384,
     1488
-   ]
+   ],
+   "en": "…Does that count as in?"
   }
  ],
  "labels": [
@@ -405,7 +418,7 @@
    53.17
   ]
  ],
- "ig": "球飛過來 0.3 秒，光是看懂就花掉 0.2🛡️\n\n剩下那一點點時間，拍子只能走 40 公分。\n所以網前不要用劍，用盾。\n\n① 拍子舉在胸前，拍頭比手高\n② 他一打，你就小跳，10 公分就好\n③ 往前迎，在身體前面碰球，碰到才握緊\n\n今天就練：離牆三公尺，連打二十下。\n打滿二十下，牆會對你笑。\n\n你在網前最怕哪一種球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #截擊",
+ "ig": "球飛過來 0.3 秒，光是看懂就花掉 0.2🛡️\n\n剩下那一點點時間，拍子只能走 40 公分。\n所以網前不要用劍，用盾。\n\n① 拍子舉在胸前，拍頭比手高\n② 他一打，你就小跳，10 公分就好\n③ 往前迎，在身體前面碰球，碰到才握緊\n\n今天就練：離牆三公尺，連打二十下。\n打滿二十下，牆會對你笑。\n\n你在網前最怕哪一種球？\n\nThe ball reaches you in 0.3 seconds, and just reading it takes 0.2 🛡️ So at the net, carry a shield, not a sword. Racket up at your chest, a small hop when they hit, meet the ball in front.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #截擊",
  "threads": "網前不用劍，用盾🛡️\n\n球飛過來 0.3 秒，光看懂就花掉 0.2。往後一拉，球就過去了。\n剩下的時間，拍子只能走 40 公分。\n\n（酷寶劍也想當盾。球變兩半。「……這樣，算進嗎？」）\n\n你說呢，算進嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -437,5 +450,10 @@
    "常見的對牆截擊練習"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "d79c8f467875ff3d731b92991c64b70323acf866",
+ "en": {
+  "title": "0.3 seconds at the net. Can you react?",
+  "ig": "The ball reaches you in 0.3 seconds, and just reading it takes 0.2 🛡️ So at the net, carry a shield, not a sword. Racket up at your chest, a small hop when they hit, meet the ball in front."
+ }
 }
