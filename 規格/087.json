@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He jumped for a lob and never came down"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "Just a normal lob."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "He jumped for it."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "He didn't come down."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1384,
     1478
-   ]
+   ],
+   "en": "The lady on the third floor said hello."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1379,
     1482
-   ]
+   ],
+   "en": "A flock of birds honked at him."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "The clock tower told him he was late."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "The ball was waiting above the clouds."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "Got it."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1379,
     1482
-   ]
+   ],
+   "en": "His opponent had gone home for dinner."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1376,
     1485
-   ]
+   ],
+   "en": "\"Could someone pull my string?\""
   }
  ],
  "labels": [],
@@ -259,8 +270,13 @@
    51.29
   ]
  ],
- "ig": "一顆普通的高球，他跳起來接，然後就沒有下來了。\n\n三樓太太問他吃飽沒，一隊鳥按了喇叭，鐘樓說他遲到了。\n\n最後在雲上面，他真的接到了那顆球。\n只是對手已經回家吃飯了。\n\n誰有空，幫他拉一下線？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #氣球 #一鏡到底",
+ "ig": "一顆普通的高球，他跳起來接，然後就沒有下來了。\n\n三樓太太問他吃飽沒，一隊鳥按了喇叭，鐘樓說他遲到了。\n\n最後在雲上面，他真的接到了那顆球。\n只是對手已經回家吃飯了。\n\n誰有空，幫他拉一下線？\n\nJust a normal lob. He jumped for it and never came down 🎈 The lady on the third floor said hello, some birds honked, and the clock tower said he was late. He did get that ball, though. Who's free to pull his string?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #氣球 #一鏡到底",
  "threads": "他只是跳起來接一顆高球，\n現在人在雲上面，需要有人幫忙拉一下線。\n\n你跳起來最高碰過什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "28724ee19ac125beccee3fc5a374ebb527247233",
+ "en": {
+  "title": "He jumped for a lob and never came down",
+  "ig": "Just a normal lob. He jumped for it and never came down 🎈 The lady on the third floor said hello, some birds honked, and the clock tower said he was late. He did get that ball, though. Who's free to pull his string?"
+ }
 }
