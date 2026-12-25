@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Rich people's court: 2 nights, free set"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1385,
     1479
-   ]
+   ],
+   "en": "5 a.m. The mist is still tidying up."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1378,
     1484
-   ]
+   ],
+   "en": "The grass was combed yesterday."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1389,
     1473
-   ]
+   ],
+   "en": "Here, even hitting it out is elegant."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1380,
     1485
-   ]
+   ],
+   "en": "It lands in about fourteen seconds."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1378,
     1486
-   ]
+   ],
+   "en": "Transport not included."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1378,
     1486
-   ]
+   ],
+   "en": "Breakfast is the chef's choice."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1378,
     1486
-   ]
+   ],
+   "en": "Stay two nights, get a free set."
   }
  ],
  "labels": [
@@ -217,7 +225,7 @@
    42.33
   ]
  ],
- "ig": "清晨五點，霧還在打掃。草，昨天才梳過。\n\n這裡什麼都很優雅，連出界都很優雅，\n因為球要十四秒以後才會落地。\n\n早餐由主廚決定。住兩晚，送一盤。\n（一盤，指六局。）\n\n這種地方，你想帶誰去住？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #度假 #山上的早晨",
+ "ig": "清晨五點，霧還在打掃。草，昨天才梳過。\n\n這裡什麼都很優雅，連出界都很優雅，\n因為球要十四秒以後才會落地。\n\n早餐由主廚決定。住兩晚，送一盤。\n（一盤，指六局。）\n\n這種地方，你想帶誰去住？\n\nEverything here is elegant, even hitting it out: the ball takes fourteen seconds to land 🏔️ Stay two nights, get a free set. (Six games. Not dishes.) Who would you bring?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #度假 #山上的早晨",
  "threads": "住兩晚，送一盤。\n\n掀開蓋子才知道，他說的是六局那種。你會退房嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -225,5 +233,10 @@
    "網球在空氣裡的終端速度約每秒 20 多公尺（TWU 網球物理：質量 57 公克、阻力係數約 0.55～0.6），十四秒約落下 280 公尺；山谷深度是故事設定"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "c55b0b7831814e3ae92a61db416db6cf086611ab",
+ "en": {
+  "title": "Rich people's court: 2 nights, free set",
+  "ig": "Everything here is elegant, even hitting it out: the ball takes fourteen seconds to land 🏔️ Stay two nights, get a free set. (Six games. Not dishes.) Who would you bring?"
+ }
 }
