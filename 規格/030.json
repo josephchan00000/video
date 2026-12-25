@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Frying pan or racket: which is bigger?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     274,
     392
-   ]
+   ],
+   "en": "Three rackets, taken apart."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     270,
     397
-   ]
+   ],
+   "en": "Whirlwind 98 has the thickest frame."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     270,
     397
-   ]
+   ],
+   "en": "A thick frame gives you free power."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     270,
     397
-   ]
+   ],
+   "en": "Precision 95 has the thinnest."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     270,
     391
-   ]
+   ],
+   "en": "A thin frame obeys your every move."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     276,
     385
-   ]
+   ],
+   "en": "Square Head 98: a higher sweet spot."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     279,
     389
-   ]
+   ],
+   "en": "Good for serves and topspin."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     287,
     379
-   ]
+   ],
+   "en": "95 and 98 differ by one matchbox."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     270,
     397
-   ]
+   ],
+   "en": "Measure this today"
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     403,
     1630
-   ]
+   ],
+   "en": "Grip it. One index finger should still fit."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     270,
     395
-   ]
+   ],
+   "en": "Racket number four: a frying pan."
   },
   {
    "t": [
@@ -237,7 +249,8 @@
    "y": [
     284,
     950
-   ]
+   ],
+   "en": "28 cm across is exactly 95 square inches."
   },
   {
    "t": [
@@ -251,7 +264,8 @@
    "y": [
     274,
     392
-   ]
+   ],
+   "en": "The sweet spot is the egg."
   }
  ],
  "labels": [
@@ -622,7 +636,7 @@
    46.58
   ]
  ],
- "ig": "平底鍋跟球拍，哪一個拍面比較大？🍳🎾\n\n先看三支球拍，拆開來看：\n① 旋風 98：框最厚，23.5 公釐。框不太彎，會幫你出力\n② 精準 95：框最薄，19.5 公釐。框會彎一下，出多少力都算你的\n③ 方頭 98：甜區比較高，適合發球、打上旋的人\n\n那 95 跟 98 差多少？\n只差一個火柴盒。\n\n所以挑拍先別管數字，今天就量這個👉 正常握住球拍，手指跟手掌中間，剛好塞得下另一隻手的食指。\n塞不下，太細。還有空，太粗。\n\n最後的答案：\n28 公分的平底鍋，剛好 95 平方吋。\n……一樣大。\n\n你現在的球拍，食指塞得下嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #球拍",
+ "ig": "平底鍋跟球拍，哪一個拍面比較大？🍳🎾\n\n先看三支球拍，拆開來看：\n① 旋風 98：框最厚，23.5 公釐。框不太彎，會幫你出力\n② 精準 95：框最薄，19.5 公釐。框會彎一下，出多少力都算你的\n③ 方頭 98：甜區比較高，適合發球、打上旋的人\n\n那 95 跟 98 差多少？\n只差一個火柴盒。\n\n所以挑拍先別管數字，今天就量這個👉 正常握住球拍，手指跟手掌中間，剛好塞得下另一隻手的食指。\n塞不下，太細。還有空，太粗。\n\n最後的答案：\n28 公分的平底鍋，剛好 95 平方吋。\n……一樣大。\n\n你現在的球拍，食指塞得下嗎？\n\nFrying pan or racket: which one has the bigger face? 🍳 A thick frame gives you free power, a thin one does exactly what you tell it, and 95 and 98 differ by just one matchbox. So don't worry about the number. Hold the grip and check that one index finger fits in the gap. Does yours fit?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #球拍",
  "threads": "算了一下，28 公分的平底鍋，拍面剛好 95 平方吋，跟球拍一樣大。\n\n95 跟 98 其實只差一個火柴盒。\n挑球拍先看握把：握住以後，剛好塞得下一根食指，就是你的尺寸。\n\n你的塞得下嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -650,5 +664,10 @@
    "遊戲裡方頭 98 的甜區設定；一般選拍教學也這樣寫"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "3152d5778573a05af98156cf081c3a0b998d66e6",
+ "en": {
+  "title": "Frying pan or racket: which is bigger?",
+  "ig": "Frying pan or racket: which one has the bigger face? 🍳 A thick frame gives you free power, a thin one does exactly what you tell it, and 95 and 98 differ by just one matchbox. So don't worry about the number. Hold the grip and check that one index finger fits in the gap. Does yours fit?"
+ }
 }
