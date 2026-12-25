@@ -82,7 +82,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "On the Moon, a lob takes 42 s to land"
   },
   {
    "t": [
@@ -93,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "不快轉，真的等。",
-   "y": null
+   "y": null,
+   "en": "No fast-forward. We really wait."
   },
   {
    "t": [
@@ -104,7 +106,8 @@
    "need": 1.8,
    "words": 4,
    "text": "目標上升。",
-   "y": null
+   "y": null,
+   "en": "Target rising."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "need": 1.8,
    "words": 4,
    "text": "還在上升。",
-   "y": null
+   "y": null,
+   "en": "Still rising."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "need": 1.8,
    "words": 4,
    "text": "……還在上升。",
-   "y": null
+   "y": null,
+   "en": "...Still rising."
   },
   {
    "t": [
@@ -137,7 +142,8 @@
    "need": 3.25,
    "words": 11,
    "text": "你旁邊那個人，沒有戴頭盔。",
-   "y": null
+   "y": null,
+   "en": "The guy next to you has no helmet."
   },
   {
    "t": [
@@ -148,7 +154,8 @@
    "need": 1.8,
    "words": 4,
    "text": "那是咖啡。",
-   "y": null
+   "y": null,
+   "en": "That's Coffee."
   },
   {
    "t": [
@@ -162,7 +169,8 @@
    "y": [
     295,
     341
-   ]
+   ],
+   "en": "Highest point: 355 meters."
   },
   {
    "t": [
@@ -173,7 +181,8 @@
    "need": 2.0,
    "words": 6,
    "text": "大約一百層樓。",
-   "y": null
+   "y": null,
+   "en": "About 100 floors."
   },
   {
    "t": [
@@ -184,7 +193,8 @@
    "need": 2.0,
    "words": 6,
    "text": "想喝？你有頭盔。",
-   "y": null
+   "y": null,
+   "en": "Want a sip? You're wearing a helmet."
   },
   {
    "t": [
@@ -195,7 +205,8 @@
    "need": 1.8,
    "words": 5,
    "text": "還有十五秒。",
-   "y": null
+   "y": null,
+   "en": "Fifteen seconds left."
   },
   {
    "t": [
@@ -206,7 +217,8 @@
    "need": 2.25,
    "words": 7,
    "text": "開始下降，請就位。",
-   "y": null
+   "y": null,
+   "en": "It's coming down. Take your position."
   },
   {
    "t": [
@@ -217,7 +229,8 @@
    "need": 1.8,
    "words": 3,
    "text": "……請就位。",
-   "y": null
+   "y": null,
+   "en": "...Take your position."
   },
   {
    "t": [
@@ -228,7 +241,8 @@
    "need": 1.8,
    "words": 4,
    "text": "不要回頭。",
-   "y": null
+   "y": null,
+   "en": "Don't look back."
   },
   {
    "t": [
@@ -239,7 +253,8 @@
    "need": 1.8,
    "words": 4,
    "text": "目標落地。",
-   "y": null
+   "y": null,
+   "en": "Target down."
   },
   {
    "t": [
@@ -250,7 +265,8 @@
    "need": 1.8,
    "words": 2,
    "text": "……出界。",
-   "y": null
+   "y": null,
+   "en": "...Out."
   },
   {
    "t": [
@@ -261,7 +277,8 @@
    "need": 1.8,
    "words": 2,
    "text": "重打。",
-   "y": null
+   "y": null,
+   "en": "Do it again."
   },
   {
    "t": [
@@ -275,7 +292,8 @@
    "y": [
     182,
     243
-   ]
+   ],
+   "en": "Here, you wait 42 seconds."
   },
   {
    "t": [
@@ -289,7 +307,8 @@
    "y": [
     280,
     341
-   ]
+   ],
+   "en": "On Earth, only 5."
   }
  ],
  "labels": [
@@ -548,7 +567,7 @@
    47.46
   ]
  ],
- "ig": "在月球打一顆高球，要等 42 秒才落地🌕\n\n這支沒有快轉，你真的陪他等了 42 秒。\n\n「目標上升。」\n「還在上升。」\n「……還在上升。」\n「你旁邊那個人，沒有戴頭盔。」\n「那是咖啡。」\n\n同一拍在地球上，球飛到三十公尺，5 秒就掉下來了。\n月球的重力只有地球的六分之一，又沒有空氣擋著，球會飛到 355 公尺，大約一百層樓。\n\n這 42 秒，你會先喝口水，還是一直抬頭等？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #月球 #高球 #太空人",
+ "ig": "在月球打一顆高球，要等 42 秒才落地🌕\n\n這支沒有快轉，你真的陪他等了 42 秒。\n\n「目標上升。」\n「還在上升。」\n「……還在上升。」\n「你旁邊那個人，沒有戴頭盔。」\n「那是咖啡。」\n\n同一拍在地球上，球飛到三十公尺，5 秒就掉下來了。\n月球的重力只有地球的六分之一，又沒有空氣擋著，球會飛到 355 公尺，大約一百層樓。\n\n這 42 秒，你會先喝口水，還是一直抬頭等？\n\nA lob on the Moon takes 42 seconds to come down 🌕 This video doesn't speed it up: you really wait. \"Target rising.\" \"Still rising.\" \"The guy next to you has no helmet.\" \"That's Coffee.\" The same shot on Earth is back in 5 seconds. Moon gravity is one sixth of ours, and there's no air to slow the ball, so it climbs 355 meters. What would you do for 42 seconds?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #月球 #高球 #太空人",
  "threads": "在月球打一顆高球，要等 42 秒才落地。\n\n「還在上升。」\n「你旁邊那個人，沒有戴頭盔。」\n「那是咖啡。」\n\n這 42 秒，你會做什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -571,5 +590,10 @@
    "咖啡、躺椅、重打",
    "劇情"
   ]
- ]
+ ],
+ "zh": "85eecf1bdc7b2a00fc7f708d49ac45d0c0ad10b6",
+ "en": {
+  "title": "On the Moon, a lob takes 42 s to land",
+  "ig": "A lob on the Moon takes 42 seconds to come down 🌕 This video doesn't speed it up: you really wait. \"Target rising.\" \"Still rising.\" \"The guy next to you has no helmet.\" \"That's Coffee.\" The same shot on Earth is back in 5 seconds. Moon gravity is one sixth of ours, and there's no air to slow the ball, so it climbs 355 meters. What would you do for 42 seconds?"
+ }
 }
