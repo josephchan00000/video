@@ -86,7 +86,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "2 a.m., alone. Who returned ball 500?"
   },
   {
    "t": [
@@ -100,7 +101,8 @@
    "y": [
     1356,
     1466
-   ]
+   ],
+   "en": "Two in the morning."
   },
   {
    "t": [
@@ -114,7 +116,8 @@
    "y": [
     1356,
     1466
-   ]
+   ],
+   "en": "She's the only one left on court."
   },
   {
    "t": [
@@ -128,7 +131,8 @@
    "y": [
     1356,
     1466
-   ]
+   ],
+   "en": "Everyone told her to go home."
   },
   {
    "t": [
@@ -139,7 +143,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第 498 球",
-   "y": null
+   "y": null,
+   "en": "Ball 498"
   },
   {
    "t": [
@@ -150,7 +155,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第 499 球",
-   "y": null
+   "y": null,
+   "en": "Ball 499"
   },
   {
    "t": [
@@ -164,7 +170,8 @@
    "y": [
     1364,
     1456
-   ]
+   ],
+   "en": "Ball 500. The last one."
   },
   {
    "t": [
@@ -178,7 +185,8 @@
    "y": [
     1356,
     1466
-   ]
+   ],
+   "en": "There's no one on the other side."
   },
   {
    "t": [
@@ -192,7 +200,8 @@
    "y": [
     1356,
     1466
-   ]
+   ],
+   "en": "…Someone hit it back."
   },
   {
    "t": [
@@ -206,7 +215,8 @@
    "y": [
     1371,
     1450
-   ]
+   ],
+   "en": "He'd picked up the other 499."
   },
   {
    "t": [
@@ -220,7 +230,8 @@
    "y": [
     1356,
     1464
-   ]
+   ],
+   "en": "\"Can I go to sleep now?\""
   },
   {
    "t": [
@@ -234,7 +245,8 @@
    "y": [
     1356,
     1465
-   ]
+   ],
+   "en": "\"One more ball.\""
   },
   {
    "t": [
@@ -245,7 +257,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第 501 球",
-   "y": null
+   "y": null,
+   "en": "Ball 501"
   }
  ],
  "labels": [],
@@ -275,7 +288,12 @@
    52.21
   ]
  ],
- "ig": "凌晨兩點，球場只剩她一個人。\n每個人都叫她回家。\n\n第 500 球打出去，對面沒有人。\n……然後，有人把球打回來了。\n\n燈亮了才看到，前面 499 顆，他全部撿好了🐸\n\n「我可以睡了嗎？」\n「再一球。」\n\n有沒有一個人，會陪你打到這麼晚？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #凜 #黑白電影",
+ "ig": "凌晨兩點，球場只剩她一個人。\n每個人都叫她回家。\n\n第 500 球打出去，對面沒有人。\n……然後，有人把球打回來了。\n\n燈亮了才看到，前面 499 顆，他全部撿好了🐸\n\n「我可以睡了嗎？」\n「再一球。」\n\n有沒有一個人，會陪你打到這麼晚？\n\nTwo in the morning. Everyone told her to go home. She hits ball 500 into the dark, with no one on the other side. Then it comes back 🐸 Who would stay up this late to hit with you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #凜 #黑白電影",
  "threads": "凌晨兩點，她一個人打到第 500 球。\n對面沒有人。\n\n……然後，有人把球打回來了🐸\n\n有沒有一個人，會陪你打到這麼晚？\n\n#獨立遊戲開發 #霓虹破發",
- "facts": []
+ "facts": [],
+ "zh": "b69297057f259bb5142e851fb50a470a5d4c7009",
+ "en": {
+  "title": "2 a.m., alone. Who returned ball 500?",
+  "ig": "Two in the morning. Everyone told her to go home. She hits ball 500 into the dark, with no one on the other side. Then it comes back 🐸 Who would stay up this late to hit with you?"
+ }
 }
