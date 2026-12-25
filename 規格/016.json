@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 5,
  "color": "#00F0FF",
- "name": "體力_第二十拍",
- "file": "影片/016_體力_第二十拍.mp4",
- "cover": "首圖/016_體力_第二十拍.jpg",
- "music": "音軌/016_體力_第二十拍_音樂.m4a",
- "sfx": "音軌/016_體力_第二十拍_音效.m4a",
- "key": "不進了",
+ "name": "打到第二十拍_你的腳還在嗎",
+ "file": "影片/016_打到第二十拍_你的腳還在嗎.mp4",
+ "cover": "首圖/016_打到第二十拍_你的腳還在嗎.jpg",
+ "music": "音軌/016_打到第二十拍_你的腳還在嗎_音樂.m4a",
+ "sfx": "音軌/016_打到第二十拍_你的腳還在嗎_音效.m4a",
+ "key": "腳還在",
  "size": [
   1080,
   1920
@@ -93,11 +93,12 @@
    ],
    "need": 4.0,
    "words": 14,
-   "text": "打到第二十拍／球為什麼就不進了？",
+   "text": "打到第二十拍／你的腳還在嗎？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Shot 20 of the rally. Got any legs left?"
   },
   {
    "t": [
@@ -111,7 +112,8 @@
    "y": [
     242,
     443
-   ]
+   ],
+   "en": "Shot twenty."
   },
   {
    "t": [
@@ -125,7 +127,8 @@
    "y": [
     1345,
     1495
-   ]
+   ],
+   "en": "No melting!!"
   },
   {
    "t": [
@@ -139,7 +142,8 @@
    "y": [
     971,
     1461
-   ]
+   ],
+   "en": "Heart rate 70%: still accurate."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "y": [
     971,
     1462
-   ]
+   ],
+   "en": "At 90%, accuracy drops by half."
   },
   {
    "t": [
@@ -167,7 +172,8 @@
    "y": [
     1356,
     1483
-   ]
+   ],
+   "en": "I said no melting!"
   },
   {
    "t": [
@@ -181,7 +187,8 @@
    "y": [
     268,
     395
-   ]
+   ],
+   "en": "1. Yell when you hit"
   },
   {
    "t": [
@@ -192,7 +199,8 @@
    "need": 4.0,
    "words": 14,
    "text": "球速多 3.8%，氧氣沒多花。",
-   "y": null
+   "y": null,
+   "en": "3.8% more ball speed, no extra oxygen."
   },
   {
    "t": [
@@ -206,7 +214,8 @@
    "y": [
     268,
     398
-   ]
+   ],
+   "en": "2. Two steps will do. No need to sprint"
   },
   {
    "t": [
@@ -220,7 +229,8 @@
    "y": [
     404,
     1274
-   ]
+   ],
+   "en": "80% of balls come within 2.5 meters."
   },
   {
    "t": [
@@ -234,7 +244,8 @@
    "y": [
     1398,
     1505
-   ]
+   ],
+   "en": "This student is an exception."
   },
   {
    "t": [
@@ -248,7 +259,8 @@
    "y": [
     1344,
     1495
-   ]
+   ],
+   "en": "Last shot!!"
   },
   {
    "t": [
@@ -262,7 +274,8 @@
    "y": [
     315,
     488
-   ]
+   ],
+   "en": "Class dismissed."
   },
   {
    "t": [
@@ -276,7 +289,8 @@
    "y": [
     273,
     393
-   ]
+   ],
+   "en": "3. You get 25 seconds between points"
   },
   {
    "t": [
@@ -290,7 +304,8 @@
    "y": [
     260,
     406
-   ]
+   ],
+   "en": "5 seconds: turn and walk away."
   },
   {
    "t": [
@@ -304,7 +319,8 @@
    "y": [
     260,
     1322
-   ]
+   ],
+   "en": "10 seconds: breathe out slowly."
   },
   {
    "t": [
@@ -318,7 +334,8 @@
    "y": [
     260,
     405
-   ]
+   ],
+   "en": "5 seconds: plan the next ball."
   },
   {
    "t": [
@@ -332,7 +349,8 @@
    "y": [
     260,
     403
-   ]
+   ],
+   "en": "5 seconds: do your routine."
   },
   {
    "t": [
@@ -346,7 +364,8 @@
    "y": [
     1319,
     1480
-   ]
+   ],
+   "en": "…Close the door, please."
   },
   {
    "t": [
@@ -360,7 +379,8 @@
    "y": [
     406,
     593
-   ]
+   ],
+   "en": "One more set!!"
   },
   {
    "t": [
@@ -374,7 +394,8 @@
    "y": [
     251,
     392
-   ]
+   ],
+   "en": "Try this today"
   },
   {
    "t": [
@@ -388,7 +409,8 @@
    "y": [
     400,
     495
-   ]
+   ],
+   "en": "Sprint 10 s, walk 25 s. 8 rounds."
   }
  ],
  "labels": [
@@ -652,7 +674,7 @@
    54.47
   ]
  ],
- "ig": "打到第二十拍，球為什麼就不進了？💪\n\n研究量過：心率到最大的 70%，準度跟休息時一樣；\n衝到 90%，業餘的準度少一半，高手也少四成。\n所以重點不是更用力，是別讓心率爆掉：\n\n① 打到球，喊出聲把氣吐掉：球速多 3.8%，氧氣沒有多花\n② 八成的球離你不到 2.5 公尺，兩步就到，不用每球都衝\n③ 分跟分之間有 25 秒：\n　5 秒轉身走開 → 10 秒慢慢吐氣 → 5 秒想好下一球 → 5 秒固定動作\n\n今天就練：衝 10 秒、走 25 秒，做 8 組。\n（酷冰箱全程 4°C，他沒有在動。）\n\n你打到第幾拍會開始喘？\n\n（疲勞與準度：Lyons 等 2013；喊聲與球速：Callison 等 2014）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #體能訓練",
+ "ig": "打到第二十拍，球為什麼就不進了？💪\n\n研究量過：心率到最大的 70%，準度跟休息時一樣；\n衝到 90%，業餘的準度少一半，高手也少四成。\n所以重點不是更用力，是別讓心率爆掉：\n\n① 打到球，喊出聲把氣吐掉：球速多 3.8%，氧氣沒有多花\n② 八成的球離你不到 2.5 公尺，兩步就到，不用每球都衝\n③ 分跟分之間有 25 秒：\n　5 秒轉身走開 → 10 秒慢慢吐氣 → 5 秒想好下一球 → 5 秒固定動作\n\n今天就練：衝 10 秒、走 25 秒，做 8 組。\n（酷冰箱全程 4°C，他沒有在動。）\n\n你打到第幾拍會開始喘？\n\n（疲勞與準度：Lyons 等 2013；喊聲與球速：Callison 等 2014）\n\nWhy does it fall apart on shot 20? 💪 At 90% heart rate, amateurs lose half their accuracy. So yell when you hit, don't sprint for balls two steps away, and use all 25 seconds between points to breathe.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #體能訓練",
  "threads": "心率衝到九成，業餘的準度少一半，高手也少四成。\n所以打到後面不進，不是手感不見，是喘。\n\n教練：「不准走路！不准坐下！不准融化！」\n冰淇淋先走了。你打到第幾拍會開始喘？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -672,5 +694,10 @@
    "網球規則"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "1d71a405e035052291cd108ca7340fc2a405827a",
+ "en": {
+  "title": "Shot 20 of the rally. Got any legs left?",
+  "ig": "Why does it fall apart on shot 20? 💪 At 90% heart rate, amateurs lose half their accuracy. So yell when you hit, don't sprint for balls two steps away, and use all 25 seconds between points to breathe."
+ }
 }
