@@ -61,7 +61,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why are four names on this racket?"
   },
   {
    "t": [
@@ -75,7 +76,8 @@
    "y": [
     1380,
     1480
-   ]
+   ],
+   "en": "This racket is taller than he is."
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     1380,
     1481
-   ]
+   ],
+   "en": "\"Hold tight. Don't drop it.\""
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "y": [
     1384,
     1476
-   ]
+   ],
+   "en": "Day one: he didn't hit a single ball."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     1380,
     1480
-   ]
+   ],
+   "en": "Year three: he hit one."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     1380,
     1480
-   ]
+   ],
+   "en": "Year ten: now Grandpa can't keep up."
   },
   {
    "t": [
@@ -145,7 +151,8 @@
    "y": [
     1380,
     1484
-   ]
+   ],
+   "en": "The same racket."
   },
   {
    "t": [
@@ -159,7 +166,8 @@
    "y": [
     1380,
     1480
-   ]
+   ],
+   "en": "With four people's names on it."
   },
   {
    "t": [
@@ -173,7 +181,8 @@
    "y": [
     1380,
     1480
-   ]
+   ],
+   "en": "And one space, still empty."
   },
   {
    "t": [
@@ -187,7 +196,8 @@
    "y": [
     1380,
     1484
-   ]
+   ],
+   "en": "\"Your turn.\""
   }
  ],
  "labels": [],
@@ -229,8 +239,13 @@
    51.79
   ]
  ],
- "ig": "阿公打過，阿忠打過，老鬍子打過，小弟也打過。\n\n同一支拍子，四個名字，二十年的錄影帶。\n\n最旁邊還有一格，是空的。\n\n第一個把球拍放到你手上的人，是誰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #傳承 #家庭錄影帶",
+ "ig": "阿公打過，阿忠打過，老鬍子打過，小弟也打過。\n\n同一支拍子，四個名字，二十年的錄影帶。\n\n最旁邊還有一格，是空的。\n\n第一個把球拍放到你手上的人，是誰？\n\nOne racket, four names, twenty years of tape. And one space, still empty 🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #傳承 #家庭錄影帶",
  "threads": "家裡的舊錄影帶，常常只拍到一半。\n\n有一支拍子，從 1958 年傳到現在，上面有四個名字，還空一格。\n\n誰教你打第一顆球的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "665a3687c47d4a6df21fb0b5a22f40c18e32f13b",
+ "en": {
+  "title": "Why are four names on this racket?",
+  "ig": "One racket, four names, twenty years of tape. And one space, still empty 🎾"
+ }
 }
