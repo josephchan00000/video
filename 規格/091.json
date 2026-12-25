@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "2 a.m. in the gym. Who is chasing me?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1319,
     1553
-   ]
+   ],
+   "en": "2 a.m. The Thunderstorm Gym."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "A ball's bouncing."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "…Nobody."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "Something's over there."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "He's coming!"
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "Don't make a sound."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "…Is he picking up balls?"
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "He's seen me."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "He just wanted to play."
   }
  ],
  "labels": [],
@@ -233,8 +243,13 @@
    47.08
   ]
  ],
- "ig": "半夜兩點，雷雨體育館，手機只剩 4%。\n\n有球聲。沒有人。\n然後那邊有東西，而且他追過來了。\n\n躲在鐵櫃後面看了五秒，才發現他是來撿球的。\n\n如果他遞球拍給你，你打還是不打？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #夜視 #殭屍",
+ "ig": "半夜兩點，雷雨體育館，手機只剩 4%。\n\n有球聲。沒有人。\n然後那邊有東西，而且他追過來了。\n\n躲在鐵櫃後面看了五秒，才發現他是來撿球的。\n\n如果他遞球拍給你，你打還是不打？\n\n2 a.m., an empty gym, 4% battery. A ball is bouncing, and there's nobody there 🧟 Then something starts running at me. If he handed you a racket, would you play?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #夜視 #殭屍",
  "threads": "半夜在體育館拍到的，看到最後十秒。\n\n他追了我一整條走廊，結果是來撿球的。\n\n他遞球拍過來，你敢接嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "e5ac91441f0a95ed496e93f541af7995c041af4a",
+ "en": {
+  "title": "2 a.m. in the gym. Who is chasing me?",
+  "ig": "2 a.m., an empty gym, 4% battery. A ball is bouncing, and there's nobody there 🧟 Then something starts running at me. If he handed you a racket, would you play?"
+ }
 }
