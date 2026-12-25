@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Fire vs. ice. The crowd keeps burning."
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "need": 3.5,
    "words": 12,
    "text": "傳說，有兩個人不該一起打球。",
-   "y": null
+   "y": null,
+   "en": "Legend says these two should never play."
   },
   {
    "t": [
@@ -95,7 +97,8 @@
    "need": 2.5,
    "words": 8,
    "text": "一個，把球點成火球。",
-   "y": null
+   "y": null,
+   "en": "One sets the ball on fire."
   },
   {
    "t": [
@@ -106,7 +109,8 @@
    "need": 2.75,
    "words": 9,
    "text": "另一個，手一抬，結冰了。",
-   "y": null
+   "y": null,
+   "en": "The other lifts a hand, and it freezes."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "need": 3.0,
    "words": 10,
    "text": "球落地，地上開了一朵霜。",
-   "y": null
+   "y": null,
+   "en": "It lands, and frost blooms on the court."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     268,
     388
-   ]
+   ],
+   "en": "Round two: the crowd starts to sweat."
   },
   {
    "t": [
@@ -142,7 +148,8 @@
    "need": 2.75,
    "words": 9,
    "text": "冒煙的，請自己拍一拍。",
-   "y": null
+   "y": null,
+   "en": "If you're smoking, please pat yourself out."
   },
   {
    "t": [
@@ -153,7 +160,8 @@
    "need": 2.25,
    "words": 7,
    "text": "冰跟火，同時到了。",
-   "y": null
+   "y": null,
+   "en": "Fire and ice, at the same time."
   },
   {
    "t": [
@@ -164,7 +172,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球，變成一顆茶葉蛋。",
-   "y": null
+   "y": null,
+   "en": "The ball turned into a tea egg."
   },
   {
    "t": [
@@ -178,7 +187,8 @@
    "y": [
     468,
     868
-   ]
+   ],
+   "en": "Round three: bring a fire extinguisher."
   }
  ],
  "labels": [
@@ -232,8 +242,13 @@
    47.83
   ]
  ],
- "ig": "傳說，有兩個人不該一起打球。\n\n一個把球點成火球，一個手一抬就結冰。\n觀眾席的雪人越看越矮，消防栓忙到沒空看球。\n\n冰跟火同時到的那一球，煙散掉以後，地上躺著一顆……茶葉蛋。\n\n第三回合：請帶滅火器。\n\n你要站火那邊，還是冰那邊？（蛋先搶先贏）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #巫師 #茶葉蛋",
+ "ig": "傳說，有兩個人不該一起打球。\n\n一個把球點成火球，一個手一抬就結冰。\n觀眾席的雪人越看越矮，消防栓忙到沒空看球。\n\n冰跟火同時到的那一球，煙散掉以後，地上躺著一顆……茶葉蛋。\n\n第三回合：請帶滅火器。\n\n你要站火那邊，還是冰那邊？（蛋先搶先贏）\n\nLegend says these two should never play each other 🔥 One sets the ball on fire, the other freezes it. The snowman in the crowd keeps getting shorter. Then fire and ice hit at once, and when the smoke clears, there's a tea egg on the court. Fire side or ice side?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #巫師 #茶葉蛋",
  "threads": "巫師跟火焰術士打網球。\n\n一個放火，一個結冰，來回打了十幾拍，\n最後球熟了，變成一顆茶葉蛋。\n\n你站火那邊還是冰那邊？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "a714c8e1e97a551d20cdb070afd2cb785da12d00",
+ "en": {
+  "title": "Fire vs. ice. The crowd keeps burning.",
+  "ig": "Legend says these two should never play each other 🔥 One sets the ball on fire, the other freezes it. The snowman in the crowd keeps getting shorter. Then fire and ice hit at once, and when the smoke clears, there's a tea egg on the court. Fire side or ice side?"
+ }
 }
