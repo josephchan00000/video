@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Day 1: all in the net. And day 100?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1369,
     1478
-   ]
+   ],
+   "en": "Day 1: every ball in the net."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1381,
     1466
-   ]
+   ],
+   "en": "Don't aim at the net. Aim a meter over it."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "Day 10: swinging hard, hitting long."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1381,
     1466
-   ]
+   ],
+   "en": "Same power, but brush up the ball."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1369,
     1478
-   ]
+   ],
+   "en": "Day 30: every ball goes in."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1369,
     1478
-   ]
+   ],
+   "en": "Then he stopped improving."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1381,
     1466
-   ]
+   ],
+   "en": "One shot over and over: 25% better."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1373,
     1474
-   ]
+   ],
+   "en": "Mixing the shots: 57% better."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1381,
     1466
-   ]
+   ],
+   "en": "Forehand, backhand, volley. Take turns."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "Day 100: nobody can return it."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1369,
     1478
-   ]
+   ],
+   "en": "Tomorrow: day 101."
   }
  ],
  "labels": [
@@ -350,7 +362,7 @@
    47.54
   ]
  ],
- "ig": "第一天，球球掛網。\n→ 別瞄網子，瞄它上面一公尺。\n\n第十天，用力了，球飛出界。\n→ 一樣用力，由下往上刷過去，球會自己掉下來。\n\n第三十天，球球都進。\n然後，就不進步了。\n\n一種球練到飽，進步兩成五。\n幾種球換著打，進步五成七。\n（這是大學棒球打者加練六週的實驗，練網球也用得到。）\n\n今天就練：正拍、反拍、截擊，一種一顆，輪著來。\n\n你現在是第幾天？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #訓練 #八零年代",
+ "ig": "第一天，球球掛網。\n→ 別瞄網子，瞄它上面一公尺。\n\n第十天，用力了，球飛出界。\n→ 一樣用力，由下往上刷過去，球會自己掉下來。\n\n第三十天，球球都進。\n然後，就不進步了。\n\n一種球練到飽，進步兩成五。\n幾種球換著打，進步五成七。\n（這是大學棒球打者加練六週的實驗，練網球也用得到。）\n\n今天就練：正拍、反拍、截擊，一種一顆，輪著來。\n\n你現在是第幾天？\n\nAim a meter over the net, then brush up so hard balls drop in. Stuck after that? Mix your shots 📈 In a study of college baseball hitters, mixed practice brought 57% gains. One-pitch practice brought 25%.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #訓練 #八零年代",
  "threads": "同一種球一直打，練完覺得自己好強，其實只進步兩成五。\n幾種球換著打，練的時候一直失誤，最後進步五成七。\n（棒球打者加練的實驗，練網球也用得到。）\n\n你平常是哪一種練法？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -366,5 +378,10 @@
    "Hall、Domingues、Cavazos 1994，大學棒球員加練打擊六週、每次 45 球（練法的研究，不是網球）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "e2b8f1ba0e6b40ca86924f98e5664555d5c897db",
+ "en": {
+  "title": "Day 1: all in the net. And day 100?",
+  "ig": "Aim a meter over the net, then brush up so hard balls drop in. Stuck after that? Mix your shots 📈 In a study of college baseball hitters, mixed practice brought 57% gains. One-pitch practice brought 25%."
+ }
 }
