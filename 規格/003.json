@@ -81,7 +81,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The last roll of toilet paper in the city"
   },
   {
    "t": [
@@ -95,7 +96,8 @@
    "y": [
     1336,
     1534
-   ]
+   ],
+   "en": "That year, bidets ruled the world."
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "In the whole city, one roll was left."
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "y": [
     1390,
     1482
-   ]
+   ],
+   "en": "He won't back down. He'll just get shorter."
   },
   {
    "t": [
@@ -137,7 +141,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "If one sheet can't stop them, use two."
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "y": [
     1328,
     1500
-   ]
+   ],
+   "en": "\"I cried three sheets.\" - Tissue Daily"
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "y": [
     1343,
     1500
-   ]
+   ],
+   "en": "\"Wiped every one of my eyes.\" - A critic"
   },
   {
    "t": [
@@ -179,7 +186,8 @@
    "y": [
     1382,
     1489
-   ]
+   ],
+   "en": "He's down to his last ply."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "y": [
     318,
     851
-   ]
+   ],
+   "en": "TOILET PAPER: The Last Roll"
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "y": [
     1393,
     1478
-   ]
+   ],
+   "en": "No one was hurt. Some got thinner."
   },
   {
    "t": [
@@ -221,7 +231,8 @@
    "y": [
     1382,
     1489
-   ]
+   ],
+   "en": "…Anybody there?"
   },
   {
    "t": [
@@ -235,7 +246,8 @@
    "y": [
     1382,
     1489
-   ]
+   ],
+   "en": "This stall's out of paper."
   }
  ],
  "labels": [],
@@ -269,8 +281,13 @@
    50.17
   ]
  ],
- "ig": "那一年，免治馬桶統治了世界🧻\n\n全城，只剩最後一捲。\n他不會退縮，只會變短。\n一張擋不住，就兩張。\n\n「我哭了三張。」——《面紙日報》\n「擦亮了我的每一隻眼睛。」——影評人\n\n本片無人受傷，只有變薄。\n\n你家現在還剩幾捲？先去看一下再回來留言。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #電影預告 #衛生紙",
+ "ig": "那一年，免治馬桶統治了世界🧻\n\n全城，只剩最後一捲。\n他不會退縮，只會變短。\n一張擋不住，就兩張。\n\n「我哭了三張。」——《面紙日報》\n「擦亮了我的每一隻眼睛。」——影評人\n\n本片無人受傷，只有變薄。\n\n你家現在還剩幾捲？先去看一下再回來留言。\n\nThat year, bidets ruled the world, and one roll was left in the whole city 🧻 He won't back down. He'll just get shorter. \"I cried three sheets.\" - Tissue Daily\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #電影預告 #衛生紙",
  "threads": "那一年，免治馬桶統治了世界。\n全城只剩最後一捲衛生紙，他決定出戰🧻\n\n最後十秒請看完。\n（正在廁所看的人，先確認一下旁邊那捲）\n\n你家還剩幾捲？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "bc32c0bc6134fe1bbf1ffdc5d4f65bfa30e5c1f6",
+ "en": {
+  "title": "The last roll of toilet paper in the city",
+  "ig": "That year, bidets ruled the world, and one roll was left in the whole city 🧻 He won't back down. He'll just get shorter. \"I cried three sheets.\" - Tissue Daily"
+ }
 }
