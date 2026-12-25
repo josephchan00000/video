@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "That's the Slipper. That's Delivery."
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1386,
     1457
-   ]
+   ],
+   "en": "The stargazer looks up every night."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1371,
     1474
-   ]
+   ],
+   "en": "He says that one's the Slipper."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1369,
     1476
-   ]
+   ],
+   "en": "That's the Delivery Scooter."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1376,
     1469
-   ]
+   ],
+   "en": "That's the Fridge at 2 a.m."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1376,
     1466
-   ]
+   ],
+   "en": "Moon Girl says he's making it up."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1376,
     1468
-   ]
+   ],
+   "en": "He looked at this one for a long time."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     281,
     382
-   ]
+   ],
+   "en": "Then one of the stars fell."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1369,
     1476
-   ]
+   ],
+   "en": "He hit it back."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1376,
     1468
-   ]
+   ],
+   "en": "The next day, there was one more star."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1318,
     1466
-   ]
+   ],
+   "en": "That's the Smash."
   }
  ],
  "labels": [],
@@ -251,8 +262,13 @@
    43.29
   ]
  ],
- "ig": "觀星者每天晚上都看天上。他說那是拖鞋座，那是外送座，那是半夜兩點的冰箱。\n\n月亮女孩說，你亂講。\n\n然後有一顆掉下來了。他很有禮貌，打回去。隔天，天上多了一顆。\n\n如果天上可以多一個星座，你想連成什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #觀星 #星座",
+ "ig": "觀星者每天晚上都看天上。他說那是拖鞋座，那是外送座，那是半夜兩點的冰箱。\n\n月亮女孩說，你亂講。\n\n然後有一顆掉下來了。他很有禮貌，打回去。隔天，天上多了一顆。\n\n如果天上可以多一個星座，你想連成什麼？\n\nThe stargazer looks up every night 🌌 That's the Slipper, that's the Delivery Scooter, and that's the Fridge at 2 a.m. Moon Girl says he's making it up. Then a star falls, and he politely hits it back. If you could add one constellation, what would it be?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #觀星 #星座",
  "threads": "拖鞋座、外送座、半夜兩點冰箱座，還有扣殺座。\n\n教科書沒有，但你抬頭找看看。你小時候有沒有自己取過星座的名字？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "31137cdddee982e07c80b983fe60d83c48a22872",
+ "en": {
+  "title": "That's the Slipper. That's Delivery.",
+  "ig": "The stargazer looks up every night 🌌 That's the Slipper, that's the Delivery Scooter, and that's the Fridge at 2 a.m. Moon Girl says he's making it up. Then a star falls, and he politely hits it back. If you could add one constellation, what would it be?"
+ }
 }

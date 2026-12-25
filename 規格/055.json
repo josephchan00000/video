@@ -85,7 +85,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Same ball. Why half the bounce on grass?"
   },
   {
    "t": [
@@ -99,7 +100,8 @@
    "y": [
     274,
     393
-   ]
+   ],
+   "en": "Four surfaces, one ball."
   },
   {
    "t": [
@@ -113,7 +115,8 @@
    "y": [
     289,
     370
-   ]
+   ],
+   "en": "All hit at 90 km/h, at the same time."
   },
   {
    "t": [
@@ -127,7 +130,8 @@
    "y": [
     275,
     384
-   ]
+   ],
+   "en": "Hard court: 95 cm."
   },
   {
    "t": [
@@ -141,7 +145,8 @@
    "y": [
     274,
     386
-   ]
+   ],
+   "en": "Clay is highest: 99 cm."
   },
   {
    "t": [
@@ -155,7 +160,8 @@
    "y": [
     285,
     382
-   ]
+   ],
+   "en": "It digs a hole and gets pushed up."
   },
   {
    "t": [
@@ -169,7 +175,8 @@
    "y": [
     275,
     384
-   ]
+   ],
+   "en": "Grass: only 49 cm."
   },
   {
    "t": [
@@ -183,7 +190,8 @@
    "y": [
     285,
     382
-   ]
+   ],
+   "en": "Grass is slick. The ball keeps 80% speed."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "y": [
     281,
     386
-   ]
+   ],
+   "en": "Ice: just 53 cm."
   },
   {
    "t": [
@@ -211,7 +220,8 @@
    "y": [
     276,
     391
-   ]
+   ],
+   "en": "A cold ball won't bounce."
   },
   {
    "t": [
@@ -225,7 +235,8 @@
    "y": [
     152,
     390
-   ]
+   ],
+   "en": "Twice as high, all because of the floor."
   },
   {
    "t": [
@@ -239,7 +250,8 @@
    "y": [
     285,
     382
-   ]
+   ],
+   "en": "New court? Drop three balls first."
   },
   {
    "t": [
@@ -253,7 +265,8 @@
    "y": [
     285,
     378
-   ]
+   ],
+   "en": "Low bounce: get low and swing early."
   },
   {
    "t": [
@@ -267,7 +280,8 @@
    "y": [
     152,
     389
-   ]
+   ],
+   "en": "New court? Check the floor first."
   }
  ],
  "labels": [
@@ -379,7 +393,7 @@
    50.0
   ]
  ],
- "ig": "同一顆球、同樣的速度，換個地板就變另一顆球。\n\n紅土彈到腰，草地只到膝蓋上面。\n不是你變弱，是地板換了。\n\n下次到新場地，先丟三顆，看它彈多高再開打。\n\n你最常打哪一種地？哪一種最不習慣？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #物理",
+ "ig": "同一顆球、同樣的速度，換個地板就變另一顆球。\n\n紅土彈到腰，草地只到膝蓋上面。\n不是你變弱，是地板換了。\n\n下次到新場地，先丟三顆，看它彈多高再開打。\n\n你最常打哪一種地？哪一種最不習慣？\n\nSame ball, same speed, but a new floor makes it a different ball 🎾 On clay it comes up to your waist, on grass just above your knee. You didn't get worse. The floor changed. On a new court, drop three balls before you play and see how high they bounce. Which surface is hardest for you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #物理",
  "threads": "同一顆球，紅土彈 99 公分，草地只有 49 公分。\n\n所以換場地打不好，先怪地板。你最怕哪一種地？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -403,5 +417,10 @@
    "教學共識"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "31137cdddee982e07c80b983fe60d83c48a22872",
+ "en": {
+  "title": "Same ball. Why half the bounce on grass?",
+  "ig": "Same ball, same speed, but a new floor makes it a different ball 🎾 On clay it comes up to your waist, on grass just above your knee. You didn't get worse. The floor changed. On a new court, drop three balls before you play and see how high they bounce. Which surface is hardest for you?"
+ }
 }
