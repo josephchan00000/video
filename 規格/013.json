@@ -1,621 +1,487 @@
 {
  "id": "013",
  "series": "霓虹網球教室",
- "ep": 4,
+ "ep": 0,
+ "cap": 2,
  "color": "#00F0FF",
- "name": "扣殺",
- "file": "影片/013_扣殺.mp4",
- "cover": "首圖/013_扣殺.jpg",
- "music": "音軌/013_扣殺_音樂.m4a",
- "sfx": "音軌/013_扣殺_音效.m4a",
- "key": "0.015 秒",
+ "name": "高壓球老是掛網_他買的是滑水道",
+ "file": "影片/013_高壓球老是掛網_他買的是滑水道.mp4",
+ "cover": "首圖/013_高壓球老是掛網_他買的是滑水道.jpg",
+ "music": "音軌/013_高壓球老是掛網_他買的是滑水道_音樂.m4a",
+ "sfx": "音軌/013_高壓球老是掛網_他買的是滑水道_音效.m4a",
+ "key": "滑水道",
  "size": [
   1080,
   1920
  ],
  "fps": 24,
- "seconds": 65.08,
+ "seconds": 51.5,
  "opening": [
   0,
-  4.5
+  4.0
  ],
  "shots": [
   [
    0.0,
-   4.5
+   4.0
   ],
   [
-   4.5,
-   7.12
+   4.0,
+   8.0
   ],
   [
-   7.12,
-   12.67
+   8.0,
+   11.5
   ],
   [
-   12.67,
-   17.0
+   11.5,
+   15.5
   ],
   [
-   17.0,
-   22.54
+   15.5,
+   20.0
   ],
   [
-   22.54,
-   28.83
+   20.0,
+   24.5
   ],
   [
-   28.83,
-   39.5
+   24.5,
+   29.0
   ],
   [
-   39.5,
-   42.12
+   29.0,
+   33.0
   ],
   [
-   42.12,
-   44.33
+   33.0,
+   37.0
   ],
   [
-   44.33,
-   47.46
+   37.0,
+   41.5
   ],
   [
-   47.46,
-   53.67
+   41.5,
+   46.0
   ],
   [
-   53.67,
-   60.5
-  ],
-  [
-   60.5,
-   65.08
+   46.0,
+   51.5
   ]
  ],
  "lines": [
   {
    "t": [
     0,
-    4.5
+    4.0
    ],
-   "need": 4.5,
-   "words": 16,
-   "text": "高壓球老是揮空／你只有 0.015 秒？",
+   "need": 4.0,
+   "words": 14,
+   "text": "高壓球老是掛網？／他買的是滑水道",
    "y": [
     1240,
     1560
    ],
-   "en": "Whiffing smashes? You get 0.015 seconds."
+   "en": "Overheads in the net? He wanted a slide."
   },
   {
    "t": [
-    4.9,
-    6.7
+    4.5,
+    7.5
    ],
-   "stays": 7.0,
-   "need": 1.8,
-   "words": 5,
-   "text": "發射前檢查。",
-   "y": [
-    371,
-    554
-   ],
-   "en": "Pre-launch check."
-  },
-  {
-   "t": [
-    7.33,
-    9.32
-   ],
-   "stays": 12.55,
-   "need": 2.0,
-   "words": 6,
-   "text": "① 側身，左肩對網",
-   "y": [
-    266,
-    1454
-   ],
-   "en": "1. Left shoulder to the net"
-  },
-  {
-   "t": [
-    9.45,
-    12.45
-   ],
-   "stays": 12.45,
+   "stays": 7.5,
    "need": 3.0,
    "words": 10,
-   "text": "肩膀轉到底，手才揮得開。",
-   "y": [
-    402,
-    497
-   ],
-   "en": "Full shoulder turn frees your arm."
-  },
-  {
-   "t": [
-    12.87,
-    14.67
-   ],
-   "stays": 16.88,
-   "need": 1.8,
-   "words": 5,
-   "text": "② 左手指著球",
-   "y": [
-    266,
-    1454
-   ],
-   "en": "2. Point at the ball"
-  },
-  {
-   "t": [
-    14.79,
-    16.79
-   ],
-   "stays": 16.79,
-   "need": 2.0,
-   "words": 6,
-   "text": "用左手量距離。",
-   "y": [
-    402,
-    1454
-   ],
-   "en": "Your left hand measures the distance."
-  },
-  {
-   "t": [
-    17.2,
-    19.2
-   ],
-   "stays": 22.42,
-   "need": 2.0,
-   "words": 6,
-   "text": "③ 球在右肩前面",
-   "y": [
-    266,
-    395
-   ],
-   "en": "3. Ball ahead of you"
-  },
-  {
-   "t": [
-    19.32,
-    22.32
-   ],
-   "stays": 22.32,
-   "need": 3.0,
-   "words": 10,
-   "text": "30 公分，用小碎步調整。",
-   "y": [
-    402,
-    1026
-   ],
-   "en": "30 cm out. Adjust with small steps."
-  },
-  {
-   "t": [
-    22.74,
-    25.49
-   ],
-   "stays": 28.71,
-   "need": 2.75,
-   "words": 9,
-   "text": "④ 手肘抬高，拍頭放背後",
-   "y": [
-    275,
-    1454
-   ],
-   "en": "4. Elbow up, racket head behind you"
-  },
-  {
-   "t": [
-    25.61,
-    28.61
-   ],
-   "stays": 28.61,
-   "need": 3.0,
-   "words": 10,
-   "text": "前臂往外轉，手腕不要壓。",
-   "y": [
-    402,
-    494
-   ],
-   "en": "Roll the forearm out. Don't snap the wrist."
-  },
-  {
-   "t": [
-    29.03,
-    32.78
-   ],
-   "stays": 32.78,
-   "need": 3.75,
-   "words": 13,
-   "text": "球經過甜區，只有 0.015 秒。",
-   "y": [
-    283,
-    376
-   ],
-   "en": "It's in the sweet spot for 0.015 seconds."
-  },
-  {
-   "t": [
-    32.92,
-    35.67
-   ],
-   "stays": 39.38,
-   "need": 2.75,
-   "words": 9,
-   "text": "太高的球，先讓它落地。",
-   "y": [
-    273,
-    387
-   ],
-   "en": "Really high? Let it bounce first."
-  },
-  {
-   "t": [
-    35.79,
-    39.29
-   ],
-   "stays": 39.29,
-   "need": 3.5,
-   "words": 12,
-   "text": "彈起來再扣，時間多 2.4 倍。",
-   "y": [
-    402,
-    490
-   ],
-   "en": "Smash it after and you get 2.4x the time."
-  },
-  {
-   "t": [
-    39.7,
-    41.9
-   ],
-   "stays": 41.9,
-   "need": 2.2,
-   "words": 3,
-   "text": "三、二、一。",
+   "text": "在他眼裡，高球都是釘子。",
    "y": null,
-   "en": "Three, two, one."
+   "en": "To him, every lob is a nail."
   },
   {
    "t": [
-    42.33,
-    44.12
+    8.29,
+    11.04
    ],
-   "stays": 44.12,
-   "need": 1.8,
-   "words": 2,
-   "text": "點火。",
-   "y": [
-    283,
-    558
-   ],
-   "en": "Ignition."
+   "stays": 11.04,
+   "need": 2.75,
+   "words": 9,
+   "text": "「先生，我買的是滑水道。」",
+   "y": null,
+   "en": "\"Sir, I paid for the water slide.\""
   },
   {
    "t": [
-    44.53,
-    46.53
+    11.79,
+    14.79
    ],
-   "stays": 46.53,
-   "need": 2.0,
-   "words": 6,
-   "text": "往下 10 度就好。",
-   "y": [
-    1368,
-    1511
-   ],
-   "en": "Just 10 degrees down."
-  },
-  {
-   "t": [
-    48.54,
-    50.34
-   ],
-   "stays": 53.55,
-   "need": 1.8,
-   "words": 4,
-   "text": "著陸確認。",
-   "y": [
-    262,
-    457
-   ],
-   "en": "Touchdown confirmed."
-  },
-  {
-   "t": [
-    50.46,
-    53.46
-   ],
-   "stays": 53.46,
+   "stays": 14.79,
    "need": 3.0,
    "words": 10,
-   "text": "離底線還有 4.3 公尺。",
-   "y": [
-    453,
-    551
-   ],
-   "en": "4.3 meters inside the baseline."
+   "text": "救生員說：往下八度就好。",
+   "y": null,
+   "en": "The lifeguard says: 8 degrees down."
   },
   {
    "t": [
-    53.87,
-    55.87
+    15.79,
+    18.79
    ],
-   "stays": 60.38,
-   "need": 2.0,
-   "words": 6,
-   "text": "今天就練這個",
-   "y": [
-    261,
-    403
-   ],
-   "en": "Try this today"
+   "stays": 18.79,
+   "need": 3.0,
+   "words": 10,
+   "text": "超過十二度，就撞到網子。",
+   "y": null,
+   "en": "Past 12 degrees, you hit the net."
   },
   {
    "t": [
-    55.99,
-    59.24
+    20.29,
+    23.54
    ],
-   "stays": 59.24,
+   "stays": 23.54,
    "need": 3.25,
    "words": 11,
-   "text": "拋高 3 公尺，喊三二一再扣。",
-   "y": [
-    1393,
-    1490
-   ],
-   "en": "Toss it 3 m up, count 3-2-1, smash."
+   "text": "手伸直，在最高的地方推他。",
+   "y": null,
+   "en": "Arm straight. Push him at the top."
   },
   {
    "t": [
-    60.7,
-    62.5
+    24.75,
+    28.25
    ],
-   "stays": 64.81,
+   "stays": 28.25,
+   "need": 3.5,
+   "words": 12,
+   "text": "天上掉下來的，先讓他彈一次。",
+   "y": null,
+   "en": "Falling from the sky? Let him bounce first."
+  },
+  {
+   "t": [
+    29.29,
+    32.04
+   ],
+   "stays": 32.04,
+   "need": 2.75,
+   "words": 9,
+   "text": "不是往下敲，是往前推。",
+   "y": null,
+   "en": "Don't hammer down. Push out."
+  },
+  {
+   "t": [
+    33.42,
+    36.42
+   ],
+   "stays": 36.42,
+   "need": 3.0,
+   "words": 10,
+   "text": "剩下的，地心引力會幫你。",
+   "y": null,
+   "en": "Gravity will do the rest."
+  },
+  {
+   "t": [
+    37.25,
+    41.0
+   ],
+   "stays": 41.0,
+   "need": 3.75,
+   "words": 13,
+   "text": "今天練：彈一次，就碰到後面圍網。",
+   "y": null,
+   "en": "Today: one bounce, then the back fence."
+  },
+  {
+   "t": [
+    43.0,
+    44.8
+   ],
+   "stays": 44.8,
    "need": 1.8,
-   "words": 5,
-   "text": "不用往下砸，",
-   "y": [
-    622,
-    779
-   ],
-   "en": "Don't smash it straight down."
+   "words": 4,
+   "text": "「……我也要玩。」",
+   "y": null,
+   "en": "\"...I want a go.\""
   },
   {
    "t": [
-    62.62,
-    64.62
+    46.71,
+    49.46
    ],
-   "stays": 64.81,
-   "need": 2.0,
-   "words": 6,
-   "text": "往下 10 度就好。",
-   "y": [
-    812,
-    972
-   ],
-   "en": "Just 10 degrees down."
+   "stays": 49.46,
+   "need": 2.75,
+   "words": 9,
+   "text": "「先生，你這張是跳樓機。」",
+   "y": null,
+   "en": "\"Sir, yours is for the drop tower.\""
   }
  ],
  "labels": [
   {
    "t": [
-    4.5,
-    60.49
+    6.12,
+    6.75
    ],
-   "text": "網球教室 04",
+   "text": "咚！",
    "y": [
-    152,
-    200
+    361,
+    578
    ]
   },
   {
    "t": [
-    4.5,
-    60.49
+    11.75,
+    12.24
    ],
-   "text": "扣殺",
+   "text": "嗶——",
    "y": [
-    152,
-    200
+    473,
+    646
    ]
   },
   {
    "t": [
-    5.12,
-    7.0
+    16.75,
+    19.0
    ],
-   "text": "霓虹太空中心",
+   "text": "往下 14°",
    "y": [
-    282,
-    379
+    669,
+    771
    ]
   },
   {
    "t": [
-    7.12,
-    28.87
+    16.88,
+    17.75
    ],
-   "text": "落點",
+   "text": "過網 50 公分",
    "y": [
-    1401,
-    1454
+    692,
+    767
    ]
   },
   {
    "t": [
-    8.25,
-    12.74
+    18.38,
+    19.0
    ],
-   "text": "網子",
+   "text": "掛網",
    "y": [
-    555,
-    618
+    687,
+    789
+   ]
+  },
+  {
+   "t": [
+    19.12,
+    19.75
+   ],
+   "text": "啪！",
+   "y": [
+    420,
+    619
+   ]
+  },
+  {
+   "t": [
+    20.62,
+    21.87
+   ],
+   "text": "手彎：最多 9°",
+   "y": [
+    425,
+    503
+   ]
+  },
+  {
+   "t": [
+    22.25,
+    23.5
+   ],
+   "text": "高 30 公分",
+   "y": [
+    211,
+    292
+   ]
+  },
+  {
+   "t": [
+    22.5,
+    24.37
+   ],
+   "text": "手伸直：最多 12°",
+   "y": [
+    1106,
+    1193
    ]
   },
   {
    "t": [
     25.12,
-    26.75
+    26.12
    ],
-   "text": "手肘比肩膀高",
+   "text": "時速 40 公里",
    "y": [
-    588,
-    717
+    287,
+    372
    ]
   },
   {
    "t": [
-    26.75,
-    28.5
+    27.25,
+    28.75
    ],
-   "text": "手肘比肩膀高",
+   "text": "時速 20 公里",
    "y": [
-    528,
-    656
+    377,
+    462
    ]
   },
   {
    "t": [
-    29.62,
-    39.49
+    29.75,
+    30.87
    ],
-   "text": "直接扣",
+   "text": "拍面朝下",
    "y": [
-    510,
-    599
+    371,
+    468
    ]
   },
   {
    "t": [
-    29.62,
-    39.49
+    31.25,
+    32.87
    ],
-   "text": "15／公分",
+   "text": "拍面朝前",
    "y": [
-    814,
-    942
+    961,
+    1058
    ]
   },
   {
    "t": [
-    31.38,
-    39.49
+    33.25,
+    33.99
    ],
-   "text": "0.037 秒",
+   "text": "呀呼——",
    "y": [
-    1352,
-    1494
+    319,
+    480
    ]
   },
   {
    "t": [
-    33.5,
-    39.49
+    35.88,
+    36.49
    ],
-   "text": "先彈一次",
+   "text": "嘩啦！",
    "y": [
-    510,
-    597
+    334,
+    525
    ]
   },
   {
    "t": [
-    44.38,
-    47.49
+    38.38,
+    38.87
    ],
-   "text": "速度",
+   "text": "彈一下",
    "y": [
-    280,
-    328
+    1246,
+    1333
    ]
   },
   {
    "t": [
-    44.38,
-    47.49
+    40.0,
+    40.49
    ],
-   "text": "角度",
+   "text": "彈一下",
    "y": [
-    422,
-    470
+    1246,
+    1333
    ]
   },
   {
    "t": [
-    44.38,
-    47.49
+    50.62,
+    51.37
    ],
-   "text": "往下 10°",
+   "text": "撲通！",
    "y": [
-    466,
-    566
-   ]
-  },
-  {
-   "t": [
-    45.25,
-    46.24
-   ],
-   "text": "過網還有 1 公尺",
-   "y": [
-    591,
-    695
-   ]
-  },
-  {
-   "t": [
-    50.38,
-    53.74
-   ],
-   "text": "飛行總監　肌肉怪",
-   "y": [
-    1387,
-    1458
-   ]
-  },
-  {
-   "t": [
-    53.75,
-    60.49
-   ],
-   "text": "／15 球",
-   "y": [
-    657,
-    735
+    560,
+    759
    ]
   }
  ],
  "free": [
   [
-   46.53,
-   48.54
+   14.79,
+   15.79
   ],
   [
-   59.24,
-   60.7
+   18.79,
+   20.29
+  ],
+  [
+   23.54,
+   24.75
+  ],
+  [
+   28.25,
+   29.29
+  ],
+  [
+   32.04,
+   33.42
+  ],
+  [
+   36.42,
+   37.25
+  ],
+  [
+   41.0,
+   43.0
+  ],
+  [
+   44.8,
+   46.71
+  ],
+  [
+   49.46,
+   51.5
   ]
  ],
- "ig": "高壓球一直揮空？你其實只有 0.015 秒🚀\n\n球從 8 公尺掉下來，經過甜區就是這麼快。\n發射前先檢查四件事：\n① 側身，左肩對網\n② 左手指著球，用它量距離\n③ 球在右肩前面 30 公分\n④ 手肘抬高、拍頭放背後，前臂往外轉，手腕不要壓\n\n太高的球先讓它落地，彈起來再扣，時間多 2.4 倍。\n也不用往下砸：網前 4 公尺、時速 150 公里，往下 10 度就好，過網還有 1 公尺。\n\n今天就練：自己拋高 3 公尺，左手指著球，喊「三、二、一」在最高的地方扣，連續 15 球。\n\n遇到高球，你會直接扣，還是先讓它彈？\n\n（數字用空氣阻力和旋轉公式算的）\n\nYou whiff smashes because the ball is only in the sweet spot for 0.015 seconds 🚀 Turn sideways, point at the ball, keep it 30 cm in front of your right shoulder, elbow up. Really high? Let it bounce and get 2.4x the time.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高壓",
- "threads": "高壓球老是揮空，不是你手慢。\n球從 8 公尺掉下來，經過甜區只有 0.015 秒。\n\n太高的就先讓它落地再扣，時間多 2.4 倍。\n你會直接扣，還是先讓它彈？\n\n#獨立遊戲開發 #霓虹破發",
+ "ig": "高壓球老是掛網？他買的是滑水道。🛝\n\n你是不是一看到高球，就往下敲？\n那是跳樓機，不是滑水道。\n\n站在發球線、手伸直碰到球，往下 8 度就好：過網還有 50 公分，落在發球線附近。\n超過 12 度，就撞到網子。\n手彎著打，連 9 度都過不了。\n從天上掉下來的，先讓他彈一次，掉下來的速度只剩一半。\n\n拍面朝前推，剩下的，地心引力會幫你。\n\n今天練：殺過去彈一次，就要碰到後面的圍網。\n\n你是滑水道派，還是跳樓機派？\n\nOverheads in the net? He paid for the water slide. 🛝 From the service line with a straight arm, 8 degrees down is plenty: it clears the net by 50 cm. Past 12 degrees you hit the net. Bent arm? Even 9 is too much. If the lob falls from the sky, let it bounce first: it comes down half as fast. Push out, and gravity does the rest. Try this today: one bounce, then the back fence.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高壓球",
+ "threads": "高壓球老是掛網？他買的是滑水道。\n\n站在發球線，手伸直，往下 8 度就好。超過 12 度就掛網。\n不是往下敲，是往前推，剩下的地心引力會幫你。\n\n今天練：彈一次，就要碰到後面圍網。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
-   "球從 8 公尺掉下來，經過 15 公分的甜區只有 0.015 秒；讓它落地再扣，時間多 2.4 倍",
-   "自由落體＋空氣阻力計算"
+   "往下 8 度，過網高 50 公分；超過 12 度就掛網",
+   "用球的真實飛行算的：發球線上（離網 6.4 公尺）、碰球點 2.55 公尺高、時速 120 公里、一點點上旋"
   ],
   [
-   "網前 4 公尺、時速 150 公里，往下 10 度：過網 1 公尺、離底線 4.3 公尺",
-   "球路計算"
+   "手彎著打（碰球點 2.2 公尺），最多只能往下 9 度",
+   "同一個算法"
+  ],
+  [
+   "從 10 公尺掉下來，到你面前時速 40 公里；彈一次以後 20 公里",
+   "自由落下加空氣阻力，硬地反彈"
+  ],
+  [
+   "手要完全伸直，在最高的地方打；太高的球先讓它落地",
+   "Tennishead「Back to basics: How to bury an overhead」；Tennis.com「How to hit a bounce overhead」"
+  ],
+  [
+   "練習：彈一次就碰到後面圍網",
+   "CoachTube「Plus 5 minus 5 overhead under pressure」：進階的人要打到彈一次就碰到圍網"
   ]
  ],
- "cap": 2,
- "zh": "22a91f36ecf966321fa9e7072730ef9b647f760b",
  "en": {
-  "title": "Whiffing smashes? You get 0.015 seconds.",
-  "ig": "You whiff smashes because the ball is only in the sweet spot for 0.015 seconds 🚀 Turn sideways, point at the ball, keep it 30 cm in front of your right shoulder, elbow up. Really high? Let it bounce and get 2.4x the time."
+  "title": "Overheads in the net? He wanted a slide.",
+  "ig": "Overheads in the net? He paid for the water slide. 🛝 From the service line with a straight arm, 8 degrees down is plenty: it clears the net by 50 cm. Past 12 degrees you hit the net. Bent arm? Even 9 is too much. If the lob falls from the sky, let it bounce first: it comes down half as fast. Push out, and gravity does the rest. Try this today: one bounce, then the back fence."
  }
 }
