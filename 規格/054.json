@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A washer plays tennis. He washed it all."
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1390,
     1485
-   ]
+   ],
+   "en": "Cool Washer. A spin player."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1384,
     1488
-   ]
+   ],
+   "en": "He doesn't just spin the ball."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1384,
     1488
-   ]
+   ],
+   "en": "He didn't hit it back."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1384,
     1491
-   ]
+   ],
+   "en": "He washed it."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1384,
     1488
-   ]
+   ],
+   "en": "And his opponent with it."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1393,
     1478
-   ]
+   ],
+   "en": "Then the whole night market went in."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "Spin cycle."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1384,
     1491
-   ]
+   ],
+   "en": "1,200 spins a minute."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1384,
     1492
-   ]
+   ],
+   "en": "He got a little excited."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "Ding. All done."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "Clean."
   },
   {
    "t": [
@@ -237,7 +249,8 @@
    "y": [
     1384,
     1489
-   ]
+   ],
+   "en": "Please wash darks separately."
   }
  ],
  "labels": [],
@@ -279,8 +292,13 @@
    48.54
   ]
  ],
- "ig": "旋轉型選手，通常是轉球。\n\n酷洗衣機比較徹底：球、對手、招牌、珍奶攤，一起轉。\n\n每分鐘一千兩百轉。叮，洗好了。\n\n只是有人的顏色好像不太對。\n\n你洗過最慘的一次，是把什麼染成粉紅色？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #洗衣服 #夜市",
+ "ig": "旋轉型選手，通常是轉球。\n\n酷洗衣機比較徹底：球、對手、招牌、珍奶攤，一起轉。\n\n每分鐘一千兩百轉。叮，洗好了。\n\n只是有人的顏色好像不太對。\n\n你洗過最慘的一次，是把什麼染成粉紅色？\n\nMost spin players spin the ball. Cool Washer spins the ball, his opponent and the whole night market 🌀 1,200 a minute. All clean. Somebody came out pink, though.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #洗衣服 #夜市",
  "threads": "他沒有把球打回來。\n他把對手跟整條夜市一起洗了。\n\n深色請分開洗。\n\n你家誰負責洗衣服？出過事嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "054d58e5dfbe5115820c60ab080d4c307b1f97e5",
+ "en": {
+  "title": "A washer plays tennis. He washed it all.",
+  "ig": "Most spin players spin the ball. Cool Washer spins the ball, his opponent and the whole night market 🌀 1,200 a minute. All clean. Somebody came out pink, though."
+ }
 }
