@@ -101,7 +101,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A vampire plays tennis till sunrise"
   },
   {
    "t": [
@@ -115,7 +116,8 @@
    "y": [
     821,
     1078
-   ]
+   ],
+   "en": "Midnight. The Monster Club opens."
   },
   {
    "t": [
@@ -129,7 +131,8 @@
    "y": [
     781,
     1118
-   ]
+   ],
+   "en": "He serves with lightning."
   },
   {
    "t": [
@@ -143,7 +146,8 @@
    "y": [
     781,
     1118
-   ]
+   ],
+   "en": "Got it back. And came undone."
   },
   {
    "t": [
@@ -157,7 +161,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Umpire: \"The moon is too bright.\""
   },
   {
    "t": [
@@ -171,7 +176,8 @@
    "y": [
     781,
     1118
-   ]
+   ],
+   "en": "One last ball before dawn."
   },
   {
    "t": [
@@ -185,7 +191,8 @@
    "y": [
     884,
     1015
-   ]
+   ],
+   "en": "\"That's out!\""
   },
   {
    "t": [
@@ -199,7 +206,8 @@
    "y": [
     873,
     1026
-   ]
+   ],
+   "en": "\"So am I!\""
   }
  ],
  "labels": [],
@@ -237,8 +245,13 @@
    57.0
   ]
  ],
- "ig": "午夜開門，天亮打烊。\n\n科學怪人發球靠閃電，木乃伊接一球拆一圈，\n當裁判的吸血鬼什麼都好，就是嫌月亮太亮。\n\n那天最後一球壓在線上，他很盡責，走出去看了一眼。\n\n你們球場也有這種，為了看一顆球什麼都不顧的人嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #默片 #吸血鬼",
+ "ig": "午夜開門，天亮打烊。\n\n科學怪人發球靠閃電，木乃伊接一球拆一圈，\n當裁判的吸血鬼什麼都好，就是嫌月亮太亮。\n\n那天最後一球壓在線上，他很盡責，走出去看了一眼。\n\n你們球場也有這種，為了看一顆球什麼都不顧的人嗎？\n\nOpen at midnight, closed at dawn 🧛 The monster serves with lightning, the mummy unravels with every return, and the vampire umpire thinks the moon is too bright. The last ball hit the line, so he walked out to check. Do you know someone who takes line calls this seriously?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #默片 #吸血鬼",
  "threads": "裁判：「這球出界！」\n下一秒，裁判也出界了。\n\n你身邊誰最像這位裁判？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "e24fccccb4f0ef4c802b6bdc6689281b87d14723",
+ "en": {
+  "title": "A vampire plays tennis till sunrise",
+  "ig": "Open at midnight, closed at dawn 🧛 The monster serves with lightning, the mummy unravels with every return, and the vampire umpire thinks the moon is too bright. The last ball hit the line, so he walked out to check. Do you know someone who takes line calls this seriously?"
+ }
 }
