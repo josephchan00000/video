@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A court drawn entirely with light?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1351,
     1449
-   ]
+   ],
+   "en": "At first, there's just a dot."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1344,
     1456
-   ]
+   ],
+   "en": "Dots become lines."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1344,
     1456
-   ]
+   ],
+   "en": "Lines become walls."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1344,
     1456
-   ]
+   ],
+   "en": "Then come the people."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1344,
     1456
-   ]
+   ],
+   "en": "Finally, turn on the lights."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1344,
     1456
-   ]
+   ],
+   "en": "One thing is missing."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1286,
     1493
-   ]
+   ],
+   "en": "You."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1322,
     1478
-   ]
+   ],
+   "en": "Loading complete."
   }
  ],
  "labels": [
@@ -227,8 +236,13 @@
    41.46
   ]
  ],
- "ig": "一開始，只有一個點。\n\n點，連成線。\n線，長出面。\n然後才是人。\n最後，把燈打開。\n\n全息巨蛋載入到 99%，停住了。\n還差一個。\n\n……你。\n\n如果可以選，你想先載入哪一座球場？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #全息投影 #球場設計",
+ "ig": "一開始，只有一個點。\n\n點，連成線。\n線，長出面。\n然後才是人。\n最後，把燈打開。\n\n全息巨蛋載入到 99%，停住了。\n還差一個。\n\n……你。\n\n如果可以選，你想先載入哪一座球場？\n\nAt first, there's just a dot. Dots become lines, lines become walls, then come the people. The Holo Dome loads to 99% and stops. One thing is missing... You.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #全息投影 #球場設計",
  "threads": "一個點，連成線，長出面，最後把燈打開。\n\n全息巨蛋載入到 99% 停住了，還差一個。\n……你。\n\n你想先載入哪一座球場？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "566c701336c77a85e6d9229894364b03fb4d48a7",
+ "en": {
+  "title": "A court drawn entirely with light?",
+  "ig": "At first, there's just a dot. Dots become lines, lines become walls, then come the people. The Holo Dome loads to 99% and stops. One thing is missing... You."
+ }
 }

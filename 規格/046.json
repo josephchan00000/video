@@ -41,7 +41,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Where did this ball fall from?"
   },
   {
    "t": [
@@ -52,7 +53,8 @@
    "need": 2.5,
    "words": 8,
    "text": "天上，掉下來一顆球。",
-   "y": null
+   "y": null,
+   "en": "A ball falls out of the sky."
   },
   {
    "t": [
@@ -63,7 +65,8 @@
    "need": 3.0,
    "words": 10,
    "text": "今天，已經是第四十顆了。",
-   "y": null
+   "y": null,
+   "en": "That's the fortieth today."
   },
   {
    "t": [
@@ -74,7 +77,8 @@
    "need": 2.75,
    "words": 9,
    "text": "雲的上面，有一座球場。",
-   "y": null
+   "y": null,
+   "en": "Above the clouds, there's a court."
   },
   {
    "t": [
@@ -85,7 +89,8 @@
    "need": 2.75,
    "words": 9,
    "text": "想來打球，要先學會飛。",
-   "y": null
+   "y": null,
+   "en": "To play here, first learn to fly."
   },
   {
    "t": [
@@ -96,7 +101,8 @@
    "need": 2.75,
    "words": 9,
    "text": "規則，跟下面一模一樣。",
-   "y": null
+   "y": null,
+   "en": "The rules are the same as down there."
   },
   {
    "t": [
@@ -107,7 +113,8 @@
    "need": 2.5,
    "words": 8,
    "text": "只有一條，不太一樣。",
-   "y": null
+   "y": null,
+   "en": "All except one."
   },
   {
    "t": [
@@ -118,7 +125,8 @@
    "need": 3.25,
    "words": 11,
    "text": "球掉下去，就真的掉下去了。",
-   "y": null
+   "y": null,
+   "en": "If the ball falls, it really falls."
   }
  ],
  "labels": [],
@@ -148,8 +156,13 @@
    43.0
   ]
  ],
- "ig": "今天，天上掉下來第四十顆球。\n\n往上飛，穿過雲，才發現上面有一座球場。\n金色的塔，藍色的地，有一朵雲跟一隻獨角獸在打球。\n\n規則跟下面一模一樣，只有一條不太一樣：\n球掉下去，就真的掉下去了。\n\n如果是你，你會追到哪裡才停？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雲海 #空拍",
+ "ig": "今天，天上掉下來第四十顆球。\n\n往上飛，穿過雲，才發現上面有一座球場。\n金色的塔，藍色的地，有一朵雲跟一隻獨角獸在打球。\n\n規則跟下面一模一樣，只有一條不太一樣：\n球掉下去，就真的掉下去了。\n\n如果是你，你會追到哪裡才停？\n\nThe fortieth ball today just fell out of the sky. ☁️ Fly up through the clouds and there's a court, with a cloud and a unicorn playing. Same rules as down there, except one: if the ball falls, it really falls.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雲海 #空拍",
  "threads": "天上有一座球場。\n規則都一樣，只是球掉下去，就真的掉下去了。\n\n你會追到哪裡才停？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "566c701336c77a85e6d9229894364b03fb4d48a7",
+ "en": {
+  "title": "Where did this ball fall from?",
+  "ig": "The fortieth ball today just fell out of the sky. ☁️ Fly up through the clouds and there's a court, with a cloud and a unicorn playing. Same rules as down there, except one: if the ball falls, it really falls."
+ }
 }

@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "300 km to the sea, just for one game?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     279,
     381
-   ]
+   ],
+   "en": "Day 41."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     285,
     374
-   ]
+   ],
+   "en": "He's off to the sea to find a game."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     295,
     364
-   ]
+   ],
+   "en": "His relatives on the way don't say much."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     279,
     381
-   ]
+   ],
+   "en": "One sip of water a day."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     295,
     364
-   ]
+   ],
+   "en": "Day 42. He meets a palm tree."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     301,
     358
-   ]
+   ],
+   "en": "Who left the sea to find a game in the desert."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     279,
     381
-   ]
+   ],
+   "en": "They play one point."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     279,
     381
-   ]
+   ],
+   "en": "Then they walk on."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     357,
     483
-   ]
+   ],
+   "en": "300 km to go."
   }
  ],
  "labels": [],
@@ -245,8 +255,13 @@
    47.5
   ]
  ],
- "ig": "第四十一天。🌵\n\n仙人掌男孩要走三百公里去海邊，找人打球。\n路上遇到的親戚，都不太說話。\n一天只喝一口水。\n\n第四十二天，沙漠中間站著一棵椰子樹。🌴\n他從海邊來，要去沙漠找人打球。\n\n他們打了一球。\n然後……繼續走。\n\n（到底為什麼啊。）\n\n你為了打球，跑過最遠的地方是哪裡？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #公路旅行 #仙人掌",
+ "ig": "第四十一天。🌵\n\n仙人掌男孩要走三百公里去海邊，找人打球。\n路上遇到的親戚，都不太說話。\n一天只喝一口水。\n\n第四十二天，沙漠中間站著一棵椰子樹。🌴\n他從海邊來，要去沙漠找人打球。\n\n他們打了一球。\n然後……繼續走。\n\n（到底為什麼啊。）\n\n你為了打球，跑過最遠的地方是哪裡？\n\nDay 41. 🌵 Cactus is walking 300 km to the sea to find a game. In the middle of the desert he meets a palm tree, who left the sea to find a game in the desert. 🌴 They play one point. Then they walk on.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #公路旅行 #仙人掌",
  "threads": "仙人掌要去海邊找人打球，椰子樹要去沙漠找人打球。\n\n兩個人在路中間遇到，打了一球，然後繼續走。\n\n還有三百公里。\n\n你為了打球跑過最遠是哪裡？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "566c701336c77a85e6d9229894364b03fb4d48a7",
+ "en": {
+  "title": "300 km to the sea, just for one game?",
+  "ig": "Day 41. 🌵 Cactus is walking 300 km to the sea to find a game. In the middle of the desert he meets a palm tree, who left the sea to find a game in the desert. 🌴 They play one point. Then they walk on."
+ }
 }

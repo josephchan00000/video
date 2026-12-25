@@ -41,7 +41,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Told to walk in, he dances over the net"
   },
   {
    "t": [
@@ -55,7 +56,8 @@
    "y": [
     1379,
     1463
-   ]
+   ],
+   "en": "Official match. Players, please enter."
   },
   {
    "t": [
@@ -69,7 +71,8 @@
    "y": [
     1379,
     1461
-   ]
+   ],
+   "en": "He says OK, when this song ends."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "y": [
     1369,
     1470
-   ]
+   ],
+   "en": "The song is forty minutes long."
   },
   {
    "t": [
@@ -97,7 +101,8 @@
    "y": [
     1369,
     1473
-   ]
+   ],
+   "en": "So he comes in dancing."
   },
   {
    "t": [
@@ -111,7 +116,8 @@
    "y": [
     1368,
     1474
-   ]
+   ],
+   "en": "His opponent has already served."
   },
   {
    "t": [
@@ -125,7 +131,8 @@
    "y": [
     1379,
     1463
-   ]
+   ],
+   "en": "It's fine. Right on the beat."
   },
   {
    "t": [
@@ -139,7 +146,8 @@
    "y": [
     1368,
     1472
-   ]
+   ],
+   "en": "He jumps over."
   },
   {
    "t": [
@@ -153,7 +161,8 @@
    "y": [
     1368,
     1474
-   ]
+   ],
+   "en": "The rules don't say you can't."
   },
   {
    "t": [
@@ -167,7 +176,8 @@
    "y": [
     1368,
     1474
-   ]
+   ],
+   "en": "The umpire checks three times."
   },
   {
    "t": [
@@ -181,7 +191,8 @@
    "y": [
     1369,
     1473
-   ]
+   ],
+   "en": "Then he comes down too."
   },
   {
    "t": [
@@ -195,7 +206,8 @@
    "y": [
     1369,
     1470
-   ]
+   ],
+   "en": "Nobody is keeping score."
   },
   {
    "t": [
@@ -209,7 +221,8 @@
    "y": [
     1375,
     1467
-   ]
+   ],
+   "en": "Tennis is on the beat, too."
   }
  ],
  "labels": [],
@@ -255,8 +268,13 @@
    45.67
   ]
  ],
- "ig": "廣播說：正式比賽，選手請進場。\n\n他說好，等這首歌結束。這首歌四十分鐘，所以他先進場了。\n\n一鏡到底，沒有剪。球來了剛好在拍子上，網子剛好在拍子上，最後連裁判都下來了。規則翻了三遍，真的沒寫不行。\n\n如果你進場可以放一首歌，你選哪首？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #一鏡到底 #跳舞",
+ "ig": "廣播說：正式比賽，選手請進場。\n\n他說好，等這首歌結束。這首歌四十分鐘，所以他先進場了。\n\n一鏡到底，沒有剪。球來了剛好在拍子上，網子剛好在拍子上，最後連裁判都下來了。規則翻了三遍，真的沒寫不行。\n\n如果你進場可以放一首歌，你選哪首？\n\n\"Official match. Players, please enter.\" He says OK, when this song ends. It's forty minutes long, so he comes in dancing. 🕺 The umpire checks the rules three times. They don't say you can't.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #一鏡到底 #跳舞",
  "threads": "網球規則沒有寫「不能一路跳舞進場」。裁判翻了三遍。\n\n你打球的時候，腦袋裡在放哪一首歌？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "566c701336c77a85e6d9229894364b03fb4d48a7",
+ "en": {
+  "title": "Told to walk in, he dances over the net",
+  "ig": "\"Official match. Players, please enter.\" He says OK, when this song ends. It's forty minutes long, so he comes in dancing. 🕺 The umpire checks the rules three times. They don't say you can't."
+ }
 }

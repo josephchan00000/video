@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Seen through a fence: are they fighting?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1367,
     1464
-   ]
+   ],
+   "en": "Through a fence, they seem to be fighting."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1367,
     1464
-   ]
+   ],
+   "en": "Through a crowd, neither gives way."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1366,
     1466
-   ]
+   ],
+   "en": "Through the strings, she's near tears."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1366,
     1466
-   ]
+   ],
+   "en": "Through the net, it's already lost."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1366,
     1466
-   ]
+   ],
+   "en": "Through glass, it could be anything."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1375,
     1456
-   ]
+   ],
+   "en": "When we can't see, we make things up."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1366,
     1466
-   ]
+   ],
+   "en": "Then, nothing in the way."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1366,
     1466
-   ]
+   ],
+   "en": "They were celebrating."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1328,
     1471
-   ]
+   ],
+   "en": "Can you see it now?"
   }
  ],
  "labels": [],
@@ -241,8 +251,13 @@
    43.96
   ]
  ],
- "ig": "隔著鐵網看，像在吵架。\n隔著人群看，像誰也不讓誰。\n隔著拍線看，像快哭了。\n\n最後走到她們面前，什麼都沒擋，才知道根本不是那回事。\n\n你有沒有誤會過一個人，後來才看清楚？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #夜景 #人生",
+ "ig": "隔著鐵網看，像在吵架。\n隔著人群看，像誰也不讓誰。\n隔著拍線看，像快哭了。\n\n最後走到她們面前，什麼都沒擋，才知道根本不是那回事。\n\n你有沒有誤會過一個人，後來才看清楚？\n\nThrough a fence, they seem to be fighting. Through the strings, she's near tears. When we can't see clearly, we make things up. Then, with nothing in the way... they were celebrating.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #夜景 #人生",
  "threads": "隔著鐵網，看起來是吵架。走近一看，是在擊掌。\n\n你有沒有誤會過誰，後來才看清楚？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "566c701336c77a85e6d9229894364b03fb4d48a7",
+ "en": {
+  "title": "Seen through a fence: are they fighting?",
+  "ig": "Through a fence, they seem to be fighting. Through the strings, she's near tears. When we can't see clearly, we make things up. Then, with nothing in the way... they were celebrating."
+ }
 }

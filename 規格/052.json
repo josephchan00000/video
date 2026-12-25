@@ -85,7 +85,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A guitar in concert. A string snaps..."
   },
   {
    "t": [
@@ -99,7 +100,8 @@
    "y": [
     1345,
     1454
-   ]
+   ],
+   "en": "Lights out."
   },
   {
    "t": [
@@ -113,7 +115,8 @@
    "y": [
     1345,
     1454
-   ]
+   ],
+   "en": "Screams."
   },
   {
    "t": [
@@ -127,7 +130,8 @@
    "y": [
     1345,
     1454
-   ]
+   ],
+   "en": "The first chord."
   },
   {
    "t": [
@@ -141,7 +145,8 @@
    "y": [
     1358,
     1442
-   ]
+   ],
+   "en": "Singer, guitarist, and also the guitar."
   },
   {
    "t": [
@@ -155,7 +160,8 @@
    "y": [
     1345,
     1454
-   ]
+   ],
+   "en": "On drums: Wonk."
   },
   {
    "t": [
@@ -169,7 +175,8 @@
    "y": [
     1345,
     1454
-   ]
+   ],
+   "en": "On shaker: Salt himself."
   },
   {
    "t": [
@@ -183,7 +190,8 @@
    "y": [
     1358,
     1442
-   ]
+   ],
+   "en": "Backhand strums, one note a swing."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "y": [
     1344,
     1456
-   ]
+   ],
+   "en": "...A string snapped."
   },
   {
    "t": [
@@ -211,7 +220,8 @@
    "y": [
     1347,
     1453
-   ]
+   ],
+   "en": "It's fine. Rackets have strings too."
   },
   {
    "t": [
@@ -225,7 +235,8 @@
    "y": [
     413,
     1271
-   ]
+   ],
+   "en": "Encore!"
   }
  ],
  "labels": [
@@ -389,8 +400,13 @@
    47.0
   ]
  ],
- "ig": "燈暗。尖叫。第一個和弦🎸\n\n主唱、吉他手，也是吉他本人：酷吉他\n鼓手：旺克\n沙鈴：鹽罐（真的會掉鹽）\n\n唱到一半，弦斷了。\n全場安靜三秒，有人從台下遞上一支球拍。\n\n……沒關係，球拍也有弦。\n\n安可你會想聽快歌，還是慢歌？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #演唱會 #搖滾",
+ "ig": "燈暗。尖叫。第一個和弦🎸\n\n主唱、吉他手，也是吉他本人：酷吉他\n鼓手：旺克\n沙鈴：鹽罐（真的會掉鹽）\n\n唱到一半，弦斷了。\n全場安靜三秒，有人從台下遞上一支球拍。\n\n……沒關係，球拍也有弦。\n\n安可你會想聽快歌，還是慢歌？\n\nLights out. Screams. The first chord. 🎸 Singer, guitarist, and also the guitar himself. Then a string snaps... It's fine. Rackets have strings too.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #演唱會 #搖滾",
  "threads": "吉他本人開演唱會，唱到一半弦斷了。\n全場安靜，台下有人遞上一支球拍。\n\n沒關係，球拍也有弦🎸\n安可要快歌還是慢歌？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "566c701336c77a85e6d9229894364b03fb4d48a7",
+ "en": {
+  "title": "A guitar in concert. A string snaps...",
+  "ig": "Lights out. Screams. The first chord. 🎸 Singer, guitarist, and also the guitar himself. Then a string snaps... It's fine. Rackets have strings too."
+ }
 }

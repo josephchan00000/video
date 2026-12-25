@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The ball's lost again. Why's nobody mad?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1391,
     1480
-   ]
+   ],
+   "en": "After school, we were always by the river."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1378,
     1493
-   ]
+   ],
+   "en": "Zoned-Out Guy watches the clouds."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1378,
     1493
-   ]
+   ],
+   "en": "The ball is watching him."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1378,
     1493
-   ]
+   ],
+   "en": "It's gone in."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1378,
     1493
-   ]
+   ],
+   "en": "Four people looking for one ball."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1378,
     1493
-   ]
+   ],
+   "en": "Twenty minutes of looking."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1379,
     1493
-   ]
+   ],
+   "en": "Found it!"
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1378,
     1493
-   ]
+   ],
+   "en": "...That's last week's ball."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1378,
     1492
-   ]
+   ],
+   "en": "One more, then we go home."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1388,
     1483
-   ]
+   ],
+   "en": "We said that seven times."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1378,
     1493
-   ]
+   ],
+   "en": "Back then, nobody noticed:"
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     1378,
     1493
-   ]
+   ],
+   "en": "none of us wanted to find it."
   },
   {
    "t": [
@@ -255,7 +268,8 @@
    "y": [
     1324,
     1548
-   ]
+   ],
+   "en": "All that summer, the ball kept falling in."
   }
  ],
  "labels": [],
@@ -289,8 +303,13 @@
    51.83
   ]
  ],
- "ig": "放學以後，我們都在河堤。\n\n一條繩子綁兩台腳踏車，外套掛上去就是球網。\n球掉進草叢，四個人找二十分鐘，找到的是上禮拜那顆。\n\n後來才發現，根本沒有人想找到。\n\n你小時候放學，都跟誰混在哪裡？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #青春 #河堤",
+ "ig": "放學以後，我們都在河堤。\n\n一條繩子綁兩台腳踏車，外套掛上去就是球網。\n球掉進草叢，四個人找二十分鐘，找到的是上禮拜那顆。\n\n後來才發現，根本沒有人想找到。\n\n你小時候放學，都跟誰混在哪裡？\n\nAfter school, we were always by the river. The ball falls into the grass, four of us look for twenty minutes, and find last week's. Only later we realized: none of us wanted to find it. 🌾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #青春 #河堤",
  "threads": "放學後的河堤，球一直掉進草叢。\n四個人找了二十分鐘，找到上禮拜那顆。\n\n其實根本沒有人想找到，找到就要回家了。\n\n你那時候最晚混到幾點才回家？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "566c701336c77a85e6d9229894364b03fb4d48a7",
+ "en": {
+  "title": "The ball's lost again. Why's nobody mad?",
+  "ig": "After school, we were always by the river. The ball falls into the grass, four of us look for twenty minutes, and find last week's. Only later we realized: none of us wanted to find it. 🌾"
+ }
 }

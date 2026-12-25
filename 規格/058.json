@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Open 3,000 years. Still made nothing?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1386,
     1474
-   ]
+   ],
+   "en": "This factory has run for 3,000 years."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "It doesn't make cars or swords."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1390,
     1471
-   ]
+   ],
+   "en": "Every swing is heated to 1,200 degrees."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "Strike."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1386,
     1474
-   ]
+   ],
+   "en": "Take a look. Wrong. Strike again."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "Ten million times."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "Cool it down."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "Still wrong."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1386,
     1474
-   ]
+   ],
+   "en": "3,000 years, still on step one."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "Step one: the forehand."
   }
  ],
  "labels": [
@@ -333,8 +344,13 @@
    51.54
   ]
  ],
- "ig": "這間工廠三千年沒關過燈。\n\n不做車，不做刀。\n燒到一千兩百度，敲下去，看一眼，不對，再敲。\n\n一千萬下以後，製程表上亮的還是第一格。\n\n你有沒有一個動作，練到現在還覺得不對？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #打鐵",
+ "ig": "這間工廠三千年沒關過燈。\n\n不做車，不做刀。\n燒到一千兩百度，敲下去，看一眼，不對，再敲。\n\n一千萬下以後，製程表上亮的還是第一格。\n\n你有沒有一個動作，練到現在還覺得不對？\n\nThis factory hasn't turned its lights off in 3,000 years. 🔥 Heat it, strike it, look at it. Wrong. Again. Ten million times later it's still on step one: the forehand.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #打鐵",
  "threads": "三千年，他們還在第一道工序。\n\n第一道工序叫做：正拍。\n\n你練最久的是哪一拍？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "566c701336c77a85e6d9229894364b03fb4d48a7",
+ "en": {
+  "title": "Open 3,000 years. Still made nothing?",
+  "ig": "This factory hasn't turned its lights off in 3,000 years. 🔥 Heat it, strike it, look at it. Wrong. Again. Ten million times later it's still on step one: the forehand."
+ }
 }

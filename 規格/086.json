@@ -45,7 +45,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Seven names light up. Who will be left?"
   },
   {
    "t": [
@@ -56,7 +57,8 @@
    "need": 3.5,
    "words": 12,
    "text": "整個巡迴，都是為了走到這裡。",
-   "y": null
+   "y": null,
+   "en": "The whole tour was to get here."
   },
   {
    "t": [
@@ -67,7 +69,8 @@
    "need": 2.75,
    "words": 9,
    "text": "七座球場，七個人守著。",
-   "y": null
+   "y": null,
+   "en": "Seven courts, seven guardians."
   },
   {
    "t": [
@@ -78,7 +81,8 @@
    "need": 2.75,
    "words": 9,
    "text": "今晚，只留下一個名字。",
-   "y": null
+   "y": null,
+   "en": "Tonight, only one name will stay."
   },
   {
    "t": [
@@ -89,7 +93,8 @@
    "need": 1.8,
    "words": 5,
    "text": "今晚，門打開。",
-   "y": null
+   "y": null,
+   "en": "Tonight, the doors open."
   }
  ],
  "labels": [],
@@ -115,8 +120,13 @@
    50.75
   ]
  ],
- "ig": "整個巡迴，都是為了走到這裡。\n\n煙火、旗子、五千支燈。鏡頭從門口的人群裡升起來，翻過圍牆，看到七個名字一個一個亮：\n阿凱、莎拉、石像、疾風、館主、銀狐、凜。\n\n今晚，只留下一個名字。\n然後，門打開。\n\n七個裡面，你最怕抽到誰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #開幕典禮 #煙火",
+ "ig": "整個巡迴，都是為了走到這裡。\n\n煙火、旗子、五千支燈。鏡頭從門口的人群裡升起來，翻過圍牆，看到七個名字一個一個亮：\n阿凱、莎拉、石像、疾風、館主、銀狐、凜。\n\n今晚，只留下一個名字。\n然後，門打開。\n\n七個裡面，你最怕抽到誰？\n\nThe whole tour was to get here. Fireworks, flags, five thousand lights, and seven names lighting up one by one. Tonight, only one will stay. 🏆\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #開幕典禮 #煙火",
  "threads": "冠軍之夜開幕了。\n\n七座球場、七個人守著，今晚只留下一個名字。\n\n你押誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "566c701336c77a85e6d9229894364b03fb4d48a7",
+ "en": {
+  "title": "Seven names light up. Who will be left?",
+  "ig": "The whole tour was to get here. Fireworks, flags, five thousand lights, and seven names lighting up one by one. Tonight, only one will stay. 🏆"
+ }
 }
