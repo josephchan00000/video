@@ -81,7 +81,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Break point, five seconds. Which line?"
   },
   {
    "t": [
@@ -95,7 +96,8 @@
    "y": [
     1321,
     1551
-   ]
+   ],
+   "en": "Welcome back to the toughest question."
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "y": [
     1379,
     1493
-   ]
+   ],
+   "en": "30-40. Break point."
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "y": [
     1388,
     1484
-   ]
+   ],
+   "en": "Second serve, right to your forehand."
   },
   {
    "t": [
@@ -137,7 +141,8 @@
    "y": [
     1379,
     1493
-   ]
+   ],
+   "en": "Where do you hit it?"
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "y": [
     1352,
     1571
-   ]
+   ],
+   "en": "A, crosscourt: the net is 15 cm lower."
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "y": [
     1379,
     1493
-   ]
+   ],
+   "en": "And you get 1.4 m more court."
   },
   {
    "t": [
@@ -179,7 +186,8 @@
    "y": [
     1352,
     1571
-   ]
+   ],
+   "en": "B, down the line: the net is highest here."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "y": [
     1379,
     1496
-   ]
+   ],
+   "en": "More winners, more misses."
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "y": [
     1352,
     1571
-   ]
+   ],
+   "en": "C, drop shot: is he far enough back?"
   },
   {
    "t": [
@@ -221,7 +231,8 @@
    "y": [
     1331,
     1541
-   ]
+   ],
+   "en": "Pros win about 4 in 10 break points."
   },
   {
    "t": [
@@ -235,7 +246,8 @@
    "y": [
     1379,
     1495
-   ]
+   ],
+   "en": "You have five seconds."
   },
   {
    "t": [
@@ -249,7 +261,8 @@
    "y": [
     1379,
     1496
-   ]
+   ],
+   "en": "…Final answer?"
   },
   {
    "t": [
@@ -263,7 +276,8 @@
    "y": [
     1384,
     1491
-   ]
+   ],
+   "en": "Can I phone my coach?"
   },
   {
    "t": [
@@ -277,7 +291,8 @@
    "y": [
     1379,
     1496
-   ]
+   ],
+   "en": "The answer's in the comments."
   }
  ],
  "labels": [
@@ -376,7 +391,7 @@
    59.92
   ]
  ],
- "ig": "30 比 40，破發點。他二發，球在你的正拍。\n\nA 斜線：網子低 15 公分，場地還多 1.4 公尺。\nB 直線：網子最高的地方，得分多，失誤也多。\nC 放短：先看他站得夠不夠後面。\n\n職業選手遇到破發點，十次大約拿下四次。連他們都不是每次會。\n\n答案在留言。你先選，A、B 還是 C？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術 #破發點",
+ "ig": "30 比 40，破發點。他二發，球在你的正拍。\n\nA 斜線：網子低 15 公分，場地還多 1.4 公尺。\nB 直線：網子最高的地方，得分多，失誤也多。\nC 放短：先看他站得夠不夠後面。\n\n職業選手遇到破發點，十次大約拿下四次。連他們都不是每次會。\n\n答案在留言。你先選，A、B 還是 C？\n\n30-40, his second serve, right to your forehand. Crosscourt, down the line, or a drop shot? 🎬 Even pros only win about four in ten break points. Pick A, B or C. The answer's in the comments.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術 #破發點",
  "threads": "30 比 40，破發點，對面二發，球來到你的正拍。\nA 斜線、B 直線、C 放短，你有五秒。\n\n（可以打電話問教練嗎？）\n\n你選哪一個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -400,5 +415,10 @@
    "沒有把握就 A 斜線：網子低、場地長，先讓他多打一拍。他已經被拉到外角、你又站在場內，才換 B 直線。他站在底線後面兩步以上，C 放短才划算。"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "5f631543ce0e61095bd668124f18aa917d7d9aa9",
+ "en": {
+  "title": "Break point, five seconds. Which line?",
+  "ig": "30-40, his second serve, right to your forehand. Crosscourt, down the line, or a drop shot? 🎬 Even pros only win about four in ten break points. Pick A, B or C. The answer's in the comments."
+ }
 }
