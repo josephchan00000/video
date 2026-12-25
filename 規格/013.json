@@ -85,7 +85,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Whiffing smashes? You get 0.015 seconds."
   },
   {
    "t": [
@@ -99,7 +100,8 @@
    "y": [
     371,
     554
-   ]
+   ],
+   "en": "Pre-launch check."
   },
   {
    "t": [
@@ -113,7 +115,8 @@
    "y": [
     266,
     1454
-   ]
+   ],
+   "en": "1. Left shoulder to the net"
   },
   {
    "t": [
@@ -127,7 +130,8 @@
    "y": [
     402,
     497
-   ]
+   ],
+   "en": "Full shoulder turn frees your arm."
   },
   {
    "t": [
@@ -141,7 +145,8 @@
    "y": [
     266,
     1454
-   ]
+   ],
+   "en": "2. Point at the ball"
   },
   {
    "t": [
@@ -155,7 +160,8 @@
    "y": [
     402,
     1454
-   ]
+   ],
+   "en": "Your left hand measures the distance."
   },
   {
    "t": [
@@ -169,7 +175,8 @@
    "y": [
     266,
     395
-   ]
+   ],
+   "en": "3. Ball ahead of you"
   },
   {
    "t": [
@@ -183,7 +190,8 @@
    "y": [
     402,
     1026
-   ]
+   ],
+   "en": "30 cm out. Adjust with small steps."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "y": [
     275,
     1454
-   ]
+   ],
+   "en": "4. Elbow up, racket head behind you"
   },
   {
    "t": [
@@ -211,7 +220,8 @@
    "y": [
     402,
     494
-   ]
+   ],
+   "en": "Roll the forearm out. Don't snap the wrist."
   },
   {
    "t": [
@@ -225,7 +235,8 @@
    "y": [
     283,
     376
-   ]
+   ],
+   "en": "It's in the sweet spot for 0.015 seconds."
   },
   {
    "t": [
@@ -239,7 +250,8 @@
    "y": [
     273,
     387
-   ]
+   ],
+   "en": "Really high? Let it bounce first."
   },
   {
    "t": [
@@ -253,7 +265,8 @@
    "y": [
     402,
     490
-   ]
+   ],
+   "en": "Smash it after and you get 2.4x the time."
   },
   {
    "t": [
@@ -264,7 +277,8 @@
    "need": 2.2,
    "words": 3,
    "text": "三、二、一。",
-   "y": null
+   "y": null,
+   "en": "Three, two, one."
   },
   {
    "t": [
@@ -278,7 +292,8 @@
    "y": [
     283,
     558
-   ]
+   ],
+   "en": "Ignition."
   },
   {
    "t": [
@@ -292,7 +307,8 @@
    "y": [
     1368,
     1511
-   ]
+   ],
+   "en": "Just 10 degrees down."
   },
   {
    "t": [
@@ -306,7 +322,8 @@
    "y": [
     262,
     457
-   ]
+   ],
+   "en": "Touchdown confirmed."
   },
   {
    "t": [
@@ -320,7 +337,8 @@
    "y": [
     453,
     551
-   ]
+   ],
+   "en": "4.3 meters inside the baseline."
   },
   {
    "t": [
@@ -334,7 +352,8 @@
    "y": [
     261,
     403
-   ]
+   ],
+   "en": "Try this today"
   },
   {
    "t": [
@@ -348,7 +367,8 @@
    "y": [
     1393,
     1490
-   ]
+   ],
+   "en": "Toss it 3 m up, count 3-2-1, smash."
   },
   {
    "t": [
@@ -362,7 +382,8 @@
    "y": [
     622,
     779
-   ]
+   ],
+   "en": "Don't smash it straight down."
   },
   {
    "t": [
@@ -376,7 +397,8 @@
    "y": [
     812,
     972
-   ]
+   ],
+   "en": "Just 10 degrees down."
   }
  ],
  "labels": [
@@ -578,7 +600,7 @@
    60.7
   ]
  ],
- "ig": "高壓球一直揮空？你其實只有 0.015 秒🚀\n\n球從 8 公尺掉下來，經過甜區就是這麼快。\n發射前先檢查四件事：\n① 側身，左肩對網\n② 左手指著球，用它量距離\n③ 球在右肩前面 30 公分\n④ 手肘抬高、拍頭放背後，前臂往外轉，手腕不要壓\n\n太高的球先讓它落地，彈起來再扣，時間多 2.4 倍。\n也不用往下砸：網前 4 公尺、時速 150 公里，往下 10 度就好，過網還有 1 公尺。\n\n今天就練：自己拋高 3 公尺，左手指著球，喊「三、二、一」在最高的地方扣，連續 15 球。\n\n遇到高球，你會直接扣，還是先讓它彈？\n\n（數字用空氣阻力和旋轉公式算的）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高壓",
+ "ig": "高壓球一直揮空？你其實只有 0.015 秒🚀\n\n球從 8 公尺掉下來，經過甜區就是這麼快。\n發射前先檢查四件事：\n① 側身，左肩對網\n② 左手指著球，用它量距離\n③ 球在右肩前面 30 公分\n④ 手肘抬高、拍頭放背後，前臂往外轉，手腕不要壓\n\n太高的球先讓它落地，彈起來再扣，時間多 2.4 倍。\n也不用往下砸：網前 4 公尺、時速 150 公里，往下 10 度就好，過網還有 1 公尺。\n\n今天就練：自己拋高 3 公尺，左手指著球，喊「三、二、一」在最高的地方扣，連續 15 球。\n\n遇到高球，你會直接扣，還是先讓它彈？\n\n（數字用空氣阻力和旋轉公式算的）\n\nYou whiff smashes because the ball is only in the sweet spot for 0.015 seconds 🚀 Turn sideways, point at the ball, keep it 30 cm in front of your right shoulder, elbow up. Really high? Let it bounce and get 2.4x the time.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高壓",
  "threads": "高壓球老是揮空，不是你手慢。\n球從 8 公尺掉下來，經過甜區只有 0.015 秒。\n\n太高的就先讓它落地再扣，時間多 2.4 倍。\n你會直接扣，還是先讓它彈？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -590,5 +612,10 @@
    "球路計算"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "22a91f36ecf966321fa9e7072730ef9b647f760b",
+ "en": {
+  "title": "Whiffing smashes? You get 0.015 seconds.",
+  "ig": "You whiff smashes because the ball is only in the sweet spot for 0.015 seconds 🚀 Turn sideways, point at the ball, keep it 30 cm in front of your right shoulder, elbow up. Really high? Let it bounce and get 2.4x the time."
+ }
 }

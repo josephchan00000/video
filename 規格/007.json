@@ -81,7 +81,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Banana walks. Everyone behind him slips."
   },
   {
    "t": [
@@ -95,7 +96,8 @@
    "y": [
     591,
     1016
-   ]
+   ],
+   "en": "BANANA FOCUS: The Spring Show"
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "y": [
     1412,
     1568
-   ]
+   ],
+   "en": "Look 01: Cool Banana."
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "y": [
     1336,
     1548
-   ]
+   ],
+   "en": "Shades. At night too."
   },
   {
    "t": [
@@ -137,7 +141,8 @@
    "y": [
     1266,
     1478
-   ]
+   ],
+   "en": "The peel. Goes black in three days."
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "y": [
     1324,
     1496
-   ]
+   ],
+   "en": "\"I'm feeling sour.\""
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "y": [
     1324,
     1496
-   ]
+   ],
+   "en": "\"I'm cracking up.\""
   },
   {
    "t": [
@@ -179,7 +186,8 @@
    "y": [
     1324,
     1496
-   ]
+   ],
+   "en": "\"Let me wipe that.\""
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "y": [
     974,
     1157
-   ]
+   ],
+   "en": "\"I don't walk. The floor slides.\""
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "y": [
     1492,
     1597
-   ]
+   ],
+   "en": "Good for three days. Cool forever."
   },
   {
    "t": [
@@ -221,7 +231,8 @@
    "y": [
     1321,
     1558
-   ]
+   ],
+   "en": "Cool guys don't look back at the fall."
   },
   {
    "t": [
@@ -235,7 +246,8 @@
    "y": [
     1381,
     1499
-   ]
+   ],
+   "en": "Thanks to all our models."
   },
   {
    "t": [
@@ -249,7 +261,8 @@
    "y": [
     693,
     1138
-   ]
+   ],
+   "en": "This season's color: yellow."
   }
  ],
  "labels": [
@@ -386,8 +399,13 @@
    38.46
   ]
  ],
- "ig": "《蕉點》創刊號，春夏大秀🍌\n\n檸檬：「我酸了。」\n酷蛋：「我裂開了。」\n衛生紙：「我先擦一下。」\n\n酷的人，不回頭看人滑倒。\n本季主打：黃色。\n\n三個評審，你比較像哪一個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪咖球員 #酷香蕉",
+ "ig": "《蕉點》創刊號，春夏大秀🍌\n\n檸檬：「我酸了。」\n酷蛋：「我裂開了。」\n衛生紙：「我先擦一下。」\n\n酷的人，不回頭看人滑倒。\n本季主打：黃色。\n\n三個評審，你比較像哪一個？\n\nBANANA FOCUS, the spring show 🍌 Lemon: \"I'm feeling sour.\" Egg: \"I'm cracking up.\" Toilet paper: \"Let me wipe that.\" This season's color: yellow.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪咖球員 #酷香蕉",
  "threads": "一根戴墨鏡的香蕉走完伸展台，直接上雜誌封面。\n檸檬：「我酸了。」\n\n他後面的模特兒全部滑倒，他沒有回頭。\n這種酷，你服不服？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "22a91f36ecf966321fa9e7072730ef9b647f760b",
+ "en": {
+  "title": "Banana walks. Everyone behind him slips.",
+  "ig": "BANANA FOCUS, the spring show 🍌 Lemon: \"I'm feeling sour.\" Egg: \"I'm cracking up.\" Toilet paper: \"Let me wipe that.\" This season's color: yellow."
+ }
 }

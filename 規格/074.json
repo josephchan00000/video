@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Just before the serve, what do pros see?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1393,
     1479
-   ]
+   ],
+   "en": "Before the serve, this is all he sees."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "The ball. Under 60 grams."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "A drop of sweat."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "His toes. They can't touch the line."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "Then he tosses the ball."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     233,
     1468
-   ]
+   ],
+   "en": "Even a pro's toss drifts by 10 cm."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1397,
     1475
-   ]
+   ],
+   "en": "What stays the same is the contact height."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1399,
     1472
-   ]
+   ],
+   "en": "Today: toss and hit. Don't just toss."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "It all starts here."
   }
  ],
  "labels": [
@@ -245,7 +255,7 @@
    48.58
   ]
  ],
- "ig": "發球，在你把球拋起來之前就開始了。\n\n很多人練拋球，想練到每次一模一樣。其實職業選手拋的位置，也會差到十公分左右。\n\n真正不太變的，是打到球的那個高度。\n\n所以今天這樣練：拋了就打。只拋不打，球會不知不覺越拋越高。\n\n你發球前，有什麼一定要做的小動作？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #網球教學",
+ "ig": "發球，在你把球拋起來之前就開始了。\n\n很多人練拋球，想練到每次一模一樣。其實職業選手拋的位置，也會差到十公分左右。\n\n真正不太變的，是打到球的那個高度。\n\n所以今天這樣練：拋了就打。只拋不打，球會不知不覺越拋越高。\n\n你發球前，有什麼一定要做的小動作？\n\nA serve starts before the toss 🎾 People try to make every toss identical, but even pros drift by about 10 cm. What hardly changes is the height where they hit it. So practice toss and hit, not just the toss.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #網球教學",
  "threads": "發球前三秒，你在看什麼？\n\n職業選手拋球，左右也會差十公分。\n要一樣的不是位置，是打到球的高度。\n\n拋了就打，不要只練拋。\n\n你發球前會拍幾下球？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -277,5 +287,10 @@
    "ITF《網球規則》第 18 條 腳誤"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "3152d5778573a05af98156cf081c3a0b998d66e6",
+ "en": {
+  "title": "Just before the serve, what do pros see?",
+  "ig": "A serve starts before the toss 🎾 People try to make every toss identical, but even pros drift by about 10 cm. What hardly changes is the height where they hit it. So practice toss and hit, not just the toss."
+ }
 }

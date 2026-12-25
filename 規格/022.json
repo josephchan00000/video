@@ -61,7 +61,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Tennis on ice. How do you stop?"
   },
   {
    "t": [
@@ -75,7 +76,8 @@
    "y": [
     1371,
     1470
-   ]
+   ],
+   "en": "This whole court is one sheet of ice."
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     1366,
     1474
-   ]
+   ],
+   "en": "Nobody can stop."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "y": [
     1366,
     1476
-   ]
+   ],
+   "en": "He tried to stop."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "…He tried."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     1366,
     1479
-   ]
+   ],
+   "en": "So don't stop."
   },
   {
    "t": [
@@ -145,7 +151,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Go with the slide. Turn early."
   },
   {
    "t": [
@@ -159,7 +166,8 @@
    "y": [
     1366,
     1480
-   ]
+   ],
+   "en": "Be turned before the ball gets there."
   },
   {
    "t": [
@@ -173,7 +181,8 @@
    "y": [
     1371,
     1473
-   ]
+   ],
+   "en": "Somewhere along the way it became a dance."
   },
   {
    "t": [
@@ -187,7 +196,8 @@
    "y": [
     1366,
     1476
-   ]
+   ],
+   "en": "They didn't notice"
   },
   {
    "t": [
@@ -201,7 +211,8 @@
    "y": [
     1366,
     1474
-   ]
+   ],
+   "en": "they had drawn a snowflake."
   },
   {
    "t": [
@@ -215,7 +226,8 @@
    "y": [
     1366,
     1480
-   ]
+   ],
+   "en": "Don't slam on the brakes. Turn early."
   },
   {
    "t": [
@@ -229,7 +241,8 @@
    "y": [
     1380,
     1461
-   ]
+   ],
+   "en": "(Still can't stop)"
   }
  ],
  "labels": [],
@@ -271,8 +284,13 @@
    52.0
   ]
  ],
- "ig": "把網球場換成一整片冰，會怎樣？❄️\n\n他試著停。……他試過了。\n\n後來才發現，不用停：\n順著滑，提早轉，球還沒到，人先轉好。\n（紅土球場也是這樣打：邊滑邊到位）\n\n打著打著變成在跳舞，鏡頭拉高才看到，兩個人在冰上畫了一片雪花。\n\n結尾他還是沒有停下來。\n你打球是急停派，還是滑步派？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #聖誕節 #花式滑冰",
+ "ig": "把網球場換成一整片冰，會怎樣？❄️\n\n他試著停。……他試過了。\n\n後來才發現，不用停：\n順著滑，提早轉，球還沒到，人先轉好。\n（紅土球場也是這樣打：邊滑邊到位）\n\n打著打著變成在跳舞，鏡頭拉高才看到，兩個人在冰上畫了一片雪花。\n\n結尾他還是沒有停下來。\n你打球是急停派，還是滑步派？\n\nWhat if a tennis court were one sheet of ice? ❄️ He tried to stop. He tried. Then he learned to go with the slide and turn early, and from above, the two of them had drawn a snowflake.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #聖誕節 #花式滑冰",
  "threads": "整座球場都是冰，沒有人停得下來。\n\n那就別停：順著滑，提早轉。\n打著打著變成在跳舞，兩個人還在冰上畫出一片雪花。\n你是急停派，還是滑步派？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "3152d5778573a05af98156cf081c3a0b998d66e6",
+ "en": {
+  "title": "Tennis on ice. How do you stop?",
+  "ig": "What if a tennis court were one sheet of ice? ❄️ He tried to stop. He tried. Then he learned to go with the slide and turn early, and from above, the two of them had drawn a snowflake."
+ }
 }
