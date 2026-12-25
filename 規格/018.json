@@ -81,7 +81,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Three months of fees due. FINAL ATTACK!"
   },
   {
    "t": [
@@ -95,7 +96,8 @@
    "y": [
     220,
     525
-   ]
+   ],
+   "en": "KAI, the gatekeeper!"
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "y": [
     1201,
     1485
-   ]
+   ],
+   "en": "FROGGY, no ticket!"
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "y": [
     432,
     687
-   ]
+   ],
+   "en": "ROUND 1"
   },
   {
    "t": [
@@ -137,7 +141,8 @@
    "y": [
     286,
     833
-   ]
+   ],
+   "en": "FIGHT!"
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "y": [
     1339,
     1460
-   ]
+   ],
+   "en": "Topspin, slice, he blocks it all!"
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "y": [
     426,
     574
-   ]
+   ],
+   "en": "Special move: PACKAGE PICKUP!"
   },
   {
    "t": [
@@ -179,7 +186,8 @@
    "y": [
     1329,
     1470
-   ]
+   ],
+   "en": "(Please sign here)"
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "y": [
     344,
     1547
-   ]
+   ],
+   "en": "Super move: BUILDING FEES!!"
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "y": [
     313,
     909
-   ]
+   ],
+   "en": "January! February! March!"
   },
   {
    "t": [
@@ -221,7 +231,8 @@
    "y": [
     1373,
     1475
-   ]
+   ],
+   "en": "Weak spot: out wide, both sides."
   },
   {
    "t": [
@@ -235,7 +246,8 @@
    "y": [
     380,
     483
-   ]
+   ],
+   "en": "Keep going wide and he keeps running."
   },
   {
    "t": [
@@ -249,7 +261,8 @@
    "y": [
     387,
     572
-   ]
+   ],
+   "en": "The middle's empty."
   },
   {
    "t": [
@@ -260,7 +273,8 @@
    "need": 1.8,
    "words": 2,
    "text": "K.O.！",
-   "y": null
+   "y": null,
+   "en": "K.O.!"
   },
   {
    "t": [
@@ -274,7 +288,8 @@
    "y": [
     288,
     729
-   ]
+   ],
+   "en": "FROGGY WINS!"
   },
   {
    "t": [
@@ -288,7 +303,8 @@
    "y": [
     366,
     594
-   ]
+   ],
+   "en": "In ten years, no one has taken a ticket."
   },
   {
    "t": [
@@ -302,7 +318,8 @@
    "y": [
     398,
     541
-   ]
+   ],
+   "en": "…Until today."
   }
  ],
  "labels": [
@@ -401,8 +418,13 @@
    28.75
   ]
  ],
- "ig": "第一回合：青蛙仔 VS 社區守門人阿凱🥊\n\n阿凱必殺技：包裹代收。\n阿凱超必殺技：管理費，三個月。\n\n……但是他有一個弱點：兩邊外角。\n左一球、右一球，他一直跑，中間就空了。\n（真的打球也一樣：先拉開，再打空的地方）\n\n「十年了，沒有人從這裡拿走過門票。」\n「……今天有了。」\n\n你們社區的守門人，比較像阿凱，還是比較好講話？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪咖球員 #格鬥遊戲",
+ "ig": "第一回合：青蛙仔 VS 社區守門人阿凱🥊\n\n阿凱必殺技：包裹代收。\n阿凱超必殺技：管理費，三個月。\n\n……但是他有一個弱點：兩邊外角。\n左一球、右一球，他一直跑，中間就空了。\n（真的打球也一樣：先拉開，再打空的地方）\n\n「十年了，沒有人從這裡拿走過門票。」\n「……今天有了。」\n\n你們社區的守門人，比較像阿凱，還是比較好講話？\n\nRound 1: Froggy vs. Kai the gatekeeper 🥊 Kai's special move is package pickup. His super move is three months of building fees. His weak spot: go wide, go wide again, and the middle opens up. Works in real tennis too.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #怪咖球員 #格鬥遊戲",
  "threads": "社區守門人的必殺技是包裹代收，超必殺技是管理費三個月。\n\n弱點：兩邊外角。先把他拉開，中間就空了。\n你們社區的守門人好講話嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "1084887e5cd1a5d11603cc19587f0f3895bc2555",
+ "en": {
+  "title": "Three months of fees due. FINAL ATTACK!",
+  "ig": "Round 1: Froggy vs. Kai the gatekeeper 🥊 Kai's special move is package pickup. His super move is three months of building fees. His weak spot: go wide, go wide again, and the middle opens up. Works in real tennis too."
+ }
 }
