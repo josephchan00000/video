@@ -1,285 +1,382 @@
 {
  "id": "066",
  "series": "霓虹網球教室",
- "ep": 19,
+ "ep": 0,
+ "cap": 2,
  "color": "#00F0FF",
- "name": "穿越球_從他身邊過去",
- "file": "影片/066_穿越球_從他身邊過去.mp4",
- "cover": "首圖/066_穿越球_從他身邊過去.jpg",
- "music": "音軌/066_穿越球_從他身邊過去_音樂.m4a",
- "sfx": "音軌/066_穿越球_從他身邊過去_音效.m4a",
- "key": "哪裡過去",
+ "name": "打殭屍要打頭_打上網的要打腳",
+ "file": "影片/066_打殭屍要打頭_打上網的要打腳.mp4",
+ "cover": "首圖/066_打殭屍要打頭_打上網的要打腳.jpg",
+ "music": "音軌/066_打殭屍要打頭_打上網的要打腳_音樂.m4a",
+ "sfx": "音軌/066_打殭屍要打頭_打上網的要打腳_音效.m4a",
+ "key": "打腳",
  "size": [
   1080,
   1920
  ],
  "fps": 24,
- "seconds": 55.58,
+ "seconds": 56.25,
  "opening": [
   0,
-  4.0
+  3.75
  ],
  "shots": [
   [
    0.0,
-   4.0
+   3.75
   ],
   [
-   4.0,
-   10.21
+   3.75,
+   7.75
   ],
   [
-   10.21,
-   14.58
+   7.75,
+   11.75
   ],
   [
-   14.58,
-   19.21
+   11.75,
+   15.75
   ],
   [
-   19.21,
-   26.42
+   15.75,
+   19.75
   ],
   [
-   26.42,
-   30.42
+   19.75,
+   24.25
   ],
   [
-   30.42,
-   37.0
+   24.25,
+   28.75
   ],
   [
-   37.0,
-   44.42
+   28.75,
+   32.75
   ],
   [
-   44.42,
-   52.0
+   32.75,
+   37.25
   ],
   [
-   52.0,
-   55.58
+   37.25,
+   41.75
+  ],
+  [
+   41.75,
+   46.25
+  ],
+  [
+   46.25,
+   50.75
+  ],
+  [
+   50.75,
+   56.25
   ]
  ],
  "lines": [
   {
    "t": [
     0,
-    4.0
+    3.75
    ],
-   "need": 4.0,
-   "words": 14,
-   "text": "他衝到網前來了／球要從哪裡過去？",
+   "need": 3.75,
+   "words": 13,
+   "text": "打殭屍要打頭／打上網的要打腳",
    "y": [
     1240,
     1560
    ],
-   "en": "He's at the net. Where do you pass him?"
+   "en": "Zombies? Head. Net rushers? Feet."
   },
   {
    "t": [
-    5.58,
-    8.58
+    4.17,
+    7.42
    ],
-   "stays": 8.58,
-   "need": 3.0,
-   "words": 10,
-   "text": "他衝到網前，以為封住了。",
-   "y": null,
-   "en": "He's at the net and thinks it's covered."
-  },
-  {
-   "t": [
-    10.58,
-    13.58
-   ],
-   "stays": 13.58,
-   "need": 3.0,
-   "words": 10,
-   "text": "打在他手邊，他伸手就好。",
-   "y": null,
-   "en": "Hit it near him, and he just reaches out."
-  },
-  {
-   "t": [
-    15.0,
-    18.25
-   ],
-   "stays": 18.25,
+   "stays": 7.42,
    "need": 3.25,
    "words": 11,
-   "text": "球有打到，他還是贏五成九。",
+   "text": "半夜十二點，他們衝上網了。",
    "y": null,
-   "en": "Even if you get to it, he wins 59%."
+   "en": "Midnight. They rushed the net."
   },
   {
    "t": [
-    19.58,
-    22.33
+    8.04,
+    10.29
    ],
-   "stays": 22.33,
-   "need": 2.75,
-   "words": 9,
-   "text": "球場寬 8.23 公尺。",
-   "y": null,
-   "en": "The court is 8.23 meters wide."
-  },
-  {
-   "t": [
-    22.92,
-    25.67
-   ],
-   "stays": 25.67,
-   "need": 2.75,
-   "words": 9,
-   "text": "他手腳全開，守五公尺。",
-   "y": null,
-   "en": "At full stretch, he covers 5 meters."
-  },
-  {
-   "t": [
-    26.79,
-    29.04
-   ],
-   "stays": 29.04,
+   "stays": 10.29,
    "need": 2.25,
    "words": 7,
-   "text": "兩邊，各留一扇門。",
+   "text": "電影都教你：打頭。",
    "y": null,
-   "en": "That leaves a door on each side."
+   "en": "Every movie says: aim for the head."
   },
   {
    "t": [
-    30.79,
-    33.79
+    12.08,
+    14.58
    ],
-   "stays": 33.79,
-   "need": 3.0,
-   "words": 10,
-   "text": "第一球打低，逼他往上撈。",
-   "y": null,
-   "en": "First ball low, so he has to scoop it up."
-  },
-  {
-   "t": [
-    37.42,
-    40.17
-   ],
-   "stays": 40.17,
-   "need": 2.75,
-   "words": 9,
-   "text": "第二球，走空的那扇門。",
-   "y": null,
-   "en": "Second ball through the open door."
-  },
-  {
-   "t": [
-    44.79,
-    48.54
-   ],
-   "stays": 51.88,
-   "need": 3.75,
-   "words": 13,
-   "text": "今天就練：邊線內一公尺，放角錐。",
-   "y": null,
-   "en": "Today: a cone 1 meter inside the sideline."
-  },
-  {
-   "t": [
-    49.0,
-    51.5
-   ],
-   "stays": 51.88,
+   "stays": 14.58,
    "need": 2.5,
    "words": 8,
-   "text": "先打低，再打過角錐。",
+   "text": "頭的高度，他最好打。",
    "y": null,
-   "en": "Low first, then past the cone. 6 out of 10."
+   "en": "Head height is his favorite."
   },
   {
    "t": [
-    52.42,
-    54.42
+    16.58,
+    19.08
    ],
-   "stays": 54.42,
-   "need": 2.0,
-   "words": 6,
-   "text": "他封住了一邊。",
+   "stays": 19.08,
+   "need": 2.5,
+   "words": 8,
+   "text": "網前生存守則：打腳。",
    "y": null,
-   "en": "He covered one side."
+   "en": "Net survival guide: aim for the feet."
+  },
+  {
+   "t": [
+    20.17,
+    23.17
+   ],
+   "stays": 23.17,
+   "need": 3.0,
+   "words": 10,
+   "text": "轉多一點，過網就往下掉。",
+   "y": null,
+   "en": "More spin, and it dips after the net."
+  },
+  {
+   "t": [
+    25.17,
+    28.17
+   ],
+   "stays": 28.17,
+   "need": 3.0,
+   "words": 10,
+   "text": "他只能彎腰，把球撈上來。",
+   "y": null,
+   "en": "He has to bend and scoop it up."
+  },
+  {
+   "t": [
+    29.08,
+    32.08
+   ],
+   "stays": 32.08,
+   "need": 3.0,
+   "words": 10,
+   "text": "他一彎腰，你就往前一步。",
+   "y": null,
+   "en": "When he bends, you step in."
+  },
+  {
+   "t": [
+    33.04,
+    35.79
+   ],
+   "stays": 35.79,
+   "need": 2.75,
+   "words": 9,
+   "text": "第二球，才從旁邊過去。",
+   "y": null,
+   "en": "The second ball goes past him."
+  },
+  {
+   "t": [
+    37.58,
+    41.08
+   ],
+   "stays": 41.08,
+   "need": 3.5,
+   "words": 12,
+   "text": "今天練：打中鞋子，十顆中五顆。",
+   "y": [
+    172,
+    265
+   ],
+   "en": "Today: hit the shoes, 5 out of 10."
+  },
+  {
+   "t": [
+    43.25,
+    45.05
+   ],
+   "stays": 45.05,
+   "need": 1.8,
+   "words": 5,
+   "text": "「……這雙，是新的。」",
+   "y": null,
+   "en": "\"...These were new.\""
+  },
+  {
+   "t": [
+    48.54,
+    50.34
+   ],
+   "stays": 50.34,
+   "need": 1.8,
+   "words": 3,
+   "text": "「……對不起。」",
+   "y": null,
+   "en": "\"...Sorry.\""
+  },
+  {
+   "t": [
+    52.75,
+    55.0
+   ],
+   "stays": 55.0,
+   "need": 2.25,
+   "words": 7,
+   "text": "隔天，他們學會了。",
+   "y": null,
+   "en": "The next night, they had learned."
   }
  ],
- "labels": [],
+ "labels": [
+  {
+   "t": [
+    9.88,
+    11.62
+   ],
+   "text": "沒用。",
+   "y": [
+    367,
+    493
+   ]
+  },
+  {
+   "t": [
+    13.0,
+    13.49
+   ],
+   "text": "啪！",
+   "y": [
+    434,
+    584
+   ]
+  },
+  {
+   "t": [
+    13.88,
+    15.12
+   ],
+   "text": "啪！",
+   "y": [
+    451,
+    607
+   ]
+  },
+  {
+   "t": [
+    21.5,
+    24.12
+   ],
+   "text": "過網 40 公分",
+   "y": [
+    485,
+    592
+   ]
+  },
+  {
+   "t": [
+    23.25,
+    24.25
+   ],
+   "text": "正好掉在鞋子上",
+   "y": [
+    1261,
+    1358
+   ]
+  },
+  {
+   "t": [
+    25.0,
+    25.87
+   ],
+   "text": "喀！",
+   "y": [
+    611,
+    766
+   ]
+  }
+ ],
  "free": [
   [
-   4.0,
-   5.58
+   10.29,
+   12.08
   ],
   [
-   8.58,
-   10.58
+   14.58,
+   16.58
   ],
   [
-   13.58,
-   15.0
+   19.08,
+   20.17
   ],
   [
-   18.25,
-   19.58
+   23.17,
+   25.17
   ],
   [
-   25.67,
-   26.79
+   28.17,
+   29.08
   ],
   [
-   29.04,
-   30.79
+   32.08,
+   33.04
   ],
   [
-   33.79,
-   37.42
+   35.79,
+   37.58
   ],
   [
-   40.17,
-   44.79
+   41.08,
+   43.25
   ],
   [
-   51.5,
-   52.42
+   45.05,
+   48.54
   ],
   [
-   54.42,
-   55.58
+   50.34,
+   52.75
+  ],
+  [
+   55.0,
+   56.25
   ]
  ],
- "ig": "對手衝到網前，你是不是都打到他手上？\n\n球場寬 8.23 公尺，他手腳全開大概守 5 公尺。\n剩下的 3 公尺，左右各一扇門。\n\n第一球不用急著贏：打低，過網一點點就往下掉，讓他只能往上撈。\n第二球，再走空的那扇門。\n\n今天就練：邊線內一公尺放角錐，10 球過 6 顆就算過關。\n\n你被人上網的時候，第一個念頭是打直線、打斜線，還是放高？\n\nHe's at the net, and you keep hitting it right to him? 🚪 The court is 8.23 meters wide, and at full stretch he covers about 5. That leaves a door on each side. First ball low, so he has to scoop it up. Second ball through the open door. Down the line, crosscourt or a lob: what's your first thought?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #穿越球 #網球教學",
- "threads": "他衝上來封網，其實只封得住五公尺。\n球場有 8.23 公尺。\n\n第一球打他腳邊，第二球再穿過去。\n\n你被人上網，習慣打直線還是斜線？\n\n#獨立遊戲開發 #霓虹破發",
+ "ig": "打殭屍要打頭，打上網的要打腳。🧟\n\n電影都教你打頭。\n可是頭的高度，剛好是他截擊最好打的高度。\n\n網前生存守則第一條：打腳。\n1️⃣ 轉多一點，過網 40 公分，球一過網就往下掉\n2️⃣ 他只能彎腰，把球撈上來\n3️⃣ 他一彎腰，你就往前一步\n4️⃣ 第二球，才從旁邊過去\n\n今天練：請朋友站在網前，打中他的鞋子，十顆中五顆。\n（請他不要穿新的。）\n\n傳給那個每次都想一球穿過去的人。\n\nZombies? Aim for the head. Net rushers? Aim for the feet. 🧟 Head height is exactly where he volleys best. So: more spin, 40 cm over the net, and the ball drops on his shoes. He has to bend and scoop it up. When he bends, you step in, and the second ball goes past him. Practice: a friend at the net, hit the shoes 5 times out of 10. (Ask him not to wear new ones.)\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #穿越球",
+ "threads": "打殭屍要打頭，打上網的要打腳。\n\n對手一上網，你就想一球從他旁邊穿過去，然後掛網。\n\n先打他的腳。過網 40 公分，轉多一點，球就掉在他鞋子上。\n他只能彎腰撈，球會浮起來。你往前一步，第二球才從旁邊過去。\n\n唯一的缺點：他的鞋子是新的。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
-   "單打球場寬 8.23 公尺；網子中間 0.914 公尺、網柱 1.07 公尺",
-   "ITF 網球規則 2026，第 1 條"
+   "先打腳邊，第二球才穿越",
+   "tennis.com〈How to hit a passing shot〉：穿越球分兩步打，第一球先低低打到腳邊"
   ],
   [
-   "上網之後，如果對手有把球打回來，上網的人贏 58.6% 的分（男子職業）",
-   "Tennis Abstract〈Where Should You Hit An Approach Shot?〉，Match Charting Project 2020 年起 8.4 萬多次上網球"
+   "兩球穿越：低球讓對手往上撈，再打空檔",
+   "TennisOne〈Two-shot pass〉與 Coachlife〈兩球穿越戰術〉：第一球壓低逼他往上打，第二球再過去"
   ],
   [
-   "他手腳全開守 5 公尺，兩邊各剩 1.6 公尺",
-   "用算的：手臂約 0.9 公尺＋球拍 0.69 公尺＋跨一步約 0.9 公尺，一邊約 2.5 公尺；8.23 − 5 = 3.23"
+   "對手上網，球要低；上旋掉得快",
+   "Human Kinetics〈Developing a Game Plan〉：對手在網前，球壓低，用上旋讓球過網就往下"
   ],
   [
-   "第一球：時速 94 公里、3,200 轉，過網高 28 公分，到網後 3 公尺剩 45 公分高",
-   "用空氣阻力＋旋轉力算出的球路（Cross & Lindsey 的係數），擊球點離網 12.4 公尺"
+   "過網 40 公分，掉在網後 3.4 公尺",
+   "自己算的：離網 12.3 公尺、擊球點 0.9 公尺高、時速 75 公里、每分鐘 2800 轉、往上 15.8 度，過網高出 40 公分，0.98 秒後落在網後 3.42 公尺"
   ],
   [
-   "第一球打低、讓網前的人往上打，是穿越球最重要的原則",
-   "Human Kinetics〈Developing a Game Plan〉：passing shot 的重點是把球壓低"
+   "一樣過網 40 公分，打平的話到他面前還在腰的高度",
+   "自己算的：時速 100 公里、每分鐘 1500 轉，過網後 3 公尺還有 0.81 公尺高；上旋那顆只剩 0.23 公尺"
   ]
  ],
- "cap": 2,
- "zh": "1d71a405e035052291cd108ca7340fc2a405827a",
  "en": {
-  "title": "He's at the net. Where do you pass him?",
-  "ig": "He's at the net, and you keep hitting it right to him? 🚪 The court is 8.23 meters wide, and at full stretch he covers about 5. That leaves a door on each side. First ball low, so he has to scoop it up. Second ball through the open door. Down the line, crosscourt or a lob: what's your first thought?"
+  "title": "Zombies? Head. Net rushers? Feet.",
+  "ig": "Zombies? Aim for the head. Net rushers? Aim for the feet. 🧟 Head height is exactly where he volleys best. So: more spin, 40 cm over the net, and the ball drops on his shoes. He has to bend and scoop it up. When he bends, you step in, and the second ball goes past him. Practice: a friend at the net, hit the shoes 5 times out of 10. (Ask him not to wear new ones.)"
  }
 }
