@@ -1,341 +1,412 @@
 {
  "id": "039",
  "series": "霓虹網球教室",
- "ep": 12,
+ "ep": 0,
+ "cap": 2,
  "color": "#00F0FF",
- "name": "切球_貼著地飛",
- "file": "影片/039_切球_貼著地飛.mp4",
- "cover": "首圖/039_切球_貼著地飛.jpg",
- "music": "音軌/039_切球_貼著地飛_音樂.m4a",
- "sfx": "音軌/039_切球_貼著地飛_音效.m4a",
- "key": "彈不起來",
+ "name": "他一切球你就掛網_它在地上耍賴",
+ "file": "影片/039_他一切球你就掛網_它在地上耍賴.mp4",
+ "cover": "首圖/039_他一切球你就掛網_它在地上耍賴.jpg",
+ "music": "音軌/039_他一切球你就掛網_它在地上耍賴_音樂.m4a",
+ "sfx": "音軌/039_他一切球你就掛網_它在地上耍賴_音效.m4a",
+ "key": "耍賴",
  "size": [
   1080,
   1920
  ],
  "fps": 24,
- "seconds": 48.08,
+ "seconds": 53.5,
  "opening": [
   0,
-  4.5
+  4.0
  ],
  "shots": [
   [
    0.0,
-   4.5
+   4.0
   ],
   [
-   4.5,
+   4.0,
    8.5
   ],
   [
    8.5,
-   12.42
+   12.0
   ],
   [
-   12.42,
-   16.58
+   12.0,
+   16.0
   ],
   [
-   16.58,
-   20.96
+   16.0,
+   19.5
   ],
   [
-   20.96,
-   24.67
+   19.5,
+   23.5
   ],
   [
-   24.67,
-   28.25
+   23.5,
+   28.0
   ],
   [
-   28.25,
-   32.38
+   28.0,
+   32.5
   ],
   [
-   32.38,
-   36.08
+   32.5,
+   36.5
   ],
   [
-   36.08,
-   38.96
+   36.5,
+   40.5
   ],
   [
-   38.96,
-   44.08
+   40.5,
+   44.5
   ],
   [
-   44.08,
-   48.08
+   44.5,
+   48.0
+  ],
+  [
+   48.0,
+   53.5
   ]
  ],
  "lines": [
   {
    "t": [
     0,
-    4.5
+    4.0
    ],
-   "need": 4.5,
-   "words": 16,
-   "text": "躺在草地上看切球／它為什麼彈不起來？",
+   "need": 4.0,
+   "words": 14,
+   "text": "他一切球你就掛網？／它在地上耍賴",
    "y": [
     1240,
     1560
    ],
-   "en": "Why doesn't a slice bounce up?"
+   "en": "That slice? It's throwing a tantrum."
   },
   {
    "t": [
-    4.96,
-    7.71
+    4.33,
+    8.08
    ],
-   "stays": 7.71,
-   "need": 2.75,
-   "words": 9,
-   "text": "躺下來，才看得懂切球。",
-   "y": [
-    152,
-    1388
-   ],
-   "en": "Lie down and you'll finally get the slice."
-  },
-  {
-   "t": [
-    8.92,
-    11.92
-   ],
-   "stays": 11.92,
-   "need": 3.0,
-   "words": 10,
-   "text": "上旋，彈到一百二十公分。",
-   "y": [
-    334,
-    1375
-   ],
-   "en": "Topspin bounces up to 120 cm."
-  },
-  {
-   "t": [
-    13.08,
-    15.58
-   ],
-   "stays": 15.58,
-   "need": 2.5,
-   "words": 8,
-   "text": "切球，只有七十公分。",
-   "y": [
-    152,
-    1392
-   ],
-   "en": "A slice, only 70 cm."
-  },
-  {
-   "t": [
-    17.5,
-    20.75
-   ],
-   "stays": 20.75,
-   "need": 3.25,
-   "words": 11,
-   "text": "倒著轉的球，空氣會托住它。",
-   "y": [
-    288,
-    378
-   ],
-   "en": "Air holds up a ball with backspin."
-  },
-  {
-   "t": [
-    21.25,
-    23.5
-   ],
-   "stays": 23.5,
-   "need": 2.25,
-   "words": 7,
-   "text": "落得平，就彈不高。",
-   "y": [
-    274,
-    392
-   ],
-   "en": "It lands shallow, so it stays low."
-  },
-  {
-   "t": [
-    25.37,
-    27.17
-   ],
-   "stays": 27.17,
-   "need": 1.8,
-   "words": 5,
-   "text": "那要怎麼打？",
-   "y": [
-    274,
-    392
-   ],
-   "en": "So how do you hit one?"
-  },
-  {
-   "t": [
-    29.08,
-    31.83
-   ],
-   "stays": 31.83,
-   "need": 2.75,
-   "words": 9,
-   "text": "拍子從高往低，十五度。",
-   "y": [
-    280,
-    388
-   ],
-   "en": "Swing high to low, about 15 degrees."
-  },
-  {
-   "t": [
-    33.08,
-    35.83
-   ],
-   "stays": 35.83,
-   "need": 2.75,
-   "words": 9,
-   "text": "拍面打開一點點，就好。",
-   "y": [
-    280,
-    388
-   ],
-   "en": "Open the racket face just a little."
-  },
-  {
-   "t": [
-    36.46,
-    38.46
-   ],
-   "stays": 38.46,
-   "need": 2.0,
-   "words": 6,
-   "text": "今天就練這個",
-   "y": [
-    274,
-    394
-   ],
-   "en": "Try this today"
-  },
-  {
-   "t": [
-    39.38,
-    43.12
-   ],
-   "stays": 43.12,
+   "stays": 8.08,
    "need": 3.75,
    "words": 13,
-   "text": "對面放一張椅子，彈得比椅背低。",
-   "y": [
-    293,
-    372
-   ],
-   "en": "Bounce it lower than a chair back."
+   "text": "切球，就是躺在地上耍賴的小孩。",
+   "y": null,
+   "en": "A slice is a kid having a tantrum."
   },
   {
    "t": [
-    44.46,
-    46.96
+    8.75,
+    11.75
    ],
-   "stays": 47.96,
+   "stays": 11.75,
+   "need": 3.0,
+   "words": 10,
+   "text": "你叫它起來，它不會起來。",
+   "y": null,
+   "en": "Tell it to get up. It won't."
+  },
+  {
+   "t": [
+    12.29,
+    15.79
+   ],
+   "stays": 15.79,
+   "need": 3.5,
+   "words": 12,
+   "text": "上旋彈一百二，切球只有七十。",
+   "y": null,
+   "en": "Topspin bounces 120 cm. A slice, 70."
+  },
+  {
+   "t": [
+    16.29,
+    18.79
+   ],
+   "stays": 18.79,
    "need": 2.5,
    "words": 8,
-   "text": "它不會彈起來等你。",
-   "y": [
-    339,
-    466
+   "text": "你站著打，球就下網。",
+   "y": null,
+   "en": "Hit it standing up, and it's in the net."
+  },
+  {
+   "t": [
+    19.79,
+    23.04
    ],
-   "en": "It won't come up and wait for you."
+   "stays": 23.04,
+   "need": 3.25,
+   "words": 11,
+   "text": "第一，走過去，別等它站起來。",
+   "y": [
+    642,
+    784
+   ],
+   "en": "One: go to it. Don't wait."
+  },
+  {
+   "t": [
+    23.79,
+    27.04
+   ],
+   "stays": 27.04,
+   "need": 3.25,
+   "words": 11,
+   "text": "第二，蹲下來，彎膝蓋不彎腰。",
+   "y": [
+    363,
+    476
+   ],
+   "en": "Two: squat. Bend knees, not your back."
+  },
+  {
+   "t": [
+    28.29,
+    31.79
+   ],
+   "stays": 31.79,
+   "need": 3.5,
+   "words": 12,
+   "text": "第三，拍子伸到球下面，往上抱。",
+   "y": [
+    1232,
+    1347
+   ],
+   "en": "Three: racket under it, and lift."
+  },
+  {
+   "t": [
+    32.79,
+    36.04
+   ],
+   "stays": 36.04,
+   "need": 3.25,
+   "words": 11,
+   "text": "過網高一點，才不會掉下去。",
+   "y": null,
+   "en": "Send it higher over the net."
+  },
+  {
+   "t": [
+    36.75,
+    40.25
+   ],
+   "stays": 40.25,
+   "need": 3.5,
+   "words": 12,
+   "text": "今天練：請朋友切給你，蹲十次。",
+   "y": null,
+   "en": "Today: a friend slices, you squat. x10"
+  },
+  {
+   "t": [
+    40.79,
+    43.54
+   ],
+   "stays": 43.54,
+   "need": 2.75,
+   "words": 9,
+   "text": "還有一招：你也躺下來。",
+   "y": null,
+   "en": "One more trick: lie down too."
+  },
+  {
+   "t": [
+    44.92,
+    47.42
+   ],
+   "stays": 47.42,
+   "need": 2.5,
+   "words": 8,
+   "text": "這叫切回去，換他蹲。",
+   "y": null,
+   "en": "That's slicing it back. His turn to squat."
+  },
+  {
+   "t": [
+    50.54,
+    52.34
+   ],
+   "stays": 52.34,
+   "need": 1.8,
+   "words": 5,
+   "text": "「……媽，大家在看。」",
+   "y": null,
+   "en": "\"...Mom. Everyone's looking.\""
   }
  ],
  "labels": [
   {
    "t": [
-    4.5,
-    44.12
+    4.38,
+    8.24
    ],
-   "text": "網球教室",
+   "text": "哇啊啊！",
    "y": [
-    152,
-    200
+    913,
+    1046
    ]
   },
   {
    "t": [
-    15.88,
-    16.5
+    9.25,
+    10.24
    ],
-   "text": "公分",
+   "text": "起來！",
    "y": [
-    318,
-    395
+    448,
+    591
+   ]
+  },
+  {
+   "t": [
+    10.25,
+    11.87
+   ],
+   "text": "不要！",
+   "y": [
+    933,
+    1086
+   ]
+  },
+  {
+   "t": [
+    17.5,
+    18.75
+   ],
+   "text": "掛網",
+   "y": [
+    416,
+    543
+   ]
+  },
+  {
+   "t": [
+    25.0,
+    25.87
+   ],
+   "text": "喀！",
+   "y": [
+    732,
+    867
+   ]
+  },
+  {
+   "t": [
+    34.0,
+    36.24
+   ],
+   "text": "兩個拍頭高",
+   "y": [
+    381,
+    478
+   ]
+  },
+  {
+   "t": [
+    34.88,
+    36.12
+   ],
+   "text": "嗶！",
+   "y": [
+    785,
+    934
+   ]
+  },
+  {
+   "t": [
+    42.75,
+    44.37
+   ],
+   "text": "我也不要！",
+   "y": [
+    495,
+    624
+   ]
+  },
+  {
+   "t": [
+    46.88,
+    47.99
+   ],
+   "text": "換你了",
+   "y": [
+    583,
+    696
+   ]
+  },
+  {
+   "t": [
+    49.88,
+    50.37
+   ],
+   "text": "盯……",
+   "y": [
+    1168,
+    1311
    ]
   }
  ],
  "free": [
   [
-   7.71,
-   8.92
+   18.79,
+   19.79
   ],
   [
-   11.92,
-   13.08
+   27.04,
+   28.29
   ],
   [
-   15.58,
-   17.5
+   31.79,
+   32.79
   ],
   [
-   23.5,
-   25.37
+   43.54,
+   44.92
   ],
   [
-   27.17,
-   29.08
+   47.42,
+   50.54
   ],
   [
-   31.83,
-   33.08
-  ],
-  [
-   38.46,
-   39.38
-  ],
-  [
-   43.12,
-   44.46
-  ],
-  [
-   46.96,
-   48.08
+   52.34,
+   53.5
   ]
  ],
- "ig": "切球最可怕的地方，站著看不出來。\n\n我們直接躺在草地上拍。\n同一個人、同一支球拍：上旋彈到一百二十公分，切球只有七十。倒著轉的球會被空氣托住，落下來的角度很平，所以彈不高。\n\n打法只有兩件事：拍子從高往低，大約十五度；拍面打開一點點，不要用砍的。\n練習就找一張椅子放對面，彈起來比椅背低才算。\n\n你最怕接哪一種球：很轉的上旋，還是貼地的切球？\n\nWe lay down in the grass to film this one 🌱 Same player, same racket: topspin bounces to 120 cm, a slice only 70. Swing high to low, open the face a little, don't chop. Put a chair on the other side and stay below its back.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #切球 #反拍切球",
- "threads": "躺在草地上看切球，才知道它為什麼那麼討厭。\n\n上旋彈到一百二十公分，切球只有七十。它就是不站起來給你打。\n\n你們接切球是蹲下去，還是直接放棄？\n\n#獨立遊戲開發 #霓虹破發",
+ "ig": "他一切球，你就掛網？因為那顆球躺在地上耍賴。😭\n\n你叫它起來，它不會起來。\n上旋彈到 120 公分，切球只有 70。你站著打，球就下網。\n\n對付耍賴的球，三個動作：\n1️⃣ 走過去，別等它站起來\n2️⃣ 蹲下來，彎膝蓋不彎腰\n3️⃣ 拍子伸到球下面，往上抱\n\n過網留兩個拍頭高，才不會掉下去。\n\n還有一招：你也躺下來。\n這叫切回去，換他蹲。\n\n傳給那個一直切球給你的朋友。\n\nHe slices, and you hit it into the net? That ball is throwing a tantrum on the floor. 😭 Topspin bounces to 120 cm, a slice only to 70, so telling it to get up won't help. One: go to it. Two: squat, bend your knees and not your back. Three: racket under the ball, and lift, two racket heads over the net. One more trick: lie down too. That's slicing it back, and now he has to squat.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #切球",
+ "threads": "他一切球你就掛網？那顆球在地上耍賴。\n\n上旋彈 120 公分，切球只有 70。罵它沒有用，它不會自己站起來。\n\n走過去、蹲下來、拍子伸到球下面往上抱。過網留兩個拍頭高。\n\n再不然你也躺下來，切回去，換他蹲。\n\n（大人在賣場請不要真的躺下來。大家會看。）\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
-   "上旋彈到約 120 公分、每分鐘 2,000 轉的切球約 70 公分",
-   "John Yandell 高速攝影量測（tennisplayer.net：上旋 48 吋、切球 27 吋）"
+   "上旋彈到約 120 公分，切球約 70 公分",
+   "John Yandell 高速攝影量測（tennisplayer.net：上旋 48 吋、切球 27 吋），沿用舊版"
   ],
   [
-   "草地的滑動摩擦係數 0.5～0.6，紅土可到 0.9",
-   "Rod Cross，Physics Today 2008"
+   "低球：快點到位、彎膝蓋、拍頭要低過球，再往上刷",
+   "tennis.com〈How to return a low ball with topspin〉"
   ],
   [
-   "倒轉的球有升力，落地角度比較平",
-   "用空氣阻力＋旋轉升力算出的球路：切球約 14 度落地"
+   "低球不要硬打，先過網、打深",
+   "tennis.com 同一篇：先把球弄過網、打深，把對手的優勢抵掉"
   ],
   [
-   "揮拍往下約 15 度、拍面只稍微往後開",
-   "Machar Reid（澳洲網協），Cosmos 雜誌訪談"
+   "對手切過來，可以切回去",
+   "playtennis.sg〈How to beat a player who keeps slicing〉：對手切低球，就用切球還他；網球教練也說切球彈得低，會逼對手彎腰"
+  ],
+  [
+   "過網兩個拍頭（約 68 公分）還是落在場內",
+   "自己算的：離網 11 公尺、離地 35 公分接到，時速 65～80 公里、每分鐘 2000～2600 轉，過網高出 68 公分，落在網後 4.1～5.8 公尺"
   ]
  ],
- "cap": 2,
- "zh": "fd64f5a12d9381b081c8542044c4348bafcc766a",
  "en": {
-  "title": "Why doesn't a slice bounce up?",
-  "ig": "We lay down in the grass to film this one 🌱 Same player, same racket: topspin bounces to 120 cm, a slice only 70. Swing high to low, open the face a little, don't chop. Put a chair on the other side and stay below its back."
+  "title": "That slice? It's throwing a tantrum.",
+  "ig": "He slices, and you hit it into the net? That ball is throwing a tantrum on the floor. 😭 Topspin bounces to 120 cm, a slice only to 70, so telling it to get up won't help. One: go to it. Two: squat, bend your knees and not your back. Three: racket under the ball, and lift, two racket heads over the net. One more trick: lie down too. That's slicing it back, and now he has to squat."
  }
 }
