@@ -1,296 +1,343 @@
 {
  "id": "074",
  "series": "霓虹網球教室",
- "ep": 21,
+ "ep": 0,
+ "cap": 2,
  "color": "#00F0FF",
- "name": "發球_第零秒",
- "file": "影片/074_發球_第零秒.mp4",
- "cover": "首圖/074_發球_第零秒.jpg",
- "music": "音軌/074_發球_第零秒_音樂.m4a",
- "sfx": "音軌/074_發球_第零秒_音效.m4a",
- "key": "在看什麼",
+ "name": "發球一直拋太高_五樓鄰居來抗議了",
+ "file": "影片/074_發球一直拋太高_五樓鄰居來抗議了.mp4",
+ "cover": "首圖/074_發球一直拋太高_五樓鄰居來抗議了.jpg",
+ "music": "音軌/074_發球一直拋太高_五樓鄰居來抗議了_音樂.m4a",
+ "sfx": "音軌/074_發球一直拋太高_五樓鄰居來抗議了_音效.m4a",
+ "key": "五樓鄰居",
  "size": [
   1080,
   1920
  ],
  "fps": 24,
- "seconds": 52.0,
+ "seconds": 54.75,
  "opening": [
   0,
-  4.0
+  4.25
  ],
  "shots": [
   [
    0.0,
-   4.0
+   4.25
   ],
   [
-   4.0,
-   9.42
+   4.25,
+   8.25
   ],
   [
-   9.42,
-   14.0
+   8.25,
+   11.25
   ],
   [
-   14.0,
-   18.0
+   11.25,
+   14.75
   ],
   [
-   18.0,
-   22.58
+   14.75,
+   19.25
   ],
   [
-   22.58,
-   28.21
+   19.25,
+   23.25
   ],
   [
-   28.21,
-   40.0
+   23.25,
+   27.25
   ],
   [
-   40.0,
-   46.58
+   27.25,
+   31.25
   ],
   [
-   46.58,
-   52.0
+   31.25,
+   35.25
+  ],
+  [
+   35.25,
+   38.75
+  ],
+  [
+   38.75,
+   43.25
+  ],
+  [
+   43.25,
+   49.25
+  ],
+  [
+   49.25,
+   54.75
   ]
  ],
  "lines": [
   {
    "t": [
     0,
-    4.0
+    4.25
    ],
-   "need": 4.0,
-   "words": 14,
-   "text": "發球前那三秒／高手到底在看什麼？",
+   "need": 4.25,
+   "words": 15,
+   "text": "發球一直拋太高？／五樓鄰居來抗議了",
    "y": [
     1240,
     1560
    ],
-   "en": "Just before the serve, what do pros see?"
+   "en": "Tossing too high? 5F is complaining."
   },
   {
    "t": [
     4.58,
-    7.58
+    7.83
    ],
-   "stays": 7.58,
+   "stays": 7.83,
+   "need": 3.25,
+   "words": 11,
+   "text": "發球拋一次，五樓就氣一次。",
+   "y": null,
+   "en": "Every toss, the fifth floor gets angrier."
+  },
+  {
+   "t": [
+    8.67,
+    10.47
+   ],
+   "stays": 10.47,
+   "need": 1.8,
+   "words": 5,
+   "text": "「五樓：又來了！」",
+   "y": null,
+   "en": "5F: \"Not again!\""
+  },
+  {
+   "t": [
+    11.58,
+    14.08
+   ],
+   "stays": 14.08,
+   "need": 2.5,
+   "words": 8,
+   "text": "球越高，掉下來越快。",
+   "y": null,
+   "en": "The higher it goes, the faster it drops."
+  },
+  {
+   "t": [
+    15.17,
+    18.42
+   ],
+   "stays": 18.42,
+   "need": 3.25,
+   "words": 11,
+   "text": "快一倍，好打的時間剩一半。",
+   "y": null,
+   "en": "Twice as fast. Half the time to hit it."
+  },
+  {
+   "t": [
+    19.67,
+    22.67
+   ],
+   "stays": 22.67,
    "need": 3.0,
    "words": 10,
-   "text": "發球前，他只看得到這些。",
-   "y": [
-    1393,
-    1479
-   ],
-   "en": "Before the serve, this is all he sees."
+   "text": "所以，球最多只能到四樓。",
+   "y": null,
+   "en": "So the ball stops at the fourth floor."
   },
   {
    "t": [
-    10.0,
-    12.25
+    23.54,
+    26.54
    ],
-   "stays": 12.25,
-   "need": 2.25,
-   "words": 7,
-   "text": "球，不到六十公克。",
-   "y": [
-    1385,
-    1490
-   ],
-   "en": "The ball. Under 60 grams."
+   "stays": 26.54,
+   "need": 3.0,
+   "words": 10,
+   "text": "一樓，端：像端咖啡，往上送。",
+   "y": null,
+   "en": "1F, carry: lift it like a cup of coffee."
   },
   {
    "t": [
-    15.0,
-    16.8
+    27.54,
+    30.54
    ],
-   "stays": 16.8,
-   "need": 1.8,
-   "words": 3,
-   "text": "一滴汗。",
-   "y": [
-    1385,
-    1490
-   ],
-   "en": "A drop of sweat."
+   "stays": 30.54,
+   "need": 3.0,
+   "words": 10,
+   "text": "二樓，放：到眼睛高，才鬆手。",
+   "y": null,
+   "en": "2F, let go: only at eye level."
   },
   {
    "t": [
-    18.58,
-    20.83
+    31.54,
+    34.54
    ],
-   "stays": 20.83,
-   "need": 2.25,
-   "words": 7,
-   "text": "鞋尖，不能碰到線。",
-   "y": [
-    1385,
-    1487
-   ],
-   "en": "His toes. They can't touch the line."
+   "stays": 34.54,
+   "need": 3.0,
+   "words": 10,
+   "text": "四樓，嗨：打個招呼，就下來。",
+   "y": null,
+   "en": "4F, say hi: then it comes down."
   },
   {
    "t": [
-    23.0,
-    25.25
+    35.46,
+    37.96
    ],
-   "stays": 25.25,
-   "need": 2.25,
-   "words": 7,
-   "text": "然後，把球拋起來。",
-   "y": [
-    1385,
-    1490
-   ],
-   "en": "Then he tosses the ball."
+   "stays": 37.96,
+   "need": 2.5,
+   "words": 8,
+   "text": "三樓，叮：手伸最直，打。",
+   "y": null,
+   "en": "3F, ding: arm straight, hit."
   },
   {
    "t": [
-    28.58,
-    32.58
+    39.08,
+    42.58
    ],
-   "stays": 32.58,
-   "need": 4.0,
-   "words": 14,
-   "text": "每次拋的位置，職業也會差十公分。",
-   "y": [
-    233,
-    1468
-   ],
-   "en": "Even a pro's toss drifts by 10 cm."
+   "stays": 42.58,
+   "need": 3.5,
+   "words": 12,
+   "text": "拋歪了就接住，重來不算失誤。",
+   "y": null,
+   "en": "Bad toss? Catch it. It's not a fault."
   },
   {
    "t": [
-    33.58,
-    36.83
+    43.54,
+    46.79
    ],
-   "stays": 36.83,
+   "stays": 46.79,
    "need": 3.25,
    "words": 11,
-   "text": "要一樣的，是打到球的高度。",
-   "y": [
-    1397,
-    1475
-   ],
-   "en": "What stays the same is the contact height."
+   "text": "今天練：端、放、嗨、叮，連續十顆。",
+   "y": null,
+   "en": "Today: carry, let go, hi, ding. Ten in a row."
   },
   {
    "t": [
-    40.29,
-    43.54
+    50.25,
+    52.25
    ],
-   "stays": 43.54,
-   "need": 3.25,
-   "words": 11,
-   "text": "今天練：拋了就打，不要只拋。",
-   "y": [
-    1399,
-    1472
-   ],
-   "en": "Today: toss and hit. Don't just toss."
-  },
-  {
-   "t": [
-    48.58,
-    51.33
-   ],
-   "stays": 51.33,
-   "need": 2.25,
-   "words": 7,
-   "text": "一切從這裡開始。",
-   "y": [
-    1385,
-    1487
-   ],
-   "en": "It all starts here."
+   "stays": 52.25,
+   "need": 2.0,
+   "words": 6,
+   "text": "「五樓：……今天沒來？」",
+   "y": null,
+   "en": "5F: \"...Not coming today?\""
   }
  ],
  "labels": [
   {
    "t": [
-    35.38,
-    39.99
+    8.5,
+    11.12
    ],
-   "text": "公尺",
+   "text": "太高",
    "y": [
-    1034,
-    1104
+    124,
+    219
+   ]
+  },
+  {
+   "t": [
+    43.5,
+    49.24
+   ],
+   "text": "抗議 0",
+   "y": [
+    422,
+    473
    ]
   }
  ],
  "free": [
   [
-   7.58,
-   10.0
+   7.83,
+   8.67
   ],
   [
-   12.25,
-   15.0
+   10.47,
+   11.58
   ],
   [
-   16.8,
-   18.58
+   14.08,
+   15.17
   ],
   [
-   20.83,
-   23.0
+   18.42,
+   19.67
   ],
   [
-   25.25,
-   28.58
+   22.67,
+   23.54
   ],
   [
-   32.58,
-   33.58
+   26.54,
+   27.54
   ],
   [
-   36.83,
-   40.29
+   30.54,
+   31.54
   ],
   [
-   43.54,
-   48.58
+   34.54,
+   35.46
+  ],
+  [
+   37.96,
+   39.08
+  ],
+  [
+   42.58,
+   43.54
+  ],
+  [
+   46.79,
+   50.25
+  ],
+  [
+   52.25,
+   54.75
   ]
  ],
- "ig": "發球，在你把球拋起來之前就開始了。\n\n很多人練拋球，想練到每次一模一樣。其實職業選手拋的位置，也會差到十公分左右。\n\n真正不太變的，是打到球的那個高度。\n\n所以今天這樣練：拋了就打。只拋不打，球會不知不覺越拋越高。\n\n你發球前，有什麼一定要做的小動作？\n\nA serve starts before the toss 🎾 People try to make every toss identical, but even pros drift by about 10 cm. What hardly changes is the height where they hit it. So practice toss and hit, not just the toss.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #網球教學",
- "threads": "發球前三秒，你在看什麼？\n\n職業選手拋球，左右也會差十公分。\n要一樣的不是位置，是打到球的高度。\n\n拋了就打，不要只練拋。\n\n你發球前會拍幾下球？\n\n#獨立遊戲開發 #霓虹破發",
+ "ig": "發球一直拋太高？五樓鄰居來抗議了。🦈🛁\n\n球拋越高，掉下來越快：\n・從五樓掉下來，時速 19 公里，打得到的時間 0.06 秒\n・從四樓掉下來，時速 10 公里，打得到的時間 0.11 秒\n\n所以球最高到四樓就好（比擊球點高 40 公分）。\n\n口訣四個字：\n1️⃣ 端：像端咖啡，手伸直往上送\n2️⃣ 放：到眼睛的高度才鬆手\n4️⃣ 嗨：球跟四樓打個招呼，就下來\n3️⃣ 叮：手伸最直，打\n\n拋歪了怎麼辦？接住重來，不算失誤。\n\n今天練：端、放、嗨、叮，連續十顆，抗議 0 次就過關。\n\n傳給那個每次拋球都在等球掉下來的人。\n\nTossing too high? The shark on the fifth floor is taking a bath, and your ball keeps landing in it. 🦈🛁 The higher the toss, the faster it falls: from 5F it's doing 19 km/h and you get 0.06 s to hit it. From 4F, 10 km/h and 0.11 s. So stop at 4F, about 40 cm above contact. Four words: carry (like a coffee), let go (at eye level), hi (it greets 4F), ding (arm straight, hit). Bad toss? Catch it and start again, it's not a fault. Today: ten in a row, zero complaints.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
+ "threads": "發球一直拋太高？住五樓的鯊魚正在泡澡，球每次都掉進他的浴缸。\n\n球越高，掉下來越快：快一倍，好打的時間剩一半。\n\n記四個字就好：端、放、嗨、叮。最高到四樓，打個招呼就下來。\n\n（後來球都不上去了，五樓問：今天沒來？）\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
-   "球不到六十公克",
-   "ITF《網球規則》附錄一：球重 56.0–59.4 公克，直徑 6.54–6.86 公分"
+   "從高的地方掉下來快將近一倍、好打的時間大約剩一半",
+   "USPTA ADDvantage〈3D Data Weigh In On Pro Tossing〉（Shaughnessy）：量職業選手，落下 147 公分到擊球點時速約 19 公里，落下 41 公分時速約 10 公里，後者在擊球區的時間將近兩倍"
   ],
   [
-   "職業選手拋球的位置會差到十公分左右",
-   "Whiteside, Giblin & Reid, ISBS（八位職業女選手，500 Hz 動作捕捉）引用 Reid, Whiteside & Elliott 2010"
+   "時速 19／10 公里、0.06／0.11 秒",
+   "自由落體算的：落下 150 公分 5.4 公尺／秒＝19.5 公里；落下 42 公分 2.9 公尺／秒＝10 公里；通過 30 公分高的擊球區 0.055 秒和 0.107 秒"
   ],
   [
-   "最穩定的是打到球的高度",
-   "Whiteside, Giblin & Reid, ISBS：impact height 是整個拋球裡最一致的一項"
+   "最高點比擊球點高 40 公分左右",
+   "同上研究裡低拋的例子是 41 公分；Human Kinetics〈Types of Serves〉建議最高點至少比拍子頂端高 30 公分"
   ],
   [
-   "打到球的高度約 2.74 公尺",
-   "Reid 等人的發球研究（ISBS）：第一、第二發的擊球高度都約 2.74 公尺"
+   "手伸直往上送、到眼睛的高度才鬆手",
+   "發球教學的共同做法（tenniscompanion.org〈Serve Toss〉等）"
   ],
   [
-   "最高點掉到拍子 0.36 秒",
-   "用算的：拋球最高點 3.38 公尺（Reid & Whiteside 2012，菁英青少年）減擊球 2.74 公尺＝0.64 公尺，√(2×0.64÷9.81)＝0.36 秒"
+   "拋歪了可以接住重來，不算失誤",
+   "ITF 規則第 19 條案例 1（tennis.com〈Swing and a Miss〉、USTA 答問）"
   ],
   [
-   "只拋不打，球會多高約二十公分，所以要拋了就打",
-   "Reid, Elliott & Whiteside（ISBS）：單獨練拋球時最高點平均高約 20 公分；Whiteside 等人建議拋球練習要保留擊球"
-  ],
-  [
-   "發球碰到球以前，腳不能碰底線",
-   "ITF《網球規則》第 18 條 腳誤"
+   "片中一層樓＝90 公分",
+   "用小公寓當尺：三樓＝擊球點 2.62 公尺，四樓＝最高點 3.04 公尺"
   ]
  ],
- "cap": 2,
- "zh": "3152d5778573a05af98156cf081c3a0b998d66e6",
  "en": {
-  "title": "Just before the serve, what do pros see?",
-  "ig": "A serve starts before the toss 🎾 People try to make every toss identical, but even pros drift by about 10 cm. What hardly changes is the height where they hit it. So practice toss and hit, not just the toss."
+  "title": "Tossing too high? 5F is complaining.",
+  "ig": "Tossing too high? The shark on the fifth floor is taking a bath, and your ball keeps landing in it. 🦈🛁 The higher the toss, the faster it falls: from 5F it's doing 19 km/h and you get 0.06 s to hit it. From 4F, 10 km/h and 0.11 s. So stop at 4F, about 40 cm above contact. Four words: carry (like a coffee), let go (at eye level), hi (it greets 4F), ding (arm straight, hit). Bad toss? Catch it and start again, it's not a fault. Today: ten in a row, zero complaints."
  }
 }
